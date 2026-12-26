@@ -1,10 +1,9 @@
 ## [⬇ Download Uma Multi-tool (.zip)](https://github.com/CapyUma/Uma-Multi-tool/releases/latest/download/Uma-Multi-tool.zip)
 
 1. Download the zip, then right-click it > **Extract All**.
-2. Follow [Set Up Instructions.pdf](Set%20Up%20Instructions.pdf).
+2. Follow [Set Up Instructions.pdf](https://github.com/CapyUma/Uma-Multi-tool/raw/main/Set%20Up%20Instructions.pdf).
 3. Double-click **Start Uma Multi-tool.pyw**.
-4. Follow instructions in the set up instructions PDF included with the app to set up dependencies.
-5. Read the User Guide included with the app for info on functionalities and UI layouts of the app.
+4. Read the User Guide included with the app for info on functionalities and UI layouts of the app.
 
 # Uma Multi-tool
 
