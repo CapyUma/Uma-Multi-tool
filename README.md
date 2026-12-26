@@ -1,4 +1,4 @@
-## [⬇ Download Uma Multi-tool (.zip)](https://github.com/CapyUma/Uma-Multi-tool-20261225/releases/latest/download/Uma-Multi-tool.zip)
+## [⬇ Download Uma Multi-tool (.zip)](https://github.com/CapyUma/Uma-Multi-tool/releases/latest/download/Uma-Multi-tool.zip)
 
 1. Download the zip, then right-click it > **Extract All**.
 2. Follow [Set Up Instructions.pdf](Set%20Up%20Instructions.pdf).
@@ -49,12 +49,12 @@ A comprehensive set of functionalities for winning CMs.
 - Built in preset of 16 meta CM24 aces of various styles and characters included.
 
 ### Future Proofing
-- All CM1-50 race condition presets are included with the app.
-- Look for upcoming CM dates from gametora with the click of a button.
+- All CM1-50 and LOH1-17 race condition presets are included with the app.
+- Look for upcoming CM and LOH dates from gametora and the official news with the click of a button.
 - Update newly released skills and umas from gametora with the click of a button.
 - Download or update required CM race data from Hakuraku with the click of a button.
 
-LOH analysis functionality currently not included.
+LOH win rate and build analysis currently not included, as Hakuraku has no LOH data yet. Simulations work with LOH presets.
 
 # Dependencies
 Instructions for all dependencies are in the Set Up Guide.
