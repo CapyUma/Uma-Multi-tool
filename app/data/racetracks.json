@@ -1,0 +1,1053 @@
+{
+ "10001": {
+  "name": "Sapporo",
+  "courses": [
+   {
+    "id": 10101,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10102,
+    "distance": 1500,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10103,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10104,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10105,
+    "distance": 2600,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10106,
+    "distance": 1000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10107,
+    "distance": 1700,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10108,
+    "distance": 2400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10002": {
+  "name": "Hakodate",
+  "courses": [
+   {
+    "id": 10201,
+    "distance": 1000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10202,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10203,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10204,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10205,
+    "distance": 2600,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10206,
+    "distance": 1000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10207,
+    "distance": 1700,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10208,
+    "distance": 2400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10003": {
+  "name": "Niigata",
+  "courses": [
+   {
+    "id": 10301,
+    "distance": 1000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 4
+   },
+   {
+    "id": 10302,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 2,
+    "turn": 2
+   },
+   {
+    "id": 10303,
+    "distance": 1400,
+    "surface": 1,
+    "inout": 2,
+    "turn": 2
+   },
+   {
+    "id": 10304,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 3,
+    "turn": 2
+   },
+   {
+    "id": 10305,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 3,
+    "turn": 2
+   },
+   {
+    "id": 10306,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 2,
+    "turn": 2
+   },
+   {
+    "id": 10307,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 3,
+    "turn": 2
+   },
+   {
+    "id": 10308,
+    "distance": 2200,
+    "surface": 1,
+    "inout": 2,
+    "turn": 2
+   },
+   {
+    "id": 10309,
+    "distance": 2400,
+    "surface": 1,
+    "inout": 2,
+    "turn": 2
+   },
+   {
+    "id": 10310,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10311,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10312,
+    "distance": 2500,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   }
+  ]
+ },
+ "10004": {
+  "name": "Fukushima",
+  "courses": [
+   {
+    "id": 10401,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10402,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10403,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10404,
+    "distance": 2600,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10405,
+    "distance": 1150,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10406,
+    "distance": 1700,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10407,
+    "distance": 2400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10005": {
+  "name": "Nakayama",
+  "courses": [
+   {
+    "id": 10501,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10502,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10503,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10504,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10505,
+    "distance": 2200,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10506,
+    "distance": 2500,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10507,
+    "distance": 3600,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10508,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10509,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10510,
+    "distance": 2400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10511,
+    "distance": 2500,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10006": {
+  "name": "Tokyo",
+  "courses": [
+   {
+    "id": 10601,
+    "distance": 1400,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10602,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10603,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10604,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10605,
+    "distance": 2300,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10606,
+    "distance": 2400,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10607,
+    "distance": 2500,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10608,
+    "distance": 3400,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10609,
+    "distance": 1300,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10610,
+    "distance": 1400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10611,
+    "distance": 1600,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10612,
+    "distance": 2100,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10613,
+    "distance": 2400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   }
+  ]
+ },
+ "10007": {
+  "name": "Chukyo",
+  "courses": [
+   {
+    "id": 10701,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10702,
+    "distance": 1400,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10703,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10704,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10705,
+    "distance": 2200,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10706,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10707,
+    "distance": 1400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10708,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 10709,
+    "distance": 1900,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   }
+  ]
+ },
+ "10008": {
+  "name": "Kyoto",
+  "courses": [
+   {
+    "id": 10801,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10802,
+    "distance": 1400,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10803,
+    "distance": 1400,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10804,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10805,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10806,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10807,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10808,
+    "distance": 2200,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10809,
+    "distance": 2400,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10810,
+    "distance": 3000,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10811,
+    "distance": 3200,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10812,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10813,
+    "distance": 1400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10814,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10815,
+    "distance": 1900,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10009": {
+  "name": "Hanshin",
+  "courses": [
+   {
+    "id": 10901,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10902,
+    "distance": 1400,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10903,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10904,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10905,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10906,
+    "distance": 2200,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10907,
+    "distance": 2400,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10908,
+    "distance": 2600,
+    "surface": 1,
+    "inout": 3,
+    "turn": 1
+   },
+   {
+    "id": 10909,
+    "distance": 3000,
+    "surface": 1,
+    "inout": 2,
+    "turn": 1
+   },
+   {
+    "id": 10914,
+    "distance": 3200,
+    "surface": 1,
+    "inout": 4,
+    "turn": 1
+   },
+   {
+    "id": 10910,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10911,
+    "distance": 1400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10912,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 10913,
+    "distance": 2000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10010": {
+  "name": "Kokura",
+  "courses": [
+   {
+    "id": 11001,
+    "distance": 1200,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 11002,
+    "distance": 1800,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 11003,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 11004,
+    "distance": 2600,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 11005,
+    "distance": 1000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 11006,
+    "distance": 1700,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 11007,
+    "distance": 2400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10101": {
+  "name": "Ooi",
+  "courses": [
+   {
+    "id": 11101,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 11102,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   },
+   {
+    "id": 11103,
+    "distance": 2000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10103": {
+  "name": "Kawasaki",
+  "courses": [
+   {
+    "id": 11301,
+    "distance": 1400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11302,
+    "distance": 1600,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11303,
+    "distance": 2100,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   }
+  ]
+ },
+ "10104": {
+  "name": "Funabashi",
+  "courses": [
+   {
+    "id": 11401,
+    "distance": 1000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11402,
+    "distance": 1600,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11403,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11404,
+    "distance": 2400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   }
+  ]
+ },
+ "10105": {
+  "name": "Morioka",
+  "courses": [
+   {
+    "id": 11501,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11502,
+    "distance": 1600,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11503,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11504,
+    "distance": 2000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   }
+  ]
+ },
+ "10201": {
+  "name": "Longchamp",
+  "courses": [
+   {
+    "id": 11203,
+    "distance": 2400,
+    "surface": 1,
+    "inout": 1,
+    "turn": 1
+   }
+  ]
+ },
+ "10202": {
+  "name": "Santa Anita Park",
+  "courses": [
+   {
+    "id": 11613,
+    "distance": 1000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11614,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11612,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11615,
+    "distance": 2000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11616,
+    "distance": 2400,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11617,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11618,
+    "distance": 1400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11619,
+    "distance": 1600,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11620,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11621,
+    "distance": 2000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   }
+  ]
+ },
+ "10203": {
+  "name": "Del Mar",
+  "courses": [
+   {
+    "id": 11701,
+    "distance": 1000,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11702,
+    "distance": 1600,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11703,
+    "distance": 2200,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11704,
+    "distance": 2400,
+    "surface": 1,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11705,
+    "distance": 1200,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11706,
+    "distance": 1400,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11707,
+    "distance": 1600,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11708,
+    "distance": 1800,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   },
+   {
+    "id": 11709,
+    "distance": 2000,
+    "surface": 2,
+    "inout": 1,
+    "turn": 2
+   }
+  ]
+ }
+}

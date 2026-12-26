@@ -1,0 +1,10134 @@
+{
+ "skills": {
+  "300011": {
+   "name": "Unquenched Thirst",
+   "group": "30001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300021": {
+   "name": "Unchanging",
+   "group": "30002",
+   "rarity": 2,
+   "cost": 0
+  },
+  "300031": {
+   "name": "Towards the Scenery I Seek",
+   "group": "30003",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300041": {
+   "name": "Creeping Anxiety",
+   "group": "30004",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300051": {
+   "name": "Blatant Fear",
+   "group": "30005",
+   "rarity": 2,
+   "cost": 0
+  },
+  "300061": {
+   "name": "Dream Run",
+   "group": "30006",
+   "rarity": 2,
+   "cost": 0
+  },
+  "300071": {
+   "name": "Show Me What Lies Beyond!",
+   "group": "30007",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300081": {
+   "name": "Hoiya! Have a Good Run!",
+   "group": "30008",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300091": {
+   "name": "As a Friend and Rival",
+   "group": "30009",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300101": {
+   "name": "Cheers of a Fellow Dreamer",
+   "group": "30010",
+   "rarity": 2,
+   "cost": 0
+  },
+  "1000011": {
+   "name": "Carnival Bonus",
+   "group": "100001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300111": {
+   "name": "Chin Up, Derby Umamusume!",
+   "group": "30011",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300121": {
+   "name": "For the Team",
+   "group": "30012",
+   "rarity": 2,
+   "cost": 0
+  },
+  "1000012": {
+   "name": "Carnival Bonus",
+   "group": "100001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1100011": {
+   "name": "Feelin' a Bit Silly",
+   "group": "110001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1200011": {
+   "name": "Medium Race Enthusiast",
+   "group": "120001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1200021": {
+   "name": "Long Race Enthusiast",
+   "group": "120002",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1200031": {
+   "name": "Mile Race Enthusiast",
+   "group": "120003",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1200041": {
+   "name": "Sprint Race Enthusiast",
+   "group": "120004",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1200051": {
+   "name": "Dirt Race Enthusiast",
+   "group": "120005",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1000013": {
+   "name": "Carnival Bonus",
+   "group": "100001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "100851": {
+   "name": "Ever Supreme",
+   "group": "10085",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900851": {
+   "name": "Ever Supreme",
+   "group": "90085",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202541": {
+   "name": "Vying for the Throne",
+   "group": "20254",
+   "rarity": 2,
+   "cost": 190
+  },
+  "202542": {
+   "name": "Creeping Pressure",
+   "group": "20254",
+   "rarity": 1,
+   "cost": 190
+  },
+  "202571": {
+   "name": "Miracle for My Future",
+   "group": "20257",
+   "rarity": 2,
+   "cost": 0
+  },
+  "108501111": {
+   "name": "Ever Graceful",
+   "group": "10850111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108501211": {
+   "name": "Always the Most Brilliant",
+   "group": "10850121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100831": {
+   "name": "Mission: Triumph",
+   "group": "10083",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900831": {
+   "name": "Mission: Triumph",
+   "group": "90083",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202561": {
+   "name": "Sure Shot",
+   "group": "20256",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202562": {
+   "name": "Locked On",
+   "group": "20256",
+   "rarity": 1,
+   "cost": 160
+  },
+  "108301111": {
+   "name": "Simple and Sturdy",
+   "group": "10830111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108301211": {
+   "name": "Imposing Innovation",
+   "group": "10830121",
+   "rarity": 6,
+   "cost": 0
+  }
+ },
+ "umas": {
+  "108501": {
+   "name": "Daiichi Ruby",
+   "epithet": "[Opulent Gem]",
+   "aptitudes": [
+    7,
+    7,
+    5,
+    1,
+    3,
+    6,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "108301": {
+   "name": "Symboli Kris S",
+   "epithet": "[Onyx Soldier]",
+   "aptitudes": [
+    1,
+    3,
+    7,
+    7,
+    1,
+    7,
+    7,
+    4,
+    7,
+    1
+   ]
+  }
+ },
+ "jp_skills": {
+  "110691": {
+   "name": "Watch! Me! BLOOM!",
+   "group": "11069",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910691": {
+   "name": "Watch! Me! BLOOM!",
+   "group": "91069",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110711": {
+   "name": "Danser le Présent",
+   "group": "11071",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910711": {
+   "name": "Danser le Présent",
+   "group": "91071",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202581": {
+   "name": "Light-Footed as a Hare",
+   "group": "20258",
+   "rarity": 2,
+   "cost": 200
+  },
+  "202582": {
+   "name": "Undistracted",
+   "group": "20258",
+   "rarity": 1,
+   "cost": 200
+  },
+  "106902111": {
+   "name": "Bloom Down the Branch",
+   "group": "10690211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106902211": {
+   "name": "I Don't Wanna Lose!",
+   "group": "10690221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107102111": {
+   "name": "Elegant Phosphorescence",
+   "group": "10710211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107102211": {
+   "name": "Fleeting Afterglow",
+   "group": "10710221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100761": {
+   "name": "World in Bloom",
+   "group": "10076",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900761": {
+   "name": "World in Bloom",
+   "group": "90076",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202591": {
+   "name": "In One Fell Swoop",
+   "group": "20259",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202592": {
+   "name": "Hurry Up!",
+   "group": "20259",
+   "rarity": 1,
+   "cost": 160
+  },
+  "107601111": {
+   "name": "Open All the Buds",
+   "group": "10760111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107601211": {
+   "name": "Blossom for Us!",
+   "group": "10760121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101051": {
+   "name": "Ad Astra",
+   "group": "10105",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901051": {
+   "name": "Ad Astra",
+   "group": "90105",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202601": {
+   "name": "Luminescence",
+   "group": "20260",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202602": {
+   "name": "Ignition",
+   "group": "20260",
+   "rarity": 1,
+   "cost": 160
+  },
+  "110501111": {
+   "name": "Beyond the Stars with You",
+   "group": "11050111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110501211": {
+   "name": "Cross the Sea of Stars",
+   "group": "11050121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110411": {
+   "name": "Cherry☆Scramble",
+   "group": "11041",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910411": {
+   "name": "Cherry☆Scramble",
+   "group": "91041",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110621": {
+   "name": "Tumbly Power Drive!",
+   "group": "11062",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910621": {
+   "name": "Tumbly Power Drive!",
+   "group": "91062",
+   "rarity": 1,
+   "cost": 200
+  },
+  "201602": {
+   "name": "Solid Preparation",
+   "group": "20160",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202612": {
+   "name": "Unrestrained Passion",
+   "group": "20261",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202622": {
+   "name": "Start the Charge",
+   "group": "20262",
+   "rarity": 1,
+   "cost": 180
+  },
+  "104102111": {
+   "name": "Full Charge! BAKUSHIIIN!",
+   "group": "10410211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104102211": {
+   "name": "Baku-speed! BakuSHIIIIN!",
+   "group": "10410221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106202111": {
+   "name": "Positive Smile",
+   "group": "10620211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106202211": {
+   "name": "Turning Things Right Around!",
+   "group": "10620221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101061": {
+   "name": "Bang! Miracle Shot ☆",
+   "group": "10106",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901061": {
+   "name": "Bang! Miracle Shot ☆",
+   "group": "90106",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202641": {
+   "name": "A Journey in a Step",
+   "group": "20264",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202642": {
+   "name": "First Step",
+   "group": "20264",
+   "rarity": 1,
+   "cost": 180
+  },
+  "1300011": {
+   "name": "Energetic Hero",
+   "group": "130001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1300021": {
+   "name": "Sunny Hero",
+   "group": "130002",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1300031": {
+   "name": "Rainy Hero",
+   "group": "130003",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1300041": {
+   "name": "Inner Hero",
+   "group": "130004",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1300051": {
+   "name": "Outer Hero",
+   "group": "130005",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1300061": {
+   "name": "Friendly Hero",
+   "group": "130006",
+   "rarity": 1,
+   "cost": 0
+  },
+  "1300071": {
+   "name": "Dashing Hero",
+   "group": "130007",
+   "rarity": 1,
+   "cost": 0
+  },
+  "110601111": {
+   "name": "No Pressure, No Rush",
+   "group": "11060111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110601211": {
+   "name": "Collect All the Little Miracles",
+   "group": "11060121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100841": {
+   "name": "Sublimated Thunder",
+   "group": "10084",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900841": {
+   "name": "Sublimated Thunder",
+   "group": "90084",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202651": {
+   "name": "Part the Clouds",
+   "group": "20265",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202652": {
+   "name": "Confident",
+   "group": "20265",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202661": {
+   "name": "Rising Pulse",
+   "group": "20266",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202662": {
+   "name": "Rising Heat",
+   "group": "20266",
+   "rarity": 1,
+   "cost": 180
+  },
+  "1000014": {
+   "name": "Carnival Bonus",
+   "group": "100001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "108401111": {
+   "name": "The Stormcaller of Destruction",
+   "group": "10840111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108401211": {
+   "name": "Intoxicate the World",
+   "group": "10840121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110121": {
+   "name": "First Bite of the Feast!",
+   "group": "11012",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910121": {
+   "name": "First Bite of the Feast!",
+   "group": "91012",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110511": {
+   "name": "Flowering Dreams",
+   "group": "11051",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910511": {
+   "name": "Flowering Dreams",
+   "group": "91051",
+   "rarity": 1,
+   "cost": 200
+  },
+  "201043": {
+   "name": "Crescent Gust",
+   "group": "20104",
+   "rarity": 2,
+   "cost": 150
+  },
+  "101202111": {
+   "name": "Engaging Engine!",
+   "group": "10120211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101202211": {
+   "name": "Cake-Cuttin' Time!",
+   "group": "10120221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105102111": {
+   "name": "Flower Girl's Blessing",
+   "group": "10510211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105102211": {
+   "name": "Veil in the Spring Breeze",
+   "group": "10510221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100551": {
+   "name": "Magical☆Marvelous★World",
+   "group": "10055",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900551": {
+   "name": "Magical☆Marvelous★World",
+   "group": "90055",
+   "rarity": 1,
+   "cost": 200
+  },
+  "105501111": {
+   "name": "Marvelous ☆ Thrill",
+   "group": "10550111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105501211": {
+   "name": "Make the World Marvelous ☆",
+   "group": "10550121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110481": {
+   "name": "Us Girlies Keep Winnin'! ♪",
+   "group": "11048",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910481": {
+   "name": "Us Girlies Keep Winnin'! ♪",
+   "group": "91048",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110531": {
+   "name": "Scorching Summer Tech!",
+   "group": "11053",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910531": {
+   "name": "Scorching Summer Tech!",
+   "group": "91053",
+   "rarity": 1,
+   "cost": 200
+  },
+  "200184": {
+   "name": "Summer Gust",
+   "group": "20018",
+   "rarity": 2,
+   "cost": 130
+  },
+  "202671": {
+   "name": "High Voltage",
+   "group": "20267",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202672": {
+   "name": "Beating Heart",
+   "group": "20267",
+   "rarity": 1,
+   "cost": 160
+  },
+  "202681": {
+   "name": "Send It! ☆",
+   "group": "20268",
+   "rarity": 2,
+   "cost": 200
+  },
+  "202682": {
+   "name": "Pop Off!",
+   "group": "20268",
+   "rarity": 1,
+   "cost": 200
+  },
+  "104802111": {
+   "name": "I Can Totes Shake 'Em!",
+   "group": "10480211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104802211": {
+   "name": "I'm Literally the Best!",
+   "group": "10480221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105302111": {
+   "name": "Red-Hot Transforma-Runner!",
+   "group": "10530211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105302211": {
+   "name": "Ultimate Ultra-Sprint!",
+   "group": "10530221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101041": {
+   "name": "Sunrise Banner—Katsuragi Ace!",
+   "group": "10104",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901041": {
+   "name": "Sunrise Banner—Katsuragi Ace!",
+   "group": "90104",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110401111": {
+   "name": "Aced It!",
+   "group": "11040111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110401211": {
+   "name": "Runnin' the Race Solo",
+   "group": "11040121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100701": {
+   "name": "Seirios",
+   "group": "10070",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900701": {
+   "name": "Seirios",
+   "group": "90070",
+   "rarity": 1,
+   "cost": 200
+  },
+  "107001111": {
+   "name": "Unyielding Aster",
+   "group": "10700111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107001211": {
+   "name": "Arabesque of the Brightest Star",
+   "group": "10700121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110021": {
+   "name": "Ahead of the Horizon",
+   "group": "11002",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910021": {
+   "name": "Ahead of the Horizon",
+   "group": "91002",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110321": {
+   "name": "Summer Halation",
+   "group": "11032",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910321": {
+   "name": "Summer Halation",
+   "group": "91032",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202621": {
+   "name": "Rampaging Passion",
+   "group": "20262",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202691": {
+   "name": "Before Anyone!",
+   "group": "20269",
+   "rarity": 2,
+   "cost": 120
+  },
+  "202692": {
+   "name": "Goin' First",
+   "group": "20269",
+   "rarity": 1,
+   "cost": 120
+  },
+  "202701": {
+   "name": "Singularity",
+   "group": "20270",
+   "rarity": 2,
+   "cost": 120
+  },
+  "202702": {
+   "name": "Adventurer",
+   "group": "20270",
+   "rarity": 1,
+   "cost": 120
+  },
+  "100202111": {
+   "name": "Ultramarine Getaway",
+   "group": "10020211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100202211": {
+   "name": "Ráfaga Azul",
+   "group": "10020221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103202111": {
+   "name": "Devil's Laplace",
+   "group": "10320211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103202211": {
+   "name": "Blinding Luxon",
+   "group": "10320221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100771": {
+   "name": "Road to Glory",
+   "group": "10077",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900771": {
+   "name": "Road to Glory",
+   "group": "90077",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202711": {
+   "name": "Check",
+   "group": "20271",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202712": {
+   "name": "Satisfying Pace",
+   "group": "20271",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202721": {
+   "name": "Never Give Up",
+   "group": "20272",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202722": {
+   "name": "Unbreakable Mind",
+   "group": "20272",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202731": {
+   "name": "Longchamp Racetrack ◎",
+   "group": "20273",
+   "rarity": 1,
+   "cost": 90
+  },
+  "202732": {
+   "name": "Longchamp Racetrack ○",
+   "group": "20273",
+   "rarity": 1,
+   "cost": 70
+  },
+  "202733": {
+   "name": "Longchamp Racetrack ×",
+   "group": "20273",
+   "rarity": 1,
+   "cost": 40
+  },
+  "202734": {
+   "name": "Child of Longchamp",
+   "group": "20273",
+   "rarity": 2,
+   "cost": 130
+  },
+  "210291": {
+   "name": "Dreaming of the Peak",
+   "group": "21029",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210292": {
+   "name": "Bearer of Hope",
+   "group": "21029",
+   "rarity": 1,
+   "cost": 200
+  },
+  "107701111": {
+   "name": "Turf Protagonist",
+   "group": "10770111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107701211": {
+   "name": "The Right Path",
+   "group": "10770121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120071": {
+   "name": "Vive la GOLD",
+   "group": "12007",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920071": {
+   "name": "Vive la GOLD",
+   "group": "92007",
+   "rarity": 1,
+   "cost": 200
+  },
+  "200164": {
+   "name": "Bad Track Demon",
+   "group": "20016",
+   "rarity": 2,
+   "cost": 130
+  },
+  "100703111": {
+   "name": "Flood of \"Je t'aime\"",
+   "group": "10070311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100703211": {
+   "name": "Golden Ship of the Rough Seas",
+   "group": "10070321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120671": {
+   "name": "Ponte de Diamant",
+   "group": "12067",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920671": {
+   "name": "Ponte de Diamant",
+   "group": "92067",
+   "rarity": 1,
+   "cost": 200
+  },
+  "106703111": {
+   "name": "Azure Revolution",
+   "group": "10670311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106703211": {
+   "name": "Danse de L'Epée",
+   "group": "10670321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100931": {
+   "name": "Blue Ray of Happiness",
+   "group": "10093",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900931": {
+   "name": "Blue Ray of Happiness",
+   "group": "90093",
+   "rarity": 1,
+   "cost": 200
+  },
+  "201463": {
+   "name": "Moonlight Slash",
+   "group": "20146",
+   "rarity": 2,
+   "cost": 150
+  },
+  "1000015": {
+   "name": "Carnival Bonus (obsolete)",
+   "group": "100001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "109301111": {
+   "name": "K.Speed",
+   "group": "10930111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109301211": {
+   "name": "Spark of Life",
+   "group": "10930121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110361": {
+   "name": "...found you.",
+   "group": "11036",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910361": {
+   "name": "...found you.",
+   "group": "91036",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110831": {
+   "name": "Immortal Work",
+   "group": "11083",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910831": {
+   "name": "Immortal Work",
+   "group": "91083",
+   "rarity": 1,
+   "cost": 200
+  },
+  "102001121": {
+   "name": "Angler's Wisdom",
+   "group": "10200112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103602111": {
+   "name": "Gluttony's Grip",
+   "group": "10360211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103602211": {
+   "name": "Torment",
+   "group": "10360221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103702121": {
+   "name": "Perfect Preparation",
+   "group": "10370212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104401221": {
+   "name": "Salvia☆Splendens",
+   "group": "10440122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104701121": {
+   "name": "Story Weaver",
+   "group": "10470112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108302111": {
+   "name": "Burn Down",
+   "group": "10830211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108302211": {
+   "name": "Service: Transit",
+   "group": "10830221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100861": {
+   "name": "Melt in Love's Embrace",
+   "group": "10086",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900861": {
+   "name": "Melt in Love's Embrace",
+   "group": "90086",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202741": {
+   "name": "Pure Perfection",
+   "group": "20274",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202742": {
+   "name": "Refined Conduct",
+   "group": "20274",
+   "rarity": 1,
+   "cost": 180
+  },
+  "108601111": {
+   "name": "Pure Love",
+   "group": "10860111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108601211": {
+   "name": "Enchanting Smile Beyond Reach",
+   "group": "10860121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110391": {
+   "name": "Invigorating Strength",
+   "group": "11039",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910391": {
+   "name": "Invigorating Strength",
+   "group": "91039",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120031": {
+   "name": "Merrymaking Song and Dance",
+   "group": "12003",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920031": {
+   "name": "Merrymaking Song and Dance",
+   "group": "92003",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202751": {
+   "name": "Unyielding Tenacity",
+   "group": "20275",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202752": {
+   "name": "Single-Minded Advance",
+   "group": "20275",
+   "rarity": 1,
+   "cost": 160
+  },
+  "100303111": {
+   "name": "Gifted Grace",
+   "group": "10030311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100303211": {
+   "name": "Playful Revelry",
+   "group": "10030321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100601121": {
+   "name": "Starved Monster",
+   "group": "10060112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103401221": {
+   "name": "Stylish and Masterful",
+   "group": "10340122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103902111": {
+   "name": "Top Princess!",
+   "group": "10390211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103902211": {
+   "name": "Fiery Princess☆Sudden Descent!!",
+   "group": "10390221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104601121": {
+   "name": "No Looking Away☆",
+   "group": "10460112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106701121": {
+   "name": "Unconcealed Brilliance",
+   "group": "10670112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "202761": {
+   "name": "Send It Flying!",
+   "group": "20276",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202762": {
+   "name": "Toward Victory",
+   "group": "20276",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202772": {
+   "name": "Honing In",
+   "group": "20277",
+   "rarity": 1,
+   "cost": 160
+  },
+  "101071": {
+   "name": "Billions of Stars",
+   "group": "10107",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901071": {
+   "name": "Billions of Stars",
+   "group": "90107",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202792": {
+   "name": "Middle Leg Adept",
+   "group": "20279",
+   "rarity": 1,
+   "cost": 160
+  },
+  "202802": {
+   "name": "Opening Leg Adept",
+   "group": "20280",
+   "rarity": 1,
+   "cost": 160
+  },
+  "110701111": {
+   "name": "Breakaway Star",
+   "group": "11070111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110701211": {
+   "name": "Smooth Sailing!",
+   "group": "11070121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110641": {
+   "name": "Jingle All the Way",
+   "group": "11064",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910641": {
+   "name": "Jingle All the Way",
+   "group": "91064",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110741": {
+   "name": "Illuminate You",
+   "group": "11074",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910741": {
+   "name": "Illuminate You",
+   "group": "91074",
+   "rarity": 1,
+   "cost": 200
+  },
+  "200204": {
+   "name": "Chilling Wind",
+   "group": "20020",
+   "rarity": 2,
+   "cost": 130
+  },
+  "100702221": {
+   "name": "It's Getting Exciting!!",
+   "group": "10070222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101502121": {
+   "name": "Opera King's Corner Theatrics",
+   "group": "10150212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102101121": {
+   "name": "Let's Get Cracking!",
+   "group": "10210112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105802121": {
+   "name": "Fervent Determination",
+   "group": "10580212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106402111": {
+   "name": "North Wind Kick",
+   "group": "10640211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106402211": {
+   "name": "Merry☆Christmas↑Party",
+   "group": "10640221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107402111": {
+   "name": "Heavenly Road of the Holy Night",
+   "group": "10740211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107402211": {
+   "name": "Snowflake Pursuit",
+   "group": "10740221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100881": {
+   "name": "Reversal Illusion",
+   "group": "10088",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900881": {
+   "name": "Reversal Illusion",
+   "group": "90088",
+   "rarity": 1,
+   "cost": 200
+  },
+  "108801111": {
+   "name": "Ambitious Card",
+   "group": "10880111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108801211": {
+   "name": "Million Card",
+   "group": "10880121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100891": {
+   "name": "Celeste Oath",
+   "group": "10089",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900891": {
+   "name": "Celeste Oath",
+   "group": "90089",
+   "rarity": 1,
+   "cost": 200
+  },
+  "1000016": {
+   "name": "Carnival Bonus (obsolete)",
+   "group": "100001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "108901111": {
+   "name": "Grand Expedition",
+   "group": "10890111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108901211": {
+   "name": "Full-Power Pitch",
+   "group": "10890121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120681": {
+   "name": "Becoming Everyone's Joy!",
+   "group": "12068",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920681": {
+   "name": "Becoming Everyone's Joy!",
+   "group": "92068",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202811": {
+   "name": "Finishing Touch",
+   "group": "20281",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202812": {
+   "name": "Finale",
+   "group": "20281",
+   "rarity": 1,
+   "cost": 160
+  },
+  "202821": {
+   "name": "One Sky, One Goal",
+   "group": "20282",
+   "rarity": 2,
+   "cost": 170
+  },
+  "202822": {
+   "name": "No Hesitation",
+   "group": "20282",
+   "rarity": 1,
+   "cost": 170
+  },
+  "1400011": {
+   "name": "Master's Drive",
+   "group": "140001",
+   "rarity": 5,
+   "cost": 0
+  },
+  "101201121": {
+   "name": "One-On-One Obsession",
+   "group": "10120112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101901221": {
+   "name": "Aim for the Front and Center!",
+   "group": "10190122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104301221": {
+   "name": "Mud Demon Lord",
+   "group": "10430122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106803111": {
+   "name": "Unleash the Dragon",
+   "group": "10680311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106803211": {
+   "name": "Thousand Mile Cheer!",
+   "group": "10680321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107201221": {
+   "name": "Ardent Desire for Victory",
+   "group": "10720122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120601": {
+   "name": "Springy Festivities",
+   "group": "12060",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920601": {
+   "name": "Springy Festivities",
+   "group": "92060",
+   "rarity": 1,
+   "cost": 200
+  },
+  "106003111": {
+   "name": "Tasty, Isn't It?",
+   "group": "10600311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106003211": {
+   "name": "Year-End Cleaning Pro",
+   "group": "10600321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100911": {
+   "name": "Deluxe☆Fountain",
+   "group": "10091",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900911": {
+   "name": "Deluxe☆Fountain",
+   "group": "90091",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202831": {
+   "name": "Call & Response",
+   "group": "20283",
+   "rarity": 2,
+   "cost": 200
+  },
+  "202832": {
+   "name": "Backup Planning",
+   "group": "20283",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202842": {
+   "name": "Dust Off",
+   "group": "20284",
+   "rarity": 1,
+   "cost": 180
+  },
+  "109101111": {
+   "name": "Heavenly Little Sister",
+   "group": "10910111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109101211": {
+   "name": "High Society Mentality!",
+   "group": "10910121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110251": {
+   "name": "Purrfect Hospitality",
+   "group": "11025",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910251": {
+   "name": "Purrfect Hospitality",
+   "group": "91025",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110291": {
+   "name": "Have Your Fill!",
+   "group": "11029",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910291": {
+   "name": "Have Your Fill!",
+   "group": "91029",
+   "rarity": 1,
+   "cost": 200
+  },
+  "200973": {
+   "name": "Lightning Slash",
+   "group": "20097",
+   "rarity": 2,
+   "cost": 150
+  },
+  "202851": {
+   "name": "Clean Sweep",
+   "group": "20285",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202852": {
+   "name": "Rapid Overtakes",
+   "group": "20285",
+   "rarity": 1,
+   "cost": 160
+  },
+  "202861": {
+   "name": "Rocket Start",
+   "group": "20286",
+   "rarity": 2,
+   "cost": 120
+  },
+  "202862": {
+   "name": "Swift Takeoff",
+   "group": "20286",
+   "rarity": 1,
+   "cost": 120
+  },
+  "100502121": {
+   "name": "Captivating Cornering",
+   "group": "10050212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102502111": {
+   "name": "Imminent Twilight",
+   "group": "10250211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102502211": {
+   "name": "World of Marvels",
+   "group": "10250221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102902111": {
+   "name": "One More Push!",
+   "group": "10290211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102902211": {
+   "name": "Snow Fluttering Through the Corner",
+   "group": "10290221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103802121": {
+   "name": "Enthralling Glitter",
+   "group": "10380212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105101121": {
+   "name": "A Petal's Bravery",
+   "group": "10510112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107801221": {
+   "name": "Heavenly Wind",
+   "group": "10780122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "10541": {
+   "name": "Pegasus Full Power!",
+   "group": "1054",
+   "rarity": 3,
+   "cost": 0
+  },
+  "900541": {
+   "name": "Blasting Gale Pegasus Dash!",
+   "group": "90054",
+   "rarity": 1,
+   "cost": 200
+  },
+  "100541": {
+   "name": "Blasting Gale Pegasus Dash!",
+   "group": "10054",
+   "rarity": 4,
+   "cost": 0
+  },
+  "105401111": {
+   "name": "Emergency! Hero on the Scene!",
+   "group": "10540111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105401211": {
+   "name": "Special Move: Lightning Kiiick!",
+   "group": "10540121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "10631": {
+   "name": "Strike and Strengthen",
+   "group": "1063",
+   "rarity": 3,
+   "cost": 0
+  },
+  "900631": {
+   "name": "Forged From a Hundred Trials",
+   "group": "90063",
+   "rarity": 1,
+   "cost": 200
+  },
+  "100631": {
+   "name": "Forged From a Hundred Trials",
+   "group": "10063",
+   "rarity": 4,
+   "cost": 0
+  },
+  "101081": {
+   "name": "Scarlet Ascension of the Rakshasa",
+   "group": "10108",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901081": {
+   "name": "Scarlet Ascension of the Rakshasa",
+   "group": "90108",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202801": {
+   "name": "Battle for Initiative",
+   "group": "20280",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202871": {
+   "name": "Reign",
+   "group": "20287",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202872": {
+   "name": "Mighty Step",
+   "group": "20287",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202882": {
+   "name": "Boiling Blood",
+   "group": "20288",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202892": {
+   "name": "Immovable Spirit",
+   "group": "20289",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202902": {
+   "name": "Sufficient Thrust",
+   "group": "20290",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202912": {
+   "name": "Cleave",
+   "group": "20291",
+   "rarity": 1,
+   "cost": 190
+  },
+  "202922": {
+   "name": "No Reluctance",
+   "group": "20292",
+   "rarity": 1,
+   "cost": 160
+  },
+  "202932": {
+   "name": "Shadowstepper",
+   "group": "20293",
+   "rarity": 1,
+   "cost": 180
+  },
+  "202942": {
+   "name": "Ghastly",
+   "group": "20294",
+   "rarity": 1,
+   "cost": 160
+  },
+  "210301": {
+   "name": "Blazing Radiance!",
+   "group": "21030",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210302": {
+   "name": "Burning Soul",
+   "group": "21030",
+   "rarity": 1,
+   "cost": 200
+  },
+  "210311": {
+   "name": "Athlete's Spirit",
+   "group": "21031",
+   "rarity": 1,
+   "cost": 170
+  },
+  "407011": {
+   "name": "Sparkling Contest",
+   "group": "40701",
+   "rarity": 6,
+   "cost": 0
+  },
+  "407021": {
+   "name": "Now I'm Fired Up!!",
+   "group": "40702",
+   "rarity": 6,
+   "cost": 0
+  },
+  "407031": {
+   "name": "Doing My Best!",
+   "group": "40703",
+   "rarity": 6,
+   "cost": 0
+  },
+  "407041": {
+   "name": "Reckless Passion",
+   "group": "40704",
+   "rarity": 6,
+   "cost": 0
+  },
+  "407051": {
+   "name": "Unstoppable Muscles",
+   "group": "40705",
+   "rarity": 6,
+   "cost": 0
+  },
+  "407061": {
+   "name": "Stay Tuned",
+   "group": "40706",
+   "rarity": 6,
+   "cost": 0
+  },
+  "407071": {
+   "name": "Connecting Elation",
+   "group": "40707",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106301111": {
+   "name": "Thorough Planning",
+   "group": "10630111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106301211": {
+   "name": "Red-Hot Spark",
+   "group": "10630121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110801111": {
+   "name": "Constant Refinement",
+   "group": "11080111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110801211": {
+   "name": "Blazing Brilliance",
+   "group": "11080121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100801": {
+   "name": "Info: Acquired",
+   "group": "10080",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900801": {
+   "name": "Info: Acquired",
+   "group": "90080",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202951": {
+   "name": "Pioneer of the Sands",
+   "group": "20295",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202952": {
+   "name": "Pioneer",
+   "group": "20295",
+   "rarity": 1,
+   "cost": 160
+  },
+  "108001111": {
+   "name": "Information Broker",
+   "group": "10800111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108001211": {
+   "name": "Seeking the Unknown",
+   "group": "10800121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101091": {
+   "name": "Connecting Dreams With the Future",
+   "group": "10109",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901091": {
+   "name": "Connecting Dreams With the Future",
+   "group": "90109",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110901111": {
+   "name": "Pioneering the Future!",
+   "group": "11090111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110901211": {
+   "name": "There's No Way I'll Lose!",
+   "group": "11090121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110651": {
+   "name": "It's Mashup Time!",
+   "group": "11065",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910651": {
+   "name": "It's Mashup Time!",
+   "group": "91065",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110851": {
+   "name": "Sapphire Flame",
+   "group": "11085",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910851": {
+   "name": "Sapphire Flame",
+   "group": "91085",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202961": {
+   "name": "Ardour",
+   "group": "20296",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202962": {
+   "name": "Boiling Emotions",
+   "group": "20296",
+   "rarity": 1,
+   "cost": 180
+  },
+  "101402121": {
+   "name": "Condor Leap",
+   "group": "10140212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102202221": {
+   "name": "Ideal-Seeking Determination",
+   "group": "10220222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102901221": {
+   "name": "Steadfast Determination",
+   "group": "10290122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105902121": {
+   "name": "Step with Confidence",
+   "group": "10590212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106502111": {
+   "name": "Ahead of the Trend☆",
+   "group": "10650211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106502211": {
+   "name": "Emergence of the Mile☆God",
+   "group": "10650221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108502111": {
+   "name": "Thunderclap",
+   "group": "10850211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108502211": {
+   "name": "Until Only Ashes Remain",
+   "group": "10850221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120351": {
+   "name": "GO! Full-send",
+   "group": "12035",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920351": {
+   "name": "GO! Full-send",
+   "group": "92035",
+   "rarity": 1,
+   "cost": 200
+  },
+  "103503111": {
+   "name": "All-Out Excitement!!",
+   "group": "10350311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103503211": {
+   "name": "Dreamer's Path",
+   "group": "10350321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101021": {
+   "name": "Vivace Volare",
+   "group": "10102",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901021": {
+   "name": "Vivace Volare",
+   "group": "90102",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110201111": {
+   "name": "Caesura",
+   "group": "11020111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110201211": {
+   "name": "Trionfo",
+   "group": "11020121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110721": {
+   "name": "Decisive Blade of Blazing Fire",
+   "group": "11072",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910721": {
+   "name": "Decisive Blade of Blazing Fire",
+   "group": "91072",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120451": {
+   "name": "Ninja Art: Seal of the Smiling Heart",
+   "group": "12045",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920451": {
+   "name": "Ninja Art: Seal of the Smiling Heart",
+   "group": "92045",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202901": {
+   "name": "Soaring Stride",
+   "group": "20290",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202972": {
+   "name": "Seize the Chance",
+   "group": "20297",
+   "rarity": 1,
+   "cost": 160
+  },
+  "102002121": {
+   "name": "Surprise~Successful~☆",
+   "group": "10200212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104503111": {
+   "name": "Run as the River Flows",
+   "group": "10450311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104503211": {
+   "name": "Butterfly Transformation Jutsu",
+   "group": "10450321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106401221": {
+   "name": "Pump It Up",
+   "group": "10640122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107202111": {
+   "name": "General's Swift Strike",
+   "group": "10720211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107202211": {
+   "name": "Peerless Pursuit",
+   "group": "10720221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110601121": {
+   "name": "I'll Do What I Can~!",
+   "group": "11060112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120321": {
+   "name": "Tachyon Potential",
+   "group": "12032",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920321": {
+   "name": "Tachyon Potential",
+   "group": "92032",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202981": {
+   "name": "Gamma Ray Burst",
+   "group": "20298",
+   "rarity": 2,
+   "cost": 180
+  },
+  "202982": {
+   "name": "Leap Premonition",
+   "group": "20298",
+   "rarity": 1,
+   "cost": 180
+  },
+  "103203111": {
+   "name": "FTL Particle",
+   "group": "10320311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103203211": {
+   "name": "Subject Observation",
+   "group": "10320321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100821": {
+   "name": "Shining Runway",
+   "group": "10082",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900821": {
+   "name": "Shining Runway",
+   "group": "90082",
+   "rarity": 1,
+   "cost": 200
+  },
+  "108201111": {
+   "name": "With A Sparkling Heart!",
+   "group": "10820111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108201211": {
+   "name": "Enjoy the Flight",
+   "group": "10820121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110441": {
+   "name": "Special Materialization",
+   "group": "11044",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910441": {
+   "name": "Special Materialization",
+   "group": "91044",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120611": {
+   "name": "The Winding Road to Ideals",
+   "group": "12061",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920611": {
+   "name": "The Winding Road to Ideals",
+   "group": "92061",
+   "rarity": 1,
+   "cost": 200
+  },
+  "201033": {
+   "name": "Cyclone Flash",
+   "group": "20103",
+   "rarity": 2,
+   "cost": 150
+  },
+  "202921": {
+   "name": "Undivided Focus",
+   "group": "20292",
+   "rarity": 2,
+   "cost": 160
+  },
+  "202991": {
+   "name": "Straight Course ◎",
+   "group": "20299",
+   "rarity": 1,
+   "cost": 90
+  },
+  "202992": {
+   "name": "Straight Course ○",
+   "group": "20299",
+   "rarity": 1,
+   "cost": 70
+  },
+  "202993": {
+   "name": "Straight Course ×",
+   "group": "20299",
+   "rarity": 1,
+   "cost": 40
+  },
+  "104402111": {
+   "name": "Sylphid Magia",
+   "group": "10440211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104402211": {
+   "name": "Emergency Magic Boost",
+   "group": "10440221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106103111": {
+   "name": "Unobstructable",
+   "group": "10610311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106103211": {
+   "name": "Proof of Indomitability",
+   "group": "10610321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106202221": {
+   "name": "Oopsy-Doopsy",
+   "group": "10620222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106901121": {
+   "name": "Rather Run than Worry!",
+   "group": "10690112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107001221": {
+   "name": "Reminiscent Träumerei",
+   "group": "10700122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100941": {
+   "name": "Faith in the Feral",
+   "group": "10094",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900941": {
+   "name": "Faith in the Feral",
+   "group": "90094",
+   "rarity": 1,
+   "cost": 200
+  },
+  "109401111": {
+   "name": "Fangs of Ferocity",
+   "group": "10940111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109401211": {
+   "name": "Demon of Tokyo",
+   "group": "10940121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109401221": {
+   "name": "Unparalleled Bomber Runner",
+   "group": "10940122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101191": {
+   "name": "«Bon Voyage»",
+   "group": "10119",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901191": {
+   "name": "«Bon Voyage»",
+   "group": "90119",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202791": {
+   "name": "Exquisite Timing",
+   "group": "20279",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203001": {
+   "name": "Manipulation",
+   "group": "20300",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203002": {
+   "name": "Art of Coaxing",
+   "group": "20300",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203011": {
+   "name": "Lightning Blitz",
+   "group": "20301",
+   "rarity": 2,
+   "cost": 140
+  },
+  "203012": {
+   "name": "Explosive Force",
+   "group": "20301",
+   "rarity": 1,
+   "cost": 140
+  },
+  "203021": {
+   "name": "Wind Rider",
+   "group": "20302",
+   "rarity": 2,
+   "cost": 140
+  },
+  "203022": {
+   "name": "Wind Vane",
+   "group": "20302",
+   "rarity": 1,
+   "cost": 140
+  },
+  "203031": {
+   "name": "Frontal Attack",
+   "group": "20303",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203032": {
+   "name": "An Honest Step",
+   "group": "20303",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203041": {
+   "name": "Fluttering Heart",
+   "group": "20304",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203042": {
+   "name": "Pounding Chest",
+   "group": "20304",
+   "rarity": 1,
+   "cost": 180
+  },
+  "210321": {
+   "name": "The Races We Run",
+   "group": "21032",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210322": {
+   "name": "Forever Healthy",
+   "group": "21032",
+   "rarity": 1,
+   "cost": 200
+  },
+  "210331": {
+   "name": "Essence of Food",
+   "group": "21033",
+   "rarity": 1,
+   "cost": 170
+  },
+  "408011": {
+   "name": "Respect! Uma Mania!",
+   "group": "40801",
+   "rarity": 6,
+   "cost": 0
+  },
+  "408021": {
+   "name": "Here You Go!",
+   "group": "40802",
+   "rarity": 6,
+   "cost": 0
+  },
+  "408031": {
+   "name": "Mid-Meal Seasoning!",
+   "group": "40803",
+   "rarity": 6,
+   "cost": 0
+  },
+  "408041": {
+   "name": "Three-Star Cornering",
+   "group": "40804",
+   "rarity": 6,
+   "cost": 0
+  },
+  "408051": {
+   "name": "Cultivation Sprint!",
+   "group": "40805",
+   "rarity": 6,
+   "cost": 0
+  },
+  "408061": {
+   "name": "Curve Grand Chef",
+   "group": "40806",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102801221": {
+   "name": "Hakkeyoi!",
+   "group": "10280122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111901111": {
+   "name": "Starboard Till the End",
+   "group": "11190111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111901211": {
+   "name": "Trance",
+   "group": "11190121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120301": {
+   "name": "Clear Sky Cooking♪",
+   "group": "12030",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920301": {
+   "name": "Clear Sky Cooking♪",
+   "group": "92030",
+   "rarity": 1,
+   "cost": 200
+  },
+  "201582": {
+   "name": "Ultimate Hill Climber",
+   "group": "20158",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203051": {
+   "name": "Unwavering Ambition",
+   "group": "20305",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203052": {
+   "name": "Unshakeable Faith",
+   "group": "20305",
+   "rarity": 1,
+   "cost": 160
+  },
+  "103003111": {
+   "name": "Summit Meal",
+   "group": "10300311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103003211": {
+   "name": "Blessing of Yodo",
+   "group": "10300321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101201": {
+   "name": "Path of Singular Focus",
+   "group": "10120",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901201": {
+   "name": "Path of Singular Focus",
+   "group": "90120",
+   "rarity": 1,
+   "cost": 200
+  },
+  "201243": {
+   "name": "Gale Flash",
+   "group": "20124",
+   "rarity": 2,
+   "cost": 150
+  },
+  "203061": {
+   "name": "No Second Thoughts",
+   "group": "20306",
+   "rarity": 1,
+   "cost": 120
+  },
+  "203071": {
+   "name": "No Third Chances",
+   "group": "20307",
+   "rarity": 1,
+   "cost": 120
+  },
+  "112001111": {
+   "name": "Flash Dash!",
+   "group": "11200111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112001211": {
+   "name": "Gale Rush!",
+   "group": "11200121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110991": {
+   "name": "Popping☆Clams",
+   "group": "11099",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910991": {
+   "name": "Popping☆Clams",
+   "group": "91099",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120371": {
+   "name": "Geschenk of the Salty Sea Breeze",
+   "group": "12037",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920371": {
+   "name": "Geschenk of the Salty Sea Breeze",
+   "group": "92037",
+   "rarity": 1,
+   "cost": 200
+  },
+  "200034": {
+   "name": "Child of Fuchu",
+   "group": "20003",
+   "rarity": 2,
+   "cost": 130
+  },
+  "202841": {
+   "name": "Sand Virtuoso",
+   "group": "20284",
+   "rarity": 2,
+   "cost": 200
+  },
+  "203081": {
+   "name": "Stamp on the Ground",
+   "group": "20308",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203082": {
+   "name": "With All My Might",
+   "group": "20308",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203092": {
+   "name": "Dirt Straights ◎",
+   "group": "20309",
+   "rarity": 1,
+   "cost": 110
+  },
+  "203093": {
+   "name": "Dirt Straights ○",
+   "group": "20309",
+   "rarity": 1,
+   "cost": 100
+  },
+  "203102": {
+   "name": "Dirt Corners ◎",
+   "group": "20310",
+   "rarity": 1,
+   "cost": 110
+  },
+  "203103": {
+   "name": "Dirt Corners ○",
+   "group": "20310",
+   "rarity": 1,
+   "cost": 100
+  },
+  "101902121": {
+   "name": "Now I'm Hyped!!",
+   "group": "10190212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103703111": {
+   "name": "Ritter von Fuchu",
+   "group": "10370311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103703211": {
+   "name": "Flash Torrent",
+   "group": "10370321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104602121": {
+   "name": "To the Ultimate Stage!",
+   "group": "10460212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105202121": {
+   "name": "I Really Wanna Win!",
+   "group": "10520212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109902111": {
+   "name": "Hometown Medley",
+   "group": "10990211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109902211": {
+   "name": "Plunge into the Northern Sea",
+   "group": "10990221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110001121": {
+   "name": "Veiled Grit",
+   "group": "11000112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "203111": {
+   "name": "Just Rule",
+   "group": "20311",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203112": {
+   "name": "Frontal Breakthrough",
+   "group": "20311",
+   "rarity": 1,
+   "cost": 160
+  },
+  "101161": {
+   "name": "Rose Conquest",
+   "group": "10116",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901161": {
+   "name": "Rose Conquest",
+   "group": "90116",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203121": {
+   "name": "Proof of Strength",
+   "group": "20312",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203122": {
+   "name": "To Greater Heights",
+   "group": "20312",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203132": {
+   "name": "Decisive Blow",
+   "group": "20313",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203141": {
+   "name": "Sharp-Witted Composure",
+   "group": "20314",
+   "rarity": 2,
+   "cost": 200
+  },
+  "203142": {
+   "name": "Self-Restraint",
+   "group": "20314",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203151": {
+   "name": "Pure Instincts",
+   "group": "20315",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203152": {
+   "name": "Bare Passion",
+   "group": "20315",
+   "rarity": 1,
+   "cost": 180
+  },
+  "111601111": {
+   "name": "Step Aside",
+   "group": "11160111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111601211": {
+   "name": "Power Am I",
+   "group": "11160121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111601221": {
+   "name": "A Lady's Domain",
+   "group": "11160122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110471": {
+   "name": "Close Encounters of the Literary Kind",
+   "group": "11047",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910471": {
+   "name": "Close Encounters of the Literary Kind",
+   "group": "91047",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111051": {
+   "name": "Encounter With U",
+   "group": "11105",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911051": {
+   "name": "Encounter With U",
+   "group": "91105",
+   "rarity": 1,
+   "cost": 200
+  },
+  "201313": {
+   "name": "Valiant Flash",
+   "group": "20131",
+   "rarity": 2,
+   "cost": 150
+  },
+  "201632": {
+   "name": "Connection",
+   "group": "20163",
+   "rarity": 2,
+   "cost": 150
+  },
+  "203161": {
+   "name": "Peerless Boldness",
+   "group": "20316",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203162": {
+   "name": "Fearless Advance",
+   "group": "20316",
+   "rarity": 1,
+   "cost": 160
+  },
+  "100501221": {
+   "name": "For a Sparkling Miracle",
+   "group": "10050122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104001221": {
+   "name": "To the Finale's Forefront",
+   "group": "10400122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104702111": {
+   "name": "Heroic Radiance",
+   "group": "10470211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104702211": {
+   "name": "The Stormforged Hero Advances",
+   "group": "10470221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105301121": {
+   "name": "Dragon and Tiger's Battle",
+   "group": "10530112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110502111": {
+   "name": "Luminous Spectrum",
+   "group": "11050211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110502211": {
+   "name": "METI Resonance",
+   "group": "11050221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101101": {
+   "name": "Guiding Sea",
+   "group": "10110",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901101": {
+   "name": "Guiding Sea",
+   "group": "90110",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203171": {
+   "name": "Tension and Release",
+   "group": "20317",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203172": {
+   "name": "Switch Over Pro",
+   "group": "20317",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203181": {
+   "name": "Embracing Virtue and Vice",
+   "group": "20318",
+   "rarity": 2,
+   "cost": 190
+  },
+  "203182": {
+   "name": "Contradicting Emotions",
+   "group": "20318",
+   "rarity": 1,
+   "cost": 190
+  },
+  "111001111": {
+   "name": "Become the Foundation",
+   "group": "11100111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111001211": {
+   "name": "Beautiful Transformation",
+   "group": "11100121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101211": {
+   "name": "Lame de Vent",
+   "group": "10121",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901211": {
+   "name": "Lame de Vent",
+   "group": "90121",
+   "rarity": 1,
+   "cost": 200
+  },
+  "300151": {
+   "name": "Oppressive Cage",
+   "group": "30015",
+   "rarity": 1,
+   "cost": 0
+  },
+  "300161": {
+   "name": "Binding Fog",
+   "group": "30016",
+   "rarity": 2,
+   "cost": 0
+  },
+  "112101111": {
+   "name": "Faithful Veillantif",
+   "group": "11210111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112101211": {
+   "name": "Olifant's Roar",
+   "group": "11210121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110421": {
+   "name": "Oh!bento-magic☆",
+   "group": "11042",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910421": {
+   "name": "Oh!bento-magic☆",
+   "group": "91042",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120241": {
+   "name": "HOP STEP♪LOCK ON!",
+   "group": "12024",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920241": {
+   "name": "HOP STEP♪LOCK ON!",
+   "group": "92024",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203201": {
+   "name": "Quick Work",
+   "group": "20320",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203202": {
+   "name": "Not Even a Glimpse",
+   "group": "20320",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203212": {
+   "name": "Free-Spirited",
+   "group": "20321",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203221": {
+   "name": "Breaking Free",
+   "group": "20322",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203222": {
+   "name": "Aggressive",
+   "group": "20322",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203232": {
+   "name": "Restless Step",
+   "group": "20323",
+   "rarity": 1,
+   "cost": 180
+  },
+  "1000017": {
+   "name": "Carnival Bonus",
+   "group": "100001",
+   "rarity": 1,
+   "cost": 0
+  },
+  "102102221": {
+   "name": "'kay then, let's get movin'!",
+   "group": "10210222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102403111": {
+   "name": "Going Ahead☆Tailwind",
+   "group": "10240311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102403211": {
+   "name": "Cockpit Magician",
+   "group": "10240321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104202111": {
+   "name": "Riding the Mistral",
+   "group": "10420211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104202211": {
+   "name": "Shining From The Ocean Floor...☆",
+   "group": "10420221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104802221": {
+   "name": "Simply the Best!",
+   "group": "10480222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107102121": {
+   "name": "Mystic Flame",
+   "group": "10710212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101241": {
+   "name": "Growing Dreams, Pioneer's Path",
+   "group": "10124",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901241": {
+   "name": "Growing Dreams, Pioneer's Path",
+   "group": "90124",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203131": {
+   "name": "Curtain Closer",
+   "group": "20313",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203281": {
+   "name": "Unconscious Shackles",
+   "group": "20328",
+   "rarity": 1,
+   "cost": 0
+  },
+  "112401111": {
+   "name": "Champion's Composure",
+   "group": "11240111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112401211": {
+   "name": "Vanguard's Limelight",
+   "group": "11240121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120231": {
+   "name": "Accumulative Victory",
+   "group": "12023",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920231": {
+   "name": "Accumulative Victory",
+   "group": "92023",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202771": {
+   "name": "Laser-Focused",
+   "group": "20277",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203241": {
+   "name": "Chain Reaction",
+   "group": "20324",
+   "rarity": 2,
+   "cost": 200
+  },
+  "203242": {
+   "name": "Fuse",
+   "group": "20324",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203251": {
+   "name": "Like a Blaze",
+   "group": "20325",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203252": {
+   "name": "Surprise Attack",
+   "group": "20325",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203262": {
+   "name": "Firm Resolve",
+   "group": "20326",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203272": {
+   "name": "Spearhead",
+   "group": "20327",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203301": {
+   "name": "Peak Ferocity",
+   "group": "20330",
+   "rarity": 2,
+   "cost": 140
+  },
+  "203302": {
+   "name": "Fervor",
+   "group": "20330",
+   "rarity": 1,
+   "cost": 140
+  },
+  "203311": {
+   "name": "Flash",
+   "group": "20331",
+   "rarity": 2,
+   "cost": 140
+  },
+  "203312": {
+   "name": "Towards the Light",
+   "group": "20331",
+   "rarity": 1,
+   "cost": 140
+  },
+  "210341": {
+   "name": "For a Fleeting View",
+   "group": "21034",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210342": {
+   "name": "Reproducing a Dream",
+   "group": "21034",
+   "rarity": 1,
+   "cost": 200
+  },
+  "409011": {
+   "name": "Monster Machine",
+   "group": "40901",
+   "rarity": 6,
+   "cost": 0
+  },
+  "409021": {
+   "name": "Recovery Sequence",
+   "group": "40902",
+   "rarity": 6,
+   "cost": 0
+  },
+  "409031": {
+   "name": "All Systems Green",
+   "group": "40903",
+   "rarity": 6,
+   "cost": 0
+  },
+  "409041": {
+   "name": "Limiter Release",
+   "group": "40904",
+   "rarity": 6,
+   "cost": 0
+  },
+  "409051": {
+   "name": "Lead-Preserving Algorithm",
+   "group": "40905",
+   "rarity": 6,
+   "cost": 0
+  },
+  "409061": {
+   "name": "Archline Top Scholar",
+   "group": "40906",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100202121": {
+   "name": "Crossing the Ocean",
+   "group": "10020212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102303111": {
+   "name": "Simulation Glasses: ON",
+   "group": "10230311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102303211": {
+   "name": "Drawing a Neon Trail",
+   "group": "10230321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105501121": {
+   "name": "Marvelous Momentum☆",
+   "group": "10550112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105901121": {
+   "name": "Fluttering Towards Glory",
+   "group": "10590112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120501": {
+   "name": "Overdrive Speed",
+   "group": "12050",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920501": {
+   "name": "Overdrive Speed",
+   "group": "92050",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202881": {
+   "name": "Complete Combustion",
+   "group": "20288",
+   "rarity": 2,
+   "cost": 180
+  },
+  "105003111": {
+   "name": "Zero Latency",
+   "group": "10500311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105003211": {
+   "name": "Indomitable Limit Breaker",
+   "group": "10500321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101111": {
+   "name": "Traced Bloodline, Budding Future",
+   "group": "10111",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901111": {
+   "name": "Traced Bloodline, Budding Future",
+   "group": "90111",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203322": {
+   "name": "Descent",
+   "group": "20332",
+   "rarity": 1,
+   "cost": 120
+  },
+  "203331": {
+   "name": "Thorough Preparation",
+   "group": "20333",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203332": {
+   "name": "Preliminary Preparation",
+   "group": "20333",
+   "rarity": 1,
+   "cost": 160
+  },
+  "111101111": {
+   "name": "Chasing Mother's Likeness",
+   "group": "11110111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111101211": {
+   "name": "Steady Stratagem",
+   "group": "11110121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110331": {
+   "name": "Crystal Mist",
+   "group": "11033",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910331": {
+   "name": "Crystal Mist",
+   "group": "91033",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110771": {
+   "name": "Joy to the World",
+   "group": "11077",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910771": {
+   "name": "Joy to the World",
+   "group": "91077",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203341": {
+   "name": "Pursuer",
+   "group": "20334",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203342": {
+   "name": "Creeping Footsteps",
+   "group": "20334",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203351": {
+   "name": "Brave and Bold",
+   "group": "20335",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203352": {
+   "name": "High Pitch",
+   "group": "20335",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203362": {
+   "name": "Forward Step by Step",
+   "group": "20336",
+   "rarity": 1,
+   "cost": 180
+  },
+  "100303221": {
+   "name": "Easy, Peasy, Lemon Squeezy",
+   "group": "10030322",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103302111": {
+   "name": "On Vultur Cadens' Trail",
+   "group": "10330211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103302211": {
+   "name": "Melting of the Icy Star",
+   "group": "10330221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103602121": {
+   "name": "Noise Cancellation",
+   "group": "10360212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107702111": {
+   "name": "Single-Minded Santa Claus",
+   "group": "10770211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107702211": {
+   "name": "Leave the Dark Nights to Me!",
+   "group": "10770221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101171": {
+   "name": "Allegro of Valor",
+   "group": "10117",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901171": {
+   "name": "Allegro of Valor",
+   "group": "90117",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202931": {
+   "name": "Relentless Approach",
+   "group": "20293",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203411": {
+   "name": "Fruits of Labor",
+   "group": "20341",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203412": {
+   "name": "Steady Effort",
+   "group": "20341",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203421": {
+   "name": "Forthright",
+   "group": "20342",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203422": {
+   "name": "Believe in Yourself",
+   "group": "20342",
+   "rarity": 1,
+   "cost": 180
+  },
+  "111701111": {
+   "name": "Grand Jeté",
+   "group": "11170111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111701211": {
+   "name": "En l'Air",
+   "group": "11170121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120111": {
+   "name": "Naginata Maiden's Dance",
+   "group": "12011",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920111": {
+   "name": "Naginata Maiden's Dance",
+   "group": "92011",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203371": {
+   "name": "Seize the Initiative",
+   "group": "20337",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203372": {
+   "name": "Striking Back",
+   "group": "20337",
+   "rarity": 1,
+   "cost": 180
+  },
+  "101103111": {
+   "name": "Piercing Azure",
+   "group": "10110311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101103211": {
+   "name": "Seizing Victory",
+   "group": "10110321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110571": {
+   "name": "Radiant Stride",
+   "group": "11057",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910571": {
+   "name": "Radiant Stride",
+   "group": "91057",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111041": {
+   "name": "Determined Stroke",
+   "group": "11104",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911041": {
+   "name": "Determined Stroke",
+   "group": "91104",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202971": {
+   "name": "Golden Opportunity",
+   "group": "20297",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203381": {
+   "name": "The Fight's Not Over Yet!",
+   "group": "20338",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203382": {
+   "name": "Pulling Away",
+   "group": "20338",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203391": {
+   "name": "Gallant Figure",
+   "group": "20339",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203392": {
+   "name": "Unprecedented",
+   "group": "20339",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203402": {
+   "name": "Riding the Tailwind",
+   "group": "20340",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203432": {
+   "name": "Dynamic Motion",
+   "group": "20343",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203442": {
+   "name": "Surpassing Ambitions",
+   "group": "20344",
+   "rarity": 1,
+   "cost": 170
+  },
+  "102602121": {
+   "name": "Slightly Sweet Escape",
+   "group": "10260212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105702111": {
+   "name": "Mesmerizing Somersault",
+   "group": "10570211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105702211": {
+   "name": "Step Up and Behold!",
+   "group": "10570221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110402111": {
+   "name": "Dormant Dragon's Rise",
+   "group": "11040211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110402211": {
+   "name": "Dawnborne",
+   "group": "11040221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120041": {
+   "name": "Miraculously Tubular Oracle",
+   "group": "12004",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920041": {
+   "name": "Miraculously Tubular Oracle",
+   "group": "92004",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203452": {
+   "name": "Turning Point",
+   "group": "20345",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203461": {
+   "name": "Preeminent",
+   "group": "20346",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203462": {
+   "name": "Outstanding Step",
+   "group": "20346",
+   "rarity": 1,
+   "cost": 180
+  },
+  "100403111": {
+   "name": "Angelic Garment",
+   "group": "10040311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100403211": {
+   "name": "Shrine Maiden's Dance",
+   "group": "10040321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100791": {
+   "name": "Funabashi Above All!",
+   "group": "10079",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900791": {
+   "name": "Funabashi Above All!",
+   "group": "90079",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203471": {
+   "name": "Furious Sprint",
+   "group": "20347",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203472": {
+   "name": "Overflowing Fighting Spirit",
+   "group": "20347",
+   "rarity": 1,
+   "cost": 180
+  },
+  "107901111": {
+   "name": "Guidance of the Sea Breeze",
+   "group": "10790111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107901211": {
+   "name": "Brave Advance",
+   "group": "10790121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110781": {
+   "name": "Breezy Treat",
+   "group": "11078",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910781": {
+   "name": "Breezy Treat",
+   "group": "91078",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110871": {
+   "name": "Fluffy Fuzzy Hour",
+   "group": "11087",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910871": {
+   "name": "Fluffy Fuzzy Hour",
+   "group": "91087",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203481": {
+   "name": "Initiative",
+   "group": "20348",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203482": {
+   "name": "Unyielding Step",
+   "group": "20348",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203491": {
+   "name": "Fierce Clash",
+   "group": "20349",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203492": {
+   "name": "Flying Sparks",
+   "group": "20349",
+   "rarity": 1,
+   "cost": 170
+  },
+  "106103221": {
+   "name": "First-Class Presence",
+   "group": "10610322",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107802111": {
+   "name": "Dust Devil Manifest",
+   "group": "10780211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107802211": {
+   "name": "Sylph Spirit",
+   "group": "10780221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108702111": {
+   "name": "The Art of Photobombing",
+   "group": "10870211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108702211": {
+   "name": "Please Remember Me, Okay?",
+   "group": "10870221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "10731": {
+   "name": "Steel Your Heart, Tsuyoshi!",
+   "group": "1073",
+   "rarity": 3,
+   "cost": 0
+  },
+  "900731": {
+   "name": "Flames of Unyielding Resolve",
+   "group": "90073",
+   "rarity": 1,
+   "cost": 200
+  },
+  "100731": {
+   "name": "Flames of Unyielding Resolve",
+   "group": "10073",
+   "rarity": 4,
+   "cost": 0
+  },
+  "201323": {
+   "name": "Bravery Slash",
+   "group": "20132",
+   "rarity": 2,
+   "cost": 150
+  },
+  "107301111": {
+   "name": "Slash of a Thousand Trials",
+   "group": "10730111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107301211": {
+   "name": "Surging Crescent Moon",
+   "group": "10730121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101151": {
+   "name": "None Shall Object My Rule",
+   "group": "10115",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901151": {
+   "name": "None Shall Object My Rule",
+   "group": "90115",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203101": {
+   "name": "Sandstorm Slash",
+   "group": "20310",
+   "rarity": 2,
+   "cost": 150
+  },
+  "203431": {
+   "name": "Brilliant Mind",
+   "group": "20343",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203501": {
+   "name": "Unprecedented Prodigy",
+   "group": "20350",
+   "rarity": 2,
+   "cost": 200
+  },
+  "203502": {
+   "name": "Peerless",
+   "group": "20350",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203511": {
+   "name": "Domineering Glare",
+   "group": "20351",
+   "rarity": 2,
+   "cost": 200
+  },
+  "203512": {
+   "name": "High Ambitions",
+   "group": "20351",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203522": {
+   "name": "Glimpse of Light",
+   "group": "20352",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203532": {
+   "name": "Gateway to Success",
+   "group": "20353",
+   "rarity": 1,
+   "cost": 120
+  },
+  "210351": {
+   "name": "Forger of Legends",
+   "group": "21035",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210352": {
+   "name": "Herald of a New Age",
+   "group": "21035",
+   "rarity": 1,
+   "cost": 200
+  },
+  "410011": {
+   "name": "Advent of the Legends",
+   "group": "41001",
+   "rarity": 6,
+   "cost": 0
+  },
+  "410021": {
+   "name": "Ahead of the Gale",
+   "group": "41002",
+   "rarity": 6,
+   "cost": 0
+  },
+  "410031": {
+   "name": "Crossroads of Revolution",
+   "group": "41003",
+   "rarity": 6,
+   "cost": 0
+  },
+  "410041": {
+   "name": "Pioneer of Dreams",
+   "group": "41004",
+   "rarity": 6,
+   "cost": 0
+  },
+  "410051": {
+   "name": "Guidance of Many Moons",
+   "group": "41005",
+   "rarity": 6,
+   "cost": 0
+  },
+  "410061": {
+   "name": "Soar Above The Clouds",
+   "group": "41006",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102902221": {
+   "name": "Winter's Beauty Under the Waning Moon",
+   "group": "10290222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105102221": {
+   "name": "Blooming in Sickness and in Health",
+   "group": "10510222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111501111": {
+   "name": "My Will is Divine",
+   "group": "11150111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111501211": {
+   "name": "Sovereign's Dominion",
+   "group": "11150121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111501221": {
+   "name": "You Shall Kneel in Reverence",
+   "group": "11150122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101311": {
+   "name": "¡Qué alegría!",
+   "group": "10131",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901311": {
+   "name": "¡Qué alegría!",
+   "group": "90131",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203541": {
+   "name": "Carefree Stride",
+   "group": "20354",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203542": {
+   "name": "Footloose",
+   "group": "20354",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203552": {
+   "name": "Step Up",
+   "group": "20355",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203562": {
+   "name": "Fierce Struggle",
+   "group": "20356",
+   "rarity": 1,
+   "cost": 170
+  },
+  "113101111": {
+   "name": "I'll Go the Extra Mile!!",
+   "group": "11310111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113101211": {
+   "name": "Thousand Mile Shout",
+   "group": "11310121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100961": {
+   "name": "Deceive Thy Foe and Be Certain of Victory",
+   "group": "10096",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900961": {
+   "name": "Deceive Thy Foe and Be Certain of Victory",
+   "group": "90096",
+   "rarity": 1,
+   "cost": 200
+  },
+  "109601111": {
+   "name": "Fierce as Fire",
+   "group": "10960111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109601211": {
+   "name": "Decisive Battle",
+   "group": "10960121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110841": {
+   "name": "Terpsichore of the Abyss",
+   "group": "11084",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910841": {
+   "name": "Terpsichore of the Abyss",
+   "group": "91084",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111071": {
+   "name": "Romantic Horizon",
+   "group": "11107",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911071": {
+   "name": "Romantic Horizon",
+   "group": "91107",
+   "rarity": 1,
+   "cost": 200
+  },
+  "200024": {
+   "name": "Counterclockwise Demon",
+   "group": "20002",
+   "rarity": 2,
+   "cost": 130
+  },
+  "201183": {
+   "name": "Wind Slash",
+   "group": "20118",
+   "rarity": 2,
+   "cost": 150
+  },
+  "203091": {
+   "name": "Sandstorm Flash",
+   "group": "20309",
+   "rarity": 2,
+   "cost": 150
+  },
+  "203571": {
+   "name": "Breach",
+   "group": "20357",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203572": {
+   "name": "Foothold",
+   "group": "20357",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203582": {
+   "name": "Capture",
+   "group": "20358",
+   "rarity": 1,
+   "cost": 190
+  },
+  "1400021": {
+   "name": "Legendary Accel",
+   "group": "140002",
+   "rarity": 5,
+   "cost": 0
+  },
+  "103402221": {
+   "name": "Fleet Foot of Idaten",
+   "group": "10340222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108402111": {
+   "name": "Attack of Ares",
+   "group": "10840211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108402211": {
+   "name": "Arrow of Artemis",
+   "group": "10840221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110702111": {
+   "name": "True Wire-to-Wire!",
+   "group": "11070211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110702211": {
+   "name": "Easygoing Grand Voyage",
+   "group": "11070221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110701": {
+   "name": "Driven by Light, the Heavenly Wolf Hunts",
+   "group": "11070",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910701": {
+   "name": "Driven by Light, the Heavenly Wolf Hunts",
+   "group": "91070",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203591": {
+   "name": "Independence",
+   "group": "20359",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203592": {
+   "name": "Pushing Through!",
+   "group": "20359",
+   "rarity": 1,
+   "cost": 180
+  },
+  "107002111": {
+   "name": "I Like a Rough Road",
+   "group": "10700211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107002211": {
+   "name": "Beat the Stars",
+   "group": "10700221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101271": {
+   "name": "Target Acquired! Serving Justice!",
+   "group": "10127",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901271": {
+   "name": "Target Acquired! Serving Justice!",
+   "group": "90127",
+   "rarity": 1,
+   "cost": 200
+  },
+  "112701111": {
+   "name": "Anpan and Milk",
+   "group": "11270111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112701211": {
+   "name": "The Fierce Beast Howls at the Sun",
+   "group": "11270121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110981": {
+   "name": "Parade of the Five Heavenly Beasts",
+   "group": "11098",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910981": {
+   "name": "Parade of the Five Heavenly Beasts",
+   "group": "91098",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120461": {
+   "name": "Forward March!",
+   "group": "12046",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920461": {
+   "name": "Forward March!",
+   "group": "92046",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202254": {
+   "name": "Exchange Races Demon",
+   "group": "20225",
+   "rarity": 2,
+   "cost": 130
+  },
+  "203601": {
+   "name": "Magnificent Sand Stride",
+   "group": "20360",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203602": {
+   "name": "Sand Stride",
+   "group": "20360",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203611": {
+   "name": "Sum of Small Efforts",
+   "group": "20361",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203612": {
+   "name": "Diligence",
+   "group": "20361",
+   "rarity": 1,
+   "cost": 170
+  },
+  "104603111": {
+   "name": "Taking Center Stage!",
+   "group": "10460311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104603211": {
+   "name": "Fanservice For You☆",
+   "group": "10460321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109802111": {
+   "name": "The Yellow Dragon Ascends",
+   "group": "10980211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109802211": {
+   "name": "Lucky Race Charm",
+   "group": "10980221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109901221": {
+   "name": "Give Your All, Star of Tomakomai!",
+   "group": "10990122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100901": {
+   "name": "Queen's Rebirth",
+   "group": "10090",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900901": {
+   "name": "Queen's Rebirth",
+   "group": "90090",
+   "rarity": 1,
+   "cost": 200
+  },
+  "109001111": {
+   "name": "Indomitable Queen",
+   "group": "10900111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109001211": {
+   "name": "I'm a Big Sis After All",
+   "group": "10900121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101321": {
+   "name": "Circulating Love♡",
+   "group": "10132",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901321": {
+   "name": "Circulating Love♡",
+   "group": "90132",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203621": {
+   "name": "Straight Heart",
+   "group": "20362",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203622": {
+   "name": "Straight Steps",
+   "group": "20362",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203631": {
+   "name": "One and Only",
+   "group": "20363",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203632": {
+   "name": "Dream-Fulfilling Challenge",
+   "group": "20363",
+   "rarity": 1,
+   "cost": 180
+  },
+  "113201111": {
+   "name": "Streaming ♡ Rush",
+   "group": "11320111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113201211": {
+   "name": "Like and Comment!",
+   "group": "11320121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110861": {
+   "name": "Everlasting Knot",
+   "group": "11086",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910861": {
+   "name": "Everlasting Knot",
+   "group": "91086",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111101": {
+   "name": "Perennial Babbles",
+   "group": "11110",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911101": {
+   "name": "Perennial Babbles",
+   "group": "91110",
+   "rarity": 1,
+   "cost": 200
+  },
+  "106003221": {
+   "name": "Pump-Up Pro",
+   "group": "10600322",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108602111": {
+   "name": "Limitless Love",
+   "group": "10860211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108602211": {
+   "name": "Conqueror of Banquets",
+   "group": "10860221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111002111": {
+   "name": "None Can Block Glory's Advance",
+   "group": "11100211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111002211": {
+   "name": "Vow of White Cloth",
+   "group": "11100221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101331": {
+   "name": "Weaving History",
+   "group": "10133",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901331": {
+   "name": "Weaving History",
+   "group": "90133",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203441": {
+   "name": "To the Stage of Dreams",
+   "group": "20344",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203642": {
+   "name": "Luminance",
+   "group": "20364",
+   "rarity": 1,
+   "cost": 180
+  },
+  "113301111": {
+   "name": "Forever and Ever",
+   "group": "11330111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113301211": {
+   "name": "A Page of Creation",
+   "group": "11330121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120401": {
+   "name": "Silent Sunset Gold",
+   "group": "12040",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920401": {
+   "name": "Silent Sunset Gold",
+   "group": "92040",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203361": {
+   "name": "Proven Mettle",
+   "group": "20336",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203651": {
+   "name": "Pathfinder",
+   "group": "20365",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203652": {
+   "name": "Find a Way!",
+   "group": "20365",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203661": {
+   "name": "Long Haul",
+   "group": "20366",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203662": {
+   "name": "Trekker",
+   "group": "20366",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203671": {
+   "name": "Heat Haze",
+   "group": "20367",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203672": {
+   "name": "Simmering Heat",
+   "group": "20367",
+   "rarity": 1,
+   "cost": 180
+  },
+  "210361": {
+   "name": "Guided by Instinct",
+   "group": "21036",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210362": {
+   "name": "Be Myself",
+   "group": "21036",
+   "rarity": 1,
+   "cost": 200
+  },
+  "411011": {
+   "name": "Trails of Pioneers",
+   "group": "41101",
+   "rarity": 6,
+   "cost": 0
+  },
+  "411021": {
+   "name": "Trials into the Unknown",
+   "group": "41102",
+   "rarity": 6,
+   "cost": 0
+  },
+  "411031": {
+   "name": "Unyielding Survivalist Spirit",
+   "group": "41103",
+   "rarity": 6,
+   "cost": 0
+  },
+  "411041": {
+   "name": "Earth-Shaking Dash",
+   "group": "41104",
+   "rarity": 6,
+   "cost": 0
+  },
+  "411051": {
+   "name": "Wild at Heart",
+   "group": "41105",
+   "rarity": 6,
+   "cost": 0
+  },
+  "411061": {
+   "name": "Nature's Rhythm",
+   "group": "41106",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101202221": {
+   "name": "Strike of an Oath",
+   "group": "10120222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102702221": {
+   "name": "Behold My Courageous Advance",
+   "group": "10270222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104003111": {
+   "name": "Wild Runway",
+   "group": "10400311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104003211": {
+   "name": "Golden Flare",
+   "group": "10400321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120311": {
+   "name": "Full-Throttle Cyclone!",
+   "group": "12031",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920311": {
+   "name": "Full-Throttle Cyclone!",
+   "group": "92031",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203681": {
+   "name": "Latent Fighting Spirit",
+   "group": "20368",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203682": {
+   "name": "Ceaseless Training",
+   "group": "20368",
+   "rarity": 1,
+   "cost": 170
+  },
+  "103103111": {
+   "name": "To the Best View!",
+   "group": "10310311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103103211": {
+   "name": "Let's Meet Under the Blue Sky!",
+   "group": "10310321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101131": {
+   "name": "Hop Step Gotcha ♡",
+   "group": "10113",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901131": {
+   "name": "Hop Step Gotcha ♡",
+   "group": "90113",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111091": {
+   "name": "Shine on Forever",
+   "group": "11109",
+   "rarity": 5,
+   "cost": 0
+  },
+  "92111091": {
+   "name": "Shine on Forever",
+   "group": "9211109",
+   "rarity": 6,
+   "cost": 0
+  },
+  "203691": {
+   "name": "Hyper Excitement",
+   "group": "20369",
+   "rarity": 1,
+   "cost": 0
+  },
+  "203721": {
+   "name": "The Future in My Hands",
+   "group": "20372",
+   "rarity": 2,
+   "cost": 360
+  },
+  "110902111": {
+   "name": "Hope Comes Around",
+   "group": "11090211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110902211": {
+   "name": "Tiara Dive!",
+   "group": "11090221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111301111": {
+   "name": "Love Me ☆ Parade",
+   "group": "11130111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111301211": {
+   "name": "Let Me Win Pleeease ♥",
+   "group": "11130121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110881": {
+   "name": "Summer Thunder Cascade!",
+   "group": "11088",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910881": {
+   "name": "Summer Thunder Cascade!",
+   "group": "91088",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110891": {
+   "name": "Tidebreaker",
+   "group": "11089",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910891": {
+   "name": "Tidebreaker",
+   "group": "91089",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203702": {
+   "name": "Take the Plunge",
+   "group": "20370",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203711": {
+   "name": "Showdown",
+   "group": "20371",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203712": {
+   "name": "One Brave Step",
+   "group": "20371",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203731": {
+   "name": "Energetic",
+   "group": "20373",
+   "rarity": 2,
+   "cost": 200
+  },
+  "203732": {
+   "name": "Enthusiastic",
+   "group": "20373",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203741": {
+   "name": "Moment of Opportunity",
+   "group": "20374",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203742": {
+   "name": "Exploit the Gap",
+   "group": "20374",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203751": {
+   "name": "Afterimage",
+   "group": "20375",
+   "rarity": 2,
+   "cost": 140
+  },
+  "203752": {
+   "name": "Chasing the Shadow",
+   "group": "20375",
+   "rarity": 1,
+   "cost": 140
+  },
+  "203762": {
+   "name": "Give Chase",
+   "group": "20376",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203772": {
+   "name": "Unwavering Heart",
+   "group": "20377",
+   "rarity": 1,
+   "cost": 160
+  },
+  "100902121": {
+   "name": "Scarlet Radiance",
+   "group": "10090212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108802111": {
+   "name": "Dazzling Illusion",
+   "group": "10880211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108802211": {
+   "name": "Waveriding Finale",
+   "group": "10880221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108902111": {
+   "name": "Marine Blue Liner",
+   "group": "10890211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108902211": {
+   "name": "Not My Usual Self!",
+   "group": "10890221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110201221": {
+   "name": "Esplosione",
+   "group": "11020122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110911": {
+   "name": "Je t'aime ☆ Vacances",
+   "group": "11091",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910911": {
+   "name": "Je t'aime ☆ Vacances",
+   "group": "91091",
+   "rarity": 1,
+   "cost": 200
+  },
+  "109102111": {
+   "name": "Desert Jewel's Allure",
+   "group": "10910211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109102211": {
+   "name": "Onward! To the Sea!",
+   "group": "10910221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100971": {
+   "name": "Scarlet Lily's Elation",
+   "group": "10097",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900971": {
+   "name": "Scarlet Lily's Elation",
+   "group": "90097",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203781": {
+   "name": "Impulse",
+   "group": "20378",
+   "rarity": 1,
+   "cost": 320
+  },
+  "203791": {
+   "name": "Killer Instict",
+   "group": "20379",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203792": {
+   "name": "Belligerent",
+   "group": "20379",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203801": {
+   "name": "Unshackled Passion",
+   "group": "20380",
+   "rarity": 2,
+   "cost": 200
+  },
+  "203802": {
+   "name": "Unquenched Longing",
+   "group": "20380",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203812": {
+   "name": "Mental Strength",
+   "group": "20381",
+   "rarity": 1,
+   "cost": 120
+  },
+  "203822": {
+   "name": "Beast Within",
+   "group": "20382",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203831": {
+   "name": "Natural Talent",
+   "group": "20383",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203832": {
+   "name": "Aim for the Summit",
+   "group": "20383",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203841": {
+   "name": "Brains and Beauty",
+   "group": "20384",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203842": {
+   "name": "Model Student",
+   "group": "20384",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203851": {
+   "name": "Curiosity",
+   "group": "20385",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203852": {
+   "name": "Intrigued",
+   "group": "20385",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203861": {
+   "name": "Freewheeling",
+   "group": "20386",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203862": {
+   "name": "Carefree Step",
+   "group": "20386",
+   "rarity": 1,
+   "cost": 180
+  },
+  "109701111": {
+   "name": "Crimson Stirring",
+   "group": "10970111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109701211": {
+   "name": "Untold Vow",
+   "group": "10970121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109701221": {
+   "name": "Awakened Desire",
+   "group": "10970122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110931": {
+   "name": "Miracle, Hopes, Melody",
+   "group": "11093",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910931": {
+   "name": "Miracle, Hopes, Melody",
+   "group": "91093",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111061": {
+   "name": "A Small Miracle for You♪",
+   "group": "11106",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911061": {
+   "name": "A Small Miracle for You♪",
+   "group": "91106",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203761": {
+   "name": "Swift Decision",
+   "group": "20376",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203871": {
+   "name": "Thunderflash",
+   "group": "20387",
+   "rarity": 2,
+   "cost": 120
+  },
+  "203872": {
+   "name": "Bouncy Step",
+   "group": "20387",
+   "rarity": 1,
+   "cost": 120
+  },
+  "203881": {
+   "name": "Foregone Conclusion",
+   "group": "20388",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203882": {
+   "name": "In No Time",
+   "group": "20388",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203892": {
+   "name": "Heat Up",
+   "group": "20389",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203902": {
+   "name": "Nosedive",
+   "group": "20390",
+   "rarity": 1,
+   "cost": 120
+  },
+  "102201121": {
+   "name": "Delightful Memory",
+   "group": "10220112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "103902121": {
+   "name": "The Bestest Princess",
+   "group": "10390212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104402121": {
+   "name": "Nox Lumina",
+   "group": "10440212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109302111": {
+   "name": "Keep Your Eyes on Me",
+   "group": "10930211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109302211": {
+   "name": "Comet-Colored Flutter",
+   "group": "10930221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110602111": {
+   "name": "Coming Through♪",
+   "group": "11060211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110602211": {
+   "name": "Big Comeback Time!?",
+   "group": "11060221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100811": {
+   "name": "Punkish Bite",
+   "group": "10081",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900811": {
+   "name": "Punkish Bite",
+   "group": "90081",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203911": {
+   "name": "Radiant Treasure",
+   "group": "20391",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203912": {
+   "name": "With Pride",
+   "group": "20391",
+   "rarity": 1,
+   "cost": 170
+  },
+  "203922": {
+   "name": "Prelude",
+   "group": "20392",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203972": {
+   "name": "No Concern for Appearances",
+   "group": "20397",
+   "rarity": 1,
+   "cost": 160
+  },
+  "203982": {
+   "name": "Vitality",
+   "group": "20398",
+   "rarity": 1,
+   "cost": 180
+  },
+  "108101111": {
+   "name": "Whack Them Silly!",
+   "group": "10810111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108101211": {
+   "name": "I'll Take Anyone On!",
+   "group": "10810121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100951": {
+   "name": "Because I Believe",
+   "group": "10095",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900951": {
+   "name": "Because I Believe",
+   "group": "90095",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203931": {
+   "name": "Battle-Hardened",
+   "group": "20393",
+   "rarity": 2,
+   "cost": 160
+  },
+  "203932": {
+   "name": "Step Toward Mastery",
+   "group": "20393",
+   "rarity": 1,
+   "cost": 160
+  },
+  "109501111": {
+   "name": "Limitless",
+   "group": "10950111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109501211": {
+   "name": "Bred in the Bone",
+   "group": "10950121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110281": {
+   "name": "Sugar Parade: Start!",
+   "group": "11028",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910281": {
+   "name": "Sugar Parade: Start!",
+   "group": "91028",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110551": {
+   "name": "Bravo ☆ Wonder Doll!",
+   "group": "11055",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910551": {
+   "name": "Bravo ☆ Wonder Doll!",
+   "group": "91055",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203941": {
+   "name": "Don't Blink!",
+   "group": "20394",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203942": {
+   "name": "Electrifying Run",
+   "group": "20394",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203951": {
+   "name": "Wonderkid",
+   "group": "20395",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203952": {
+   "name": "Natural Genius",
+   "group": "20395",
+   "rarity": 1,
+   "cost": 180
+  },
+  "203961": {
+   "name": "Steadfast Spirit",
+   "group": "20396",
+   "rarity": 2,
+   "cost": 170
+  },
+  "203962": {
+   "name": "Resolute Stance",
+   "group": "20396",
+   "rarity": 1,
+   "cost": 170
+  },
+  "102802111": {
+   "name": "Beckoning Sugar Lantern",
+   "group": "10280211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102802211": {
+   "name": "Fuel Up ☆ Pumpkin Power!",
+   "group": "10280221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105502111": {
+   "name": "Sparkle ☆ Dolly Stage",
+   "group": "10550211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105502211": {
+   "name": "Marvelous Showtime ♪",
+   "group": "10550221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108501121": {
+   "name": "My Clan's Code of Honor",
+   "group": "10850112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120481": {
+   "name": "Sick Moves ☆ Juggle Beat",
+   "group": "12048",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920481": {
+   "name": "Sick Moves ☆ Juggle Beat",
+   "group": "92048",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203991": {
+   "name": "Blooming",
+   "group": "20399",
+   "rarity": 2,
+   "cost": 180
+  },
+  "203992": {
+   "name": "Time to Awaken",
+   "group": "20399",
+   "rarity": 1,
+   "cost": 180
+  },
+  "104803111": {
+   "name": "Hop On ☆ Hype Train",
+   "group": "10480311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104803211": {
+   "name": "Now's the Time to Go Wild!",
+   "group": "10480321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100921": {
+   "name": "My Flame Lights the Way",
+   "group": "10092",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900921": {
+   "name": "My Flame Lights the Way",
+   "group": "90092",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204051": {
+   "name": "Soul Ablaze",
+   "group": "20405",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204052": {
+   "name": "With a Light in My Heart",
+   "group": "20405",
+   "rarity": 1,
+   "cost": 180
+  },
+  "109201111": {
+   "name": "I Wanna Win Too!!",
+   "group": "10920111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109201211": {
+   "name": "Ignite This Stage",
+   "group": "10920121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110801": {
+   "name": "Geothermal Overdrive",
+   "group": "11080",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910801": {
+   "name": "Geothermal Overdrive",
+   "group": "91080",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203981": {
+   "name": "Heroic Energy",
+   "group": "20398",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204001": {
+   "name": "Surging Spirit",
+   "group": "20400",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204002": {
+   "name": "Stubborn",
+   "group": "20400",
+   "rarity": 1,
+   "cost": 180
+  },
+  "210371": {
+   "name": "Miracle of Recreation",
+   "group": "21037",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210372": {
+   "name": "Rest and Rise",
+   "group": "21037",
+   "rarity": 1,
+   "cost": 200
+  },
+  "412011": {
+   "name": "Hot Spring Dash",
+   "group": "41201",
+   "rarity": 6,
+   "cost": 0
+  },
+  "412021": {
+   "name": "First in the Bath!",
+   "group": "41202",
+   "rarity": 6,
+   "cost": 0
+  },
+  "412031": {
+   "name": "Geyser Spirit",
+   "group": "41203",
+   "rarity": 6,
+   "cost": 0
+  },
+  "412041": {
+   "name": "Bathe in Moderation",
+   "group": "41204",
+   "rarity": 6,
+   "cost": 0
+  },
+  "412051": {
+   "name": "Secret Onsen Power",
+   "group": "41205",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100401221": {
+   "name": "Break Through the Red Zone",
+   "group": "10040122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108002111": {
+   "name": "Victory Path Domination",
+   "group": "10800211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108002211": {
+   "name": "Not Gonna Miss This Chance☆",
+   "group": "10800221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111001": {
+   "name": "Bathkeeper's Heart of Zen",
+   "group": "11100",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911001": {
+   "name": "Bathkeeper's Heart of Zen",
+   "group": "91100",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204092": {
+   "name": "Running is Winning!",
+   "group": "20409",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204101": {
+   "name": "Earthshaker",
+   "group": "20410",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204102": {
+   "name": "Thunderous Footfall",
+   "group": "20410",
+   "rarity": 1,
+   "cost": 170
+  },
+  "204111": {
+   "name": "Floating with the Tide",
+   "group": "20411",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204112": {
+   "name": "No Stagnation",
+   "group": "20411",
+   "rarity": 1,
+   "cost": 180
+  },
+  "110002111": {
+   "name": "Ground-Shaking Geyser",
+   "group": "11000211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110002211": {
+   "name": "Follow the Wind, Follow the Water",
+   "group": "11000221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101141": {
+   "name": "To Our Vista",
+   "group": "10114",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901141": {
+   "name": "To Our Vista",
+   "group": "90114",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204061": {
+   "name": "Mettlesome",
+   "group": "20406",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204062": {
+   "name": "With Dignity",
+   "group": "20406",
+   "rarity": 1,
+   "cost": 170
+  },
+  "111401111": {
+   "name": "When Our Promise Comes True",
+   "group": "11140111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111401211": {
+   "name": "Sincere-Hearted Radiance",
+   "group": "11140121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110491": {
+   "name": "Wager on the Holy Night Stars",
+   "group": "11049",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910491": {
+   "name": "Wager on the Holy Night Stars",
+   "group": "91049",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111191": {
+   "name": "Dreaming of the Silver World",
+   "group": "11119",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911191": {
+   "name": "Dreaming of the Silver World",
+   "group": "91119",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202891": {
+   "name": "Clear Mind",
+   "group": "20289",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204012": {
+   "name": "Brute Force",
+   "group": "20401",
+   "rarity": 1,
+   "cost": 190
+  },
+  "101802221": {
+   "name": "Trajectory to the Future",
+   "group": "10180222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104902111": {
+   "name": "All in on One Bet",
+   "group": "10490211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104902211": {
+   "name": "Gambler's Stratagem",
+   "group": "10490221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109301121": {
+   "name": "Shooting Star's Trail",
+   "group": "10930112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111902111": {
+   "name": "Smiling Behind Snowy Dusk",
+   "group": "11190211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111902211": {
+   "name": "Now Then, Let's Conclude This",
+   "group": "11190221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120061": {
+   "name": "Ashen Trail: Cinderella Gray",
+   "group": "12006",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920061": {
+   "name": "Ashen Trail: Cinderella Gray",
+   "group": "92006",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204022": {
+   "name": "Crucial Stage",
+   "group": "20402",
+   "rarity": 1,
+   "cost": 160
+  },
+  "204082": {
+   "name": "Ride the Momentum",
+   "group": "20408",
+   "rarity": 1,
+   "cost": 120
+  },
+  "100603111": {
+   "name": "Undying Flame",
+   "group": "10060311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100603211": {
+   "name": "Let Your Name Shake Heaven and Earth",
+   "group": "10060321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100603221": {
+   "name": "The Ashen Monster",
+   "group": "10060322",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101351": {
+   "name": "In Search of Gold",
+   "group": "10135",
+   "rarity": 5,
+   "cost": 0
+  },
+  "91101351": {
+   "name": "In Search of Gold",
+   "group": "9110135",
+   "rarity": 6,
+   "cost": 0
+  },
+  "204121": {
+   "name": "To the Far Beyond",
+   "group": "20412",
+   "rarity": 2,
+   "cost": 200
+  },
+  "204122": {
+   "name": "Putting All on the Line",
+   "group": "20412",
+   "rarity": 1,
+   "cost": 200
+  },
+  "113501111": {
+   "name": "Unfinished Journey",
+   "group": "11350111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113501211": {
+   "name": "When the Clock Hands Cross",
+   "group": "11350121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113501221": {
+   "name": "Traveler's Knowledge",
+   "group": "11350122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110631": {
+   "name": "Spinning Top of Longevity",
+   "group": "11063",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910631": {
+   "name": "Spinning Top of Longevity",
+   "group": "91063",
+   "rarity": 1,
+   "cost": 200
+  },
+  "110761": {
+   "name": "Spring Light: Bon Appétit",
+   "group": "11076",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910761": {
+   "name": "Spring Light: Bon Appétit",
+   "group": "91076",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204031": {
+   "name": "10000 Days of Practice",
+   "group": "20403",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204032": {
+   "name": "Spare No Effort",
+   "group": "20403",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204041": {
+   "name": "Crowning Beauty",
+   "group": "20404",
+   "rarity": 2,
+   "cost": 120
+  },
+  "204042": {
+   "name": "Gorgeous Step",
+   "group": "20404",
+   "rarity": 1,
+   "cost": 120
+  },
+  "204071": {
+   "name": "Smooth Sailing",
+   "group": "20407",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204072": {
+   "name": "With Feelings Aboard",
+   "group": "20407",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204141": {
+   "name": "Stout-Hearted",
+   "group": "20414",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204142": {
+   "name": "Overflowing Vitality",
+   "group": "20414",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204162": {
+   "name": "Committed Push",
+   "group": "20416",
+   "rarity": 1,
+   "cost": 180
+  },
+  "101701121": {
+   "name": "Unclouded Noble Path",
+   "group": "10170112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105602121": {
+   "name": "Lucky Mad Rush!",
+   "group": "10560212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106302111": {
+   "name": "Rowing Beneath Plum Blossoms",
+   "group": "10630211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106302211": {
+   "name": "Treading the Spring Path",
+   "group": "10630221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107602111": {
+   "name": "First Sky, Flower Feast",
+   "group": "10760211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107602211": {
+   "name": "Spring Awakened: Lumière",
+   "group": "10760221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111241": {
+   "name": "Clear the Haze, Seize the Morning",
+   "group": "11124",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911241": {
+   "name": "Clear the Haze, Seize the Morning",
+   "group": "91124",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203231": {
+   "name": "Explosive Fighting Spirit",
+   "group": "20323",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204131": {
+   "name": "Determination Brings Success",
+   "group": "20413",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204132": {
+   "name": "Be Ambitious",
+   "group": "20413",
+   "rarity": 1,
+   "cost": 180
+  },
+  "112402111": {
+   "name": "Wind in My Back",
+   "group": "11240211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112402211": {
+   "name": "Explosive Maverick",
+   "group": "11240221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101371": {
+   "name": "Imagination × Creation = ∞",
+   "group": "10137",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901371": {
+   "name": "Imagination × Creation = ∞",
+   "group": "90137",
+   "rarity": 1,
+   "cost": 200
+  },
+  "202611": {
+   "name": "Inspiration",
+   "group": "20261",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204021": {
+   "name": "Once in a Lifetime",
+   "group": "20402",
+   "rarity": 2,
+   "cost": 160
+  },
+  "113701111": {
+   "name": "Brush Up!",
+   "group": "11370111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113701211": {
+   "name": "Emergency Reprint",
+   "group": "11370121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111021": {
+   "name": "Che Piacevole!",
+   "group": "11102",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911021": {
+   "name": "Che Piacevole!",
+   "group": "91102",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120101": {
+   "name": "Have S'more Love!",
+   "group": "12010",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920101": {
+   "name": "Have S'more Love!",
+   "group": "92010",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203701": {
+   "name": "Gordian Cut",
+   "group": "20370",
+   "rarity": 2,
+   "cost": 160
+  },
+  "204151": {
+   "name": "Breakaway!",
+   "group": "20415",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204152": {
+   "name": "The Only Way is Forward",
+   "group": "20415",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204161": {
+   "name": "Headlong Charge",
+   "group": "20416",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204172": {
+   "name": "Lively",
+   "group": "20417",
+   "rarity": 1,
+   "cost": 170
+  },
+  "204202": {
+   "name": "Strategist",
+   "group": "20420",
+   "rarity": 1,
+   "cost": 180
+  },
+  "100402121": {
+   "name": "Beach Cutey Umamusume",
+   "group": "10040212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101003111": {
+   "name": "Sheepy, Go!",
+   "group": "10100311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101003211": {
+   "name": "Sheep Stampede!",
+   "group": "10100321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110202111": {
+   "name": "Musica Scintillante",
+   "group": "11020211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110202211": {
+   "name": "Dono di Flora!",
+   "group": "11020221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110901121": {
+   "name": "Watch Me Do It!",
+   "group": "11090112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "11031": {
+   "name": "Showcase Time!",
+   "group": "1103",
+   "rarity": 3,
+   "cost": 0
+  },
+  "901031": {
+   "name": "Absolute Strongest ☆ Showcase Time!",
+   "group": "90103",
+   "rarity": 1,
+   "cost": 200
+  },
+  "101031": {
+   "name": "Absolute Strongest ☆ Showcase Time!",
+   "group": "10103",
+   "rarity": 4,
+   "cost": 0
+  },
+  "204081": {
+   "name": "All-Out Effort",
+   "group": "20408",
+   "rarity": 2,
+   "cost": 120
+  },
+  "110301111": {
+   "name": "Phantom Technician",
+   "group": "11030111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110301211": {
+   "name": "Recognition: Trending!",
+   "group": "11030121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101291": {
+   "name": "Peerless Heroine",
+   "group": "10129",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901291": {
+   "name": "Peerless Heroine",
+   "group": "90129",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204181": {
+   "name": "Uncharted Heights",
+   "group": "20418",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204182": {
+   "name": "Giant Stride",
+   "group": "20418",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204191": {
+   "name": "Innovation",
+   "group": "20419",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204192": {
+   "name": "Approach",
+   "group": "20419",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204211": {
+   "name": "Paradigm Shift",
+   "group": "20421",
+   "rarity": 2,
+   "cost": 190
+  },
+  "204212": {
+   "name": "Outstanding Run",
+   "group": "20421",
+   "rarity": 1,
+   "cost": 190
+  },
+  "204222": {
+   "name": "One More Push",
+   "group": "20422",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204232": {
+   "name": "Santa Anita Racetrack ◎",
+   "group": "20423",
+   "rarity": 1,
+   "cost": 90
+  },
+  "204233": {
+   "name": "Santa Anita Racetrack ○",
+   "group": "20423",
+   "rarity": 1,
+   "cost": 70
+  },
+  "204234": {
+   "name": "Santa Anita Racetrack ×",
+   "group": "20423",
+   "rarity": 1,
+   "cost": 40
+  },
+  "204242": {
+   "name": "Del Mar Racetrack ◎",
+   "group": "20424",
+   "rarity": 1,
+   "cost": 90
+  },
+  "204243": {
+   "name": "Del Mar Racetrack ○",
+   "group": "20424",
+   "rarity": 1,
+   "cost": 70
+  },
+  "204244": {
+   "name": "Del Mar Racetrack ×",
+   "group": "20424",
+   "rarity": 1,
+   "cost": 40
+  },
+  "210381": {
+   "name": "Struggle Leads to Glory",
+   "group": "21038",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210382": {
+   "name": "American Dream",
+   "group": "21038",
+   "rarity": 1,
+   "cost": 200
+  },
+  "413011": {
+   "name": "Aiming for Stardom!",
+   "group": "41301",
+   "rarity": 6,
+   "cost": 0
+  },
+  "413021": {
+   "name": "Journey to a New Dream",
+   "group": "41302",
+   "rarity": 6,
+   "cost": 0
+  },
+  "413031": {
+   "name": "Turn the Tables!",
+   "group": "41303",
+   "rarity": 6,
+   "cost": 0
+  },
+  "413041": {
+   "name": "World-Captivating Brilliance",
+   "group": "41304",
+   "rarity": 6,
+   "cost": 0
+  },
+  "413051": {
+   "name": "Hype☆Roadmap",
+   "group": "41305",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105701221": {
+   "name": "Dancing Flourish",
+   "group": "10570122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106801221": {
+   "name": "Festive Dance on Hanamichi",
+   "group": "10680122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112901111": {
+   "name": "The Next Phase",
+   "group": "11290111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112901211": {
+   "name": "Assured Victory",
+   "group": "11290121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112901221": {
+   "name": "Revolutionized Future",
+   "group": "11290122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111321": {
+   "name": "Watch Us Flourish",
+   "group": "11132",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911321": {
+   "name": "Watch Us Flourish",
+   "group": "91132",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204301": {
+   "name": "Hundred Blooming Flowers",
+   "group": "20430",
+   "rarity": 2,
+   "cost": 160
+  },
+  "204302": {
+   "name": "Individual",
+   "group": "20430",
+   "rarity": 1,
+   "cost": 160
+  },
+  "113202111": {
+   "name": "Lots of Love ♡",
+   "group": "11320211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113202211": {
+   "name": "Legendary Moment Overseas!",
+   "group": "11320221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101431": {
+   "name": "Ring-a-Link",
+   "group": "10143",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901431": {
+   "name": "Ring-a-Link",
+   "group": "90143",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204251": {
+   "name": "Hidden Flash",
+   "group": "20425",
+   "rarity": 1,
+   "cost": 0
+  },
+  "114301111": {
+   "name": "Chain of Hearts",
+   "group": "11430111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "114301211": {
+   "name": "Light in the Dark",
+   "group": "11430121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110821": {
+   "name": "Sparkling Arrow Line",
+   "group": "11082",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910821": {
+   "name": "Sparkling Arrow Line",
+   "group": "91082",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120411": {
+   "name": "Sakura Storm Spring Burst",
+   "group": "12041",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920411": {
+   "name": "Sakura Storm Spring Burst",
+   "group": "92041",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204262": {
+   "name": "Twinkling Star",
+   "group": "20426",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204312": {
+   "name": "On the Offensive",
+   "group": "20431",
+   "rarity": 1,
+   "cost": 160
+  },
+  "204322": {
+   "name": "Perfect Sync",
+   "group": "20432",
+   "rarity": 1,
+   "cost": 180
+  },
+  "100101311": {
+   "name": "Assault Run",
+   "group": "10010131",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104103111": {
+   "name": "Superspeed × Thunderclap = Super Bakushin!!",
+   "group": "10410311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104103211": {
+   "name": "Sakura Storm Charge",
+   "group": "10410321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108202111": {
+   "name": "Elegant Pursuit",
+   "group": "10820211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "108202211": {
+   "name": "Breeze Across the Spring Sky",
+   "group": "10820221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109802221": {
+   "name": "Drumroll of Prosperity",
+   "group": "10980222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101301": {
+   "name": "Blooming Star",
+   "group": "10130",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901301": {
+   "name": "Blooming Star",
+   "group": "90130",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204271": {
+   "name": "Masterful Steering",
+   "group": "20427",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204272": {
+   "name": "Sharp Turn",
+   "group": "20427",
+   "rarity": 1,
+   "cost": 170
+  },
+  "204282": {
+   "name": "Fierce Push",
+   "group": "20428",
+   "rarity": 1,
+   "cost": 160
+  },
+  "204311": {
+   "name": "Overwhelm",
+   "group": "20431",
+   "rarity": 2,
+   "cost": 160
+  },
+  "204401": {
+   "name": "Hidden Strongest",
+   "group": "20440",
+   "rarity": 1,
+   "cost": 0
+  },
+  "113001111": {
+   "name": "Drifting Purple Fragrance",
+   "group": "11300111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113001211": {
+   "name": "Haze-Cutting Star",
+   "group": "11300121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101181": {
+   "name": "Distant Far North",
+   "group": "10118",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901181": {
+   "name": "Distant Far North",
+   "group": "90118",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204421": {
+   "name": "Lurking Crimson",
+   "group": "20442",
+   "rarity": 1,
+   "cost": 0
+  },
+  "111801111": {
+   "name": "Icy Beauty",
+   "group": "11180111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111801211": {
+   "name": "Peerless Snow Crystal",
+   "group": "11180121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110941": {
+   "name": "Twilight Blood Pact",
+   "group": "11094",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910941": {
+   "name": "Twilight Blood Pact",
+   "group": "91094",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120051": {
+   "name": "Gloire à toi!",
+   "group": "12005",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920051": {
+   "name": "Gloire à toi!",
+   "group": "92005",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203401": {
+   "name": "Cloud-Riding Dragon",
+   "group": "20340",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204342": {
+   "name": "Building Momentum",
+   "group": "20434",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204351": {
+   "name": "Mighty Warrior",
+   "group": "20435",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204352": {
+   "name": "Muster Your Courage",
+   "group": "20435",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204362": {
+   "name": "Grand Fight",
+   "group": "20436",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204372": {
+   "name": "Go With the Flow",
+   "group": "20437",
+   "rarity": 1,
+   "cost": 180
+  },
+  "100503111": {
+   "name": "Let the Roaring Applause Ring",
+   "group": "10050311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100503211": {
+   "name": "Radiant White King",
+   "group": "10050321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109402111": {
+   "name": "Spirited Cheers!",
+   "group": "10940211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "109402211": {
+   "name": "The Strongest Flame",
+   "group": "10940221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112001121": {
+   "name": "Light Bursts Forth!",
+   "group": "11200112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101121": {
+   "name": "With All My Heart",
+   "group": "10112",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901121": {
+   "name": "With All My Heart",
+   "group": "90112",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204331": {
+   "name": "Persistence Is Power",
+   "group": "20433",
+   "rarity": 2,
+   "cost": 140
+  },
+  "204332": {
+   "name": "Honest Run",
+   "group": "20433",
+   "rarity": 1,
+   "cost": 140
+  },
+  "204412": {
+   "name": "No Worries",
+   "group": "20441",
+   "rarity": 1,
+   "cost": 160
+  },
+  "111201111": {
+   "name": "Rush to Catch Me!",
+   "group": "11120111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111201211": {
+   "name": "Out in Front",
+   "group": "11120121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101361": {
+   "name": "Innocent Prayer: Holy Light",
+   "group": "10136",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901361": {
+   "name": "Innocent Prayer: Holy Light",
+   "group": "90136",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203321": {
+   "name": "Descending Wings",
+   "group": "20332",
+   "rarity": 2,
+   "cost": 120
+  },
+  "204452": {
+   "name": "Saintess's Trial",
+   "group": "20445",
+   "rarity": 1,
+   "cost": 60
+  },
+  "204453": {
+   "name": "Saintess's Challenge",
+   "group": "20445",
+   "rarity": 1,
+   "cost": 140
+  },
+  "113601111": {
+   "name": "Saintess Awakened",
+   "group": "11360111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113601211": {
+   "name": "Heaven-Bestowed Grace",
+   "group": "11360121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111161": {
+   "name": "Unwithering Cattleya",
+   "group": "11116",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911161": {
+   "name": "Unwithering Cattleya",
+   "group": "91116",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120251": {
+   "name": "In Times You're Wandering the Night",
+   "group": "12025",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920251": {
+   "name": "In Times You're Wandering the Night",
+   "group": "92025",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203561": {
+   "name": "With All My Might",
+   "group": "20356",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204171": {
+   "name": "Bursting with Energy",
+   "group": "20417",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204292": {
+   "name": "Ultra-Long-Distance Recovery ◎",
+   "group": "20429",
+   "rarity": 1,
+   "cost": 80
+  },
+  "204293": {
+   "name": "Ultra-Long-Distance Recovery ○",
+   "group": "20429",
+   "rarity": 1,
+   "cost": 160
+  },
+  "204381": {
+   "name": "Dazzling Brilliance",
+   "group": "20438",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204382": {
+   "name": "Radiating Brilliance",
+   "group": "20438",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204431": {
+   "name": "Before Dust Can Rise",
+   "group": "20443",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204432": {
+   "name": "Faster Than Shadow",
+   "group": "20443",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204442": {
+   "name": "Tracking",
+   "group": "20444",
+   "rarity": 1,
+   "cost": 190
+  },
+  "204462": {
+   "name": "Now, Onto My Path!",
+   "group": "20446",
+   "rarity": 1,
+   "cost": 160
+  },
+  "100301311": {
+   "name": "Surpassing the Emperor",
+   "group": "10030131",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102503111": {
+   "name": "Paranormal Experience",
+   "group": "10250311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102503211": {
+   "name": "Not of This World",
+   "group": "10250321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107002121": {
+   "name": "The Star That Scorches All",
+   "group": "10700212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111602111": {
+   "name": "Now, Let Us Dance",
+   "group": "11160211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111602211": {
+   "name": "The Strongest Lady's Pride",
+   "group": "11160221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101341": {
+   "name": "Flora That Will Bloom for You",
+   "group": "10134",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901341": {
+   "name": "Flora That Will Bloom for You",
+   "group": "90134",
+   "rarity": 1,
+   "cost": 200
+  },
+  "113401111": {
+   "name": "Flower Path in Bloom",
+   "group": "11340111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "113401211": {
+   "name": "Bouquet of Wishes, Forward",
+   "group": "11340121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120771": {
+   "name": "One Bowl, Full Power Delivery!",
+   "group": "12077",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920771": {
+   "name": "One Bowl, Full Power Delivery!",
+   "group": "92077",
+   "rarity": 1,
+   "cost": 200
+  },
+  "203641": {
+   "name": "Dawnlight",
+   "group": "20364",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204391": {
+   "name": "Carefree Ease",
+   "group": "20439",
+   "rarity": 2,
+   "cost": 190
+  },
+  "204392": {
+   "name": "Breaktime Pro",
+   "group": "20439",
+   "rarity": 1,
+   "cost": 190
+  },
+  "204472": {
+   "name": "Roused Spirit",
+   "group": "20447",
+   "rarity": 1,
+   "cost": 180
+  },
+  "210391": {
+   "name": "Premium Helping of Gratitude",
+   "group": "21039",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210392": {
+   "name": "Serving of Gratitude",
+   "group": "21039",
+   "rarity": 1,
+   "cost": 200
+  },
+  "414011": {
+   "name": "Extra-Firm, Coming Right Up!",
+   "group": "41401",
+   "rarity": 6,
+   "cost": 0
+  },
+  "414021": {
+   "name": "Slow-Crafted Bowl",
+   "group": "41402",
+   "rarity": 6,
+   "cost": 0
+  },
+  "414031": {
+   "name": "Secrets of the Noodle Path",
+   "group": "41403",
+   "rarity": 6,
+   "cost": 0
+  },
+  "414041": {
+   "name": "Exquisite Water Draining",
+   "group": "41404",
+   "rarity": 6,
+   "cost": 0
+  },
+  "414051": {
+   "name": "Secret Flavor Remix!",
+   "group": "41405",
+   "rarity": 6,
+   "cost": 0
+  },
+  "414061": {
+   "name": "Heaping Helping of Cheer",
+   "group": "41406",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107703111": {
+   "name": "Steaming Road to Victory",
+   "group": "10770311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107703211": {
+   "name": "Now Open for Business!",
+   "group": "10770321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111701121": {
+   "name": "Preparation for Triumph",
+   "group": "11170112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120221": {
+   "name": "Graceful Dash: The Way of Ramen",
+   "group": "12022",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920221": {
+   "name": "Graceful Dash: The Way of Ramen",
+   "group": "92022",
+   "rarity": 1,
+   "cost": 200
+  },
+  "102203111": {
+   "name": "Noodle Refill Coming Up♪",
+   "group": "10220311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102203211": {
+   "name": "Piping Hot! Order Up!",
+   "group": "10220321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101451": {
+   "name": "Unmatched Tactics",
+   "group": "10145",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901451": {
+   "name": "Unmatched Tactics",
+   "group": "90145",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204581": {
+   "name": "Inner Turmoil",
+   "group": "20458",
+   "rarity": 1,
+   "cost": 0
+  },
+  "114501111": {
+   "name": "Cunning Gambit",
+   "group": "11450111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "114501211": {
+   "name": "Assault Trick",
+   "group": "11450121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120201": {
+   "name": "Let the Sea Breeze Carry Me",
+   "group": "12020",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920201": {
+   "name": "Let the Sea Breeze Carry Me",
+   "group": "92020",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120741": {
+   "name": "Evening Calm Retreat Memory",
+   "group": "12074",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920741": {
+   "name": "Evening Calm Retreat Memory",
+   "group": "92074",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204481": {
+   "name": "Race Maker",
+   "group": "20448",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204482": {
+   "name": "Let the Brush Lead",
+   "group": "20448",
+   "rarity": 1,
+   "cost": 170
+  },
+  "204492": {
+   "name": "Point Man",
+   "group": "20449",
+   "rarity": 1,
+   "cost": 120
+  },
+  "204501": {
+   "name": "Two Birds, One Stone",
+   "group": "20450",
+   "rarity": 2,
+   "cost": 200
+  },
+  "204502": {
+   "name": "Double Axel",
+   "group": "20450",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204541": {
+   "name": "Vanguard",
+   "group": "20454",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204542": {
+   "name": "Forerunner",
+   "group": "20454",
+   "rarity": 1,
+   "cost": 170
+  },
+  "204552": {
+   "name": "Ace Up the Sleeve",
+   "group": "20455",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204562": {
+   "name": "Game Sense",
+   "group": "20456",
+   "rarity": 1,
+   "cost": 120
+  },
+  "100201311": {
+   "name": "A World All My Own",
+   "group": "10020131",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102003111": {
+   "name": "Carefree Vacation♪",
+   "group": "10200311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102003211": {
+   "name": "Summer Breeze Frontrunner",
+   "group": "10200321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "105003221": {
+   "name": "Indomitable Rebellion",
+   "group": "10500322",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107403111": {
+   "name": "Beachside Chase",
+   "group": "10740311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107403211": {
+   "name": "Rudbeckia Brings the Summer Breeze",
+   "group": "10740321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111131": {
+   "name": "Beachside Venus Time♡",
+   "group": "11113",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911131": {
+   "name": "Beachside Venus Time♡",
+   "group": "91113",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111302111": {
+   "name": "Sorry I'm So Loved♡",
+   "group": "11130211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111302211": {
+   "name": "Brilliance on Full Display",
+   "group": "11130221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101411": {
+   "name": "Shine! Burst! Supernova!",
+   "group": "10141",
+   "rarity": 5,
+   "cost": 0
+  },
+  "91101411": {
+   "name": "Shine! Burst! Supernova!",
+   "group": "9110141",
+   "rarity": 6,
+   "cost": 0
+  },
+  "204511": {
+   "name": "Transcendental",
+   "group": "20451",
+   "rarity": 2,
+   "cost": 200
+  },
+  "204512": {
+   "name": "Presence",
+   "group": "20451",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204521": {
+   "name": "Decisive Moment",
+   "group": "20452",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204522": {
+   "name": "Seize the Turning Tide",
+   "group": "20452",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204531": {
+   "name": "Refined Elegance",
+   "group": "20453",
+   "rarity": 2,
+   "cost": 190
+  },
+  "204532": {
+   "name": "Splendid Stride",
+   "group": "20453",
+   "rarity": 1,
+   "cost": 190
+  },
+  "204571": {
+   "name": "Purehearted",
+   "group": "20457",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204572": {
+   "name": "Simply Onward",
+   "group": "20457",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204591": {
+   "name": "I Can't Hold Back!!",
+   "group": "20459",
+   "rarity": 1,
+   "cost": 0
+  },
+  "204601": {
+   "name": "Me, Struggling!?",
+   "group": "20460",
+   "rarity": 1,
+   "cost": 0
+  },
+  "204611": {
+   "name": "Me, Me, Me!!",
+   "group": "20461",
+   "rarity": 1,
+   "cost": 0
+  },
+  "204622": {
+   "name": "Unbroken",
+   "group": "20462",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204632": {
+   "name": "Widening Vista",
+   "group": "20463",
+   "rarity": 1,
+   "cost": 160
+  },
+  "204642": {
+   "name": "My Step",
+   "group": "20464",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204701": {
+   "name": "Proof of Talent",
+   "group": "20470",
+   "rarity": 2,
+   "cost": 200
+  },
+  "204702": {
+   "name": "Breakthrough Run",
+   "group": "20470",
+   "rarity": 1,
+   "cost": 200
+  },
+  "114101111": {
+   "name": "A Racing Star Lights the Heavens",
+   "group": "11410111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "114101211": {
+   "name": "Beyond Heaven's Will",
+   "group": "11410121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "114101221": {
+   "name": "Eternal Horizon",
+   "group": "11410122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110431": {
+   "name": "The Scariest Prank Ever♪",
+   "group": "11043",
+   "rarity": 5,
+   "cost": 0
+  },
+  "910431": {
+   "name": "The Scariest Prank Ever♪",
+   "group": "91043",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111271": {
+   "name": "Ironclad Guardian",
+   "group": "11127",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911271": {
+   "name": "Ironclad Guardian",
+   "group": "91127",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204661": {
+   "name": "Blast a Hole Through!",
+   "group": "20466",
+   "rarity": 2,
+   "cost": 150
+  },
+  "204662": {
+   "name": "Through the Sandstorm",
+   "group": "20466",
+   "rarity": 1,
+   "cost": 150
+  },
+  "204671": {
+   "name": "Resolute Perseverance",
+   "group": "20467",
+   "rarity": 2,
+   "cost": 160
+  },
+  "204672": {
+   "name": "Here's My Chance",
+   "group": "20467",
+   "rarity": 1,
+   "cost": 160
+  },
+  "204682": {
+   "name": "Energy Burst",
+   "group": "20468",
+   "rarity": 1,
+   "cost": 160
+  },
+  "104302111": {
+   "name": "Rascal Romp!",
+   "group": "10430211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104302211": {
+   "name": "Bad Girl's Great Escape",
+   "group": "10430221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "106902221": {
+   "name": "Now's the Time to Bloom!",
+   "group": "10690222",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112702111": {
+   "name": "Hard-Boiled Detective",
+   "group": "11270211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112702211": {
+   "name": "Finishing Blow: Katsudon!",
+   "group": "11270221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101491": {
+   "name": "Bloom Fiercely",
+   "group": "10149",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901491": {
+   "name": "Bloom Fiercely",
+   "group": "90149",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204691": {
+   "name": "At Daggers Drawn",
+   "group": "20469",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204692": {
+   "name": "Face-Off",
+   "group": "20469",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204711": {
+   "name": "A Rousing Shout",
+   "group": "20471",
+   "rarity": 2,
+   "cost": 190
+  },
+  "204712": {
+   "name": "Raise Your Spirits",
+   "group": "20471",
+   "rarity": 1,
+   "cost": 190
+  },
+  "101401311": {
+   "name": "The Mighty Bird Flies On",
+   "group": "10140131",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104901311": {
+   "name": "All-in!!",
+   "group": "10490131",
+   "rarity": 6,
+   "cost": 0
+  },
+  "114901111": {
+   "name": "Secret Art: Downhill Charge",
+   "group": "11490111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "114901211": {
+   "name": "Come Close and I'll Cut You",
+   "group": "11490121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101441": {
+   "name": "Épanouissement by Royal Decree",
+   "group": "10144",
+   "rarity": 5,
+   "cost": 0
+  },
+  "901441": {
+   "name": "Épanouissement by Royal Decree",
+   "group": "90144",
+   "rarity": 1,
+   "cost": 200
+  },
+  "114401111": {
+   "name": "Impeccable",
+   "group": "11440111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "114401211": {
+   "name": "Rose of Steel",
+   "group": "11440121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120171": {
+   "name": "Cascading Might",
+   "group": "12017",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920171": {
+   "name": "Cascading Might",
+   "group": "92017",
+   "rarity": 1,
+   "cost": 200
+  },
+  "120181": {
+   "name": "Shadow Ancestress",
+   "group": "12018",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920181": {
+   "name": "Shadow Ancestress",
+   "group": "92018",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204721": {
+   "name": "Unwavering Advance",
+   "group": "20472",
+   "rarity": 2,
+   "cost": 160
+  },
+  "204722": {
+   "name": "Without Flinching",
+   "group": "20472",
+   "rarity": 1,
+   "cost": 160
+  },
+  "204792": {
+   "name": "Playful Spirit",
+   "group": "20479",
+   "rarity": 1,
+   "cost": 180
+  },
+  "101301311": {
+   "name": "A Star Soars into Endless Skies",
+   "group": "10130131",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101703111": {
+   "name": "Ambition Becomes Brilliance",
+   "group": "10170311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101703211": {
+   "name": "Fervor and Rigor",
+   "group": "10170321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101803111": {
+   "name": "To Be a Worthy Example",
+   "group": "10180311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "101803211": {
+   "name": "Sublime Amarantos",
+   "group": "10180321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110602121": {
+   "name": "A Miracle Might Happen?",
+   "group": "11060212",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111081": {
+   "name": "Thus the Blood Within Awakens",
+   "group": "11108",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911081": {
+   "name": "Thus the Blood Within Awakens",
+   "group": "91108",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204801": {
+   "name": "Mountainous Strength, Conquering Might",
+   "group": "20480",
+   "rarity": 2,
+   "cost": 190
+  },
+  "204802": {
+   "name": "Beyond the Ordinary",
+   "group": "20480",
+   "rarity": 1,
+   "cost": 190
+  },
+  "110802111": {
+   "name": "'Tis Now the Very Witching Time",
+   "group": "11080211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "110802211": {
+   "name": "No Matter How Much I Feast...",
+   "group": "11080221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120091": {
+   "name": "Peerless Draw",
+   "group": "12009",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920091": {
+   "name": "Peerless Draw",
+   "group": "92009",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204731": {
+   "name": "Quick Thinking",
+   "group": "20473",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204732": {
+   "name": "On the Ball",
+   "group": "20473",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204741": {
+   "name": "Exceptional Acumen",
+   "group": "20474",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204742": {
+   "name": "Intuitive Power",
+   "group": "20474",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204751": {
+   "name": "Advantage",
+   "group": "20475",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204752": {
+   "name": "Taking the Reins",
+   "group": "20475",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204762": {
+   "name": "With All I Have",
+   "group": "20476",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204811": {
+   "name": "Spiral Expert",
+   "group": "20481",
+   "rarity": 2,
+   "cost": 160
+  },
+  "204812": {
+   "name": "Tracing an Arc",
+   "group": "20481",
+   "rarity": 1,
+   "cost": 160
+  },
+  "204892": {
+   "name": "Frankness",
+   "group": "20489",
+   "rarity": 1,
+   "cost": 190
+  },
+  "210401": {
+   "name": "Fabled Dream",
+   "group": "21040",
+   "rarity": 2,
+   "cost": 200
+  },
+  "210402": {
+   "name": "Call from Afar",
+   "group": "21040",
+   "rarity": 1,
+   "cost": 200
+  },
+  "415011": {
+   "name": "Swift Dance",
+   "group": "41501",
+   "rarity": 6,
+   "cost": 0
+  },
+  "415021": {
+   "name": "Auspicious Runner",
+   "group": "41502",
+   "rarity": 6,
+   "cost": 0
+  },
+  "415031": {
+   "name": "Prayers Answered",
+   "group": "41503",
+   "rarity": 6,
+   "cost": 0
+  },
+  "415041": {
+   "name": "Offering of Hope",
+   "group": "41504",
+   "rarity": 6,
+   "cost": 0
+  },
+  "415051": {
+   "name": "Bonfire of Prayer",
+   "group": "41505",
+   "rarity": 6,
+   "cost": 0
+  },
+  "415061": {
+   "name": "Vow Set in Stone",
+   "group": "41506",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100903111": {
+   "name": "A Feat Unheard of Even in Myth",
+   "group": "10090311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100903211": {
+   "name": "Behold the Scarlet Gale",
+   "group": "10090321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "104503121": {
+   "name": "At Yodo, a Mighty River Rises",
+   "group": "10450312",
+   "rarity": 6,
+   "cost": 0
+  },
+  "120291": {
+   "name": "Time to Reap, Time to Celebrate",
+   "group": "12029",
+   "rarity": 5,
+   "cost": 0
+  },
+  "920291": {
+   "name": "Time to Reap, Time to Celebrate",
+   "group": "92029",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204771": {
+   "name": "March to Battle",
+   "group": "20477",
+   "rarity": 2,
+   "cost": 140
+  },
+  "204772": {
+   "name": "Raise the Smoke Signal",
+   "group": "20477",
+   "rarity": 1,
+   "cost": 140
+  },
+  "102903111": {
+   "name": "'Scuse Me, Com'n Through!",
+   "group": "10290311",
+   "rarity": 6,
+   "cost": 0
+  },
+  "102903211": {
+   "name": "Boundless Bounty",
+   "group": "10290321",
+   "rarity": 6,
+   "cost": 0
+  },
+  "100751": {
+   "name": "Crown of Drifting Snow",
+   "group": "10075",
+   "rarity": 5,
+   "cost": 0
+  },
+  "900751": {
+   "name": "Crown of Drifting Snow",
+   "group": "90075",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204911": {
+   "name": "Wild Hunt",
+   "group": "20491",
+   "rarity": 2,
+   "cost": 190
+  },
+  "204912": {
+   "name": "Rending the Silence",
+   "group": "20491",
+   "rarity": 1,
+   "cost": 190
+  },
+  "107501111": {
+   "name": "Diana's Arrow",
+   "group": "10750111",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107501211": {
+   "name": "Pine in the Snow",
+   "group": "10750121",
+   "rarity": 6,
+   "cost": 0
+  },
+  "107501221": {
+   "name": "A Snowscape to Remember",
+   "group": "10750122",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111111": {
+   "name": "A Ribbon to Bind the Night Sky",
+   "group": "11111",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911111": {
+   "name": "A Ribbon to Bind the Night Sky",
+   "group": "91111",
+   "rarity": 1,
+   "cost": 200
+  },
+  "111211": {
+   "name": "Hear the Angels' Applause",
+   "group": "11121",
+   "rarity": 5,
+   "cost": 0
+  },
+  "911211": {
+   "name": "Hear the Angels' Applause",
+   "group": "91121",
+   "rarity": 1,
+   "cost": 200
+  },
+  "204781": {
+   "name": "Optimal Solution",
+   "group": "20478",
+   "rarity": 2,
+   "cost": 170
+  },
+  "204782": {
+   "name": "Clue to Victory",
+   "group": "20478",
+   "rarity": 1,
+   "cost": 170
+  },
+  "204821": {
+   "name": "Virtuous Cycle",
+   "group": "20482",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204822": {
+   "name": "On the Right Track",
+   "group": "20482",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204921": {
+   "name": "Nine Years of Patience",
+   "group": "20492",
+   "rarity": 2,
+   "cost": 180
+  },
+  "204922": {
+   "name": "Sincere Step",
+   "group": "20492",
+   "rarity": 1,
+   "cost": 180
+  },
+  "204941": {
+   "name": "Fiery Kick: Finale",
+   "group": "20494",
+   "rarity": 2,
+   "cost": 150
+  },
+  "204942": {
+   "name": "Fiery Kick: Crescendo",
+   "group": "20494",
+   "rarity": 1,
+   "cost": 110
+  },
+  "204943": {
+   "name": "Fiery Kick: Prelude",
+   "group": "20494",
+   "rarity": 1,
+   "cost": 100
+  },
+  "102601311": {
+   "name": "Defy Common Sense",
+   "group": "10260131",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111102111": {
+   "name": "One Step, Honed a Hundred Times",
+   "group": "11110211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111102211": {
+   "name": "Sparkling Steps",
+   "group": "11110221",
+   "rarity": 6,
+   "cost": 0
+  },
+  "111901121": {
+   "name": "Glory Etched at Year's End",
+   "group": "11190112",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112102111": {
+   "name": "Lame à l'éclat doré",
+   "group": "11210211",
+   "rarity": 6,
+   "cost": 0
+  },
+  "112102211": {
+   "name": "Sabrage de Noël",
+   "group": "11210221",
+   "rarity": 6,
+   "cost": 0
+  }
+ },
+ "jp_umas": {
+  "106902": {
+   "name": "Sakura Chiyono O",
+   "epithet": "[Fleur Enneigée]",
+   "aptitudes": [
+    3,
+    7,
+    7,
+    3,
+    6,
+    7,
+    2,
+    1,
+    7,
+    1
+   ]
+  },
+  "107102": {
+   "name": "Mejiro Ardan",
+   "epithet": "[Neige Émeraude]",
+   "aptitudes": [
+    3,
+    6,
+    7,
+    4,
+    5,
+    7,
+    4,
+    1,
+    7,
+    2
+   ]
+  },
+  "107601": {
+   "name": "Sakura Laurel",
+   "epithet": "[Saisir le rêve]",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    1,
+    6,
+    7,
+    6,
+    7,
+    3
+   ]
+  },
+  "110501": {
+   "name": "Neo Universe",
+   "epithet": "[Universe-Naut]",
+   "aptitudes": [
+    2,
+    6,
+    7,
+    6,
+    2,
+    7,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "104102": {
+   "name": "Sakura Bakushin O",
+   "epithet": "[Red Hot☆Leader]",
+   "aptitudes": [
+    7,
+    6,
+    1,
+    1,
+    7,
+    7,
+    2,
+    1,
+    7,
+    1
+   ]
+  },
+  "106202": {
+   "name": "Matikanetannhauser",
+   "epithet": "[Blue Turbulence]",
+   "aptitudes": [
+    1,
+    4,
+    7,
+    7,
+    2,
+    7,
+    7,
+    3,
+    7,
+    1
+   ]
+  },
+  "110601": {
+   "name": "Hishi Miracle",
+   "epithet": "[Miracle Maker]",
+   "aptitudes": [
+    1,
+    1,
+    7,
+    7,
+    1,
+    5,
+    7,
+    6,
+    7,
+    1
+   ]
+  },
+  "108401": {
+   "name": "Tanino Gimlet",
+   "epithet": "[Mantle of Keravnos]",
+   "aptitudes": [
+    2,
+    7,
+    7,
+    2,
+    1,
+    4,
+    7,
+    7,
+    7,
+    2
+   ]
+  },
+  "101202": {
+   "name": "Hishi Amazon",
+   "epithet": "[Hungry Veil]",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    6,
+    1,
+    6,
+    5,
+    7,
+    7,
+    3
+   ]
+  },
+  "105102": {
+   "name": "Nishino Flower",
+   "epithet": "[Sweet Juneberry]",
+   "aptitudes": [
+    7,
+    7,
+    3,
+    1,
+    2,
+    7,
+    7,
+    1,
+    7,
+    2
+   ]
+  },
+  "105501": {
+   "name": "Marvelous Sunday",
+   "epithet": "[★Super∞Marvel∞Tastic☆]",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    6,
+    1,
+    7,
+    7,
+    5,
+    7,
+    2
+   ]
+  },
+  "104802": {
+   "name": "Tosen Jordan",
+   "epithet": "[Aurore☆Vacances]",
+   "aptitudes": [
+    1,
+    2,
+    7,
+    6,
+    5,
+    7,
+    7,
+    1,
+    7,
+    1
+   ]
+  },
+  "105302": {
+   "name": "Bamboo Memory",
+   "epithet": "[Ultra☆Marine]",
+   "aptitudes": [
+    7,
+    7,
+    5,
+    1,
+    1,
+    3,
+    7,
+    5,
+    7,
+    4
+   ]
+  },
+  "110401": {
+   "name": "Katsuragi Ace",
+   "epithet": "[Dragon Rising]",
+   "aptitudes": [
+    3,
+    6,
+    7,
+    6,
+    7,
+    7,
+    3,
+    1,
+    7,
+    1
+   ]
+  },
+  "107001": {
+   "name": "Sirius Symboli",
+   "epithet": "[Féroce]",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    5,
+    3,
+    7,
+    5,
+    3,
+    7,
+    1
+   ]
+  },
+  "100202": {
+   "name": "Silence Suzuka",
+   "epithet": "[Emerald Tidings]",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    3,
+    7,
+    5,
+    3,
+    1,
+    7,
+    1
+   ]
+  },
+  "103202": {
+   "name": "Agnes Tachyon",
+   "epithet": "[Lunatic Lab]",
+   "aptitudes": [
+    1,
+    4,
+    7,
+    6,
+    3,
+    7,
+    6,
+    2,
+    7,
+    1
+   ]
+  },
+  "107701": {
+   "name": "Narita Top Road",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    2,
+    7,
+    6,
+    4,
+    7,
+    1
+   ]
+  },
+  "100703": {
+   "name": "Gold Ship",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    1,
+    6,
+    6,
+    7,
+    7,
+    1
+   ]
+  },
+  "106703": {
+   "name": "Satono Diamond",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    1,
+    6,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "109301": {
+   "name": "K.S.Miracle",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    6,
+    1,
+    1,
+    3,
+    7,
+    6,
+    5,
+    7,
+    1
+   ]
+  },
+  "103602": {
+   "name": "Air Shakur",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    3,
+    7,
+    7,
+    1,
+    5,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "108302": {
+   "name": "Symboli Kris S",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    3,
+    7,
+    7,
+    1,
+    7,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "108601": {
+   "name": "Mejiro Ramonu",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    7,
+    3,
+    1,
+    7,
+    7,
+    2,
+    7,
+    2
+   ]
+  },
+  "100303": {
+   "name": "Tokai Teio",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    3,
+    7,
+    7,
+    4,
+    7,
+    5,
+    3,
+    7,
+    1
+   ]
+  },
+  "103902": {
+   "name": "Kawakami Princess",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    6,
+    7,
+    2,
+    1,
+    5,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "110701": {
+   "name": "Tap Dance City",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    3,
+    7,
+    7,
+    7,
+    6,
+    2,
+    1,
+    7,
+    1
+   ]
+  },
+  "106402": {
+   "name": "Mejiro Palmer",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    2,
+    7,
+    7,
+    7,
+    3,
+    2,
+    1,
+    7,
+    1
+   ]
+  },
+  "107402": {
+   "name": "Mejiro Bright",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    5,
+    7,
+    7,
+    1,
+    4,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "108801": {
+   "name": "Satono Crown",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    3,
+    1,
+    6,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "108901": {
+   "name": "Cheval Grand",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    1,
+    7,
+    7,
+    1,
+    7,
+    6,
+    2,
+    7,
+    1
+   ]
+  },
+  "106803": {
+   "name": "Kitasan Black",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    5,
+    7,
+    7,
+    7,
+    6,
+    5,
+    1,
+    7,
+    1
+   ]
+  },
+  "106003": {
+   "name": "Nice Nature",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    2,
+    6,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "109101": {
+   "name": "Vivlos",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    7,
+    7,
+    1,
+    1,
+    4,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "102502": {
+   "name": "Manhattan Cafe",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    2,
+    6,
+    7,
+    1,
+    5,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "102902": {
+   "name": "Yukino Bijin",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    3,
+    5,
+    7,
+    2,
+    1,
+    7,
+    7
+   ]
+  },
+  "105401": {
+   "name": "Biko Pegasus",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    6,
+    1,
+    1,
+    1,
+    3,
+    7,
+    6,
+    7,
+    3
+   ]
+  },
+  "106301": {
+   "name": "Ikuno Dictus",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    4,
+    4,
+    7,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "110801": {
+   "name": "Duramente",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    5,
+    1,
+    5,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "108001": {
+   "name": "Transcend",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    1,
+    7,
+    6,
+    2,
+    1,
+    2,
+    7
+   ]
+  },
+  "110901": {
+   "name": "Rhein Kraft",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    6,
+    1,
+    3,
+    7,
+    5,
+    1,
+    7,
+    1
+   ]
+  },
+  "106502": {
+   "name": "Daitaku Helios",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    6,
+    3,
+    7,
+    7,
+    1,
+    1,
+    7,
+    1
+   ]
+  },
+  "108502": {
+   "name": "Daiichi Ruby",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    5,
+    1,
+    3,
+    6,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "103503": {
+   "name": "Winning Ticket",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    2,
+    7,
+    6,
+    1,
+    6,
+    7,
+    1,
+    7,
+    1
+   ]
+  },
+  "110201": {
+   "name": "Sounds of Earth",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    2,
+    7,
+    7,
+    1,
+    6,
+    7,
+    3,
+    7,
+    1
+   ]
+  },
+  "104503": {
+   "name": "Super Creek",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    1,
+    7,
+    7,
+    4,
+    7,
+    6,
+    1,
+    7,
+    1
+   ]
+  },
+  "107202": {
+   "name": "Yaeno Muteki",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    3,
+    2,
+    7,
+    7,
+    1,
+    7,
+    3
+   ]
+  },
+  "103203": {
+   "name": "Agnes Tachyon",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    4,
+    7,
+    6,
+    3,
+    7,
+    6,
+    2,
+    7,
+    1
+   ]
+  },
+  "108201": {
+   "name": "North Flight",
+   "epithet": "",
+   "aptitudes": [
+    5,
+    7,
+    6,
+    1,
+    4,
+    7,
+    4,
+    5,
+    7,
+    1
+   ]
+  },
+  "104402": {
+   "name": "Sweep Tosho",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    7,
+    7,
+    4,
+    1,
+    1,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "106103": {
+   "name": "King Halo",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    6,
+    5,
+    1,
+    6,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "109401": {
+   "name": "Jungle Pocket",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    6,
+    1,
+    4,
+    7,
+    6,
+    7,
+    1
+   ]
+  },
+  "111901": {
+   "name": "Dream Journey",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    5,
+    7,
+    7,
+    1,
+    1,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "103003": {
+   "name": "Rice Shower",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    5,
+    7,
+    7,
+    6,
+    7,
+    5,
+    1,
+    7,
+    1
+   ]
+  },
+  "112001": {
+   "name": "Calstone Light O",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    4,
+    1,
+    1,
+    7,
+    5,
+    1,
+    1,
+    7,
+    1
+   ]
+  },
+  "103703": {
+   "name": "Eishin Flash",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    2,
+    7,
+    7,
+    1,
+    6,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "109902": {
+   "name": "Hokko Tarumae",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    7,
+    7,
+    3,
+    6,
+    7,
+    1,
+    1,
+    1,
+    7
+   ]
+  },
+  "111601": {
+   "name": "Gentildonna",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    7,
+    3,
+    7,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "104702": {
+   "name": "Zenno Rob Roy",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    3,
+    7,
+    7,
+    1,
+    7,
+    7,
+    3,
+    7,
+    1
+   ]
+  },
+  "110502": {
+   "name": "Neo Universe",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    6,
+    7,
+    6,
+    2,
+    7,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "111001": {
+   "name": "Cesario",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    2,
+    1,
+    7,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "112101": {
+   "name": "Durandal",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    2,
+    1,
+    1,
+    1,
+    5,
+    7,
+    7,
+    1
+   ]
+  },
+  "102403": {
+   "name": "Mayano Top Gun",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    4,
+    7,
+    7,
+    7,
+    7,
+    6,
+    6,
+    7,
+    3
+   ]
+  },
+  "104202": {
+   "name": "Seeking the Pearl",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    3,
+    1,
+    5,
+    7,
+    7,
+    6,
+    7,
+    2
+   ]
+  },
+  "112401": {
+   "name": "Bubble Gum Fellow",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    1,
+    3,
+    7,
+    6,
+    1,
+    7,
+    1
+   ]
+  },
+  "102303": {
+   "name": "Biwa Hayahide",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    5,
+    7,
+    7,
+    3,
+    7,
+    6,
+    3,
+    7,
+    2
+   ]
+  },
+  "105003": {
+   "name": "Narita Taishin",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    4,
+    7,
+    7,
+    1,
+    2,
+    6,
+    7,
+    7,
+    1
+   ]
+  },
+  "111101": {
+   "name": "Air Messiah",
+   "epithet": "",
+   "aptitudes": [
+    5,
+    6,
+    7,
+    1,
+    1,
+    6,
+    7,
+    3,
+    7,
+    1
+   ]
+  },
+  "103302": {
+   "name": "Admire Vega",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    5,
+    7,
+    5,
+    1,
+    1,
+    6,
+    7,
+    7,
+    1
+   ]
+  },
+  "107702": {
+   "name": "Narita Top Road",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    2,
+    7,
+    6,
+    4,
+    7,
+    1
+   ]
+  },
+  "111701": {
+   "name": "Win Variation",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    3,
+    7,
+    7,
+    1,
+    3,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "101103": {
+   "name": "Grass Wonder",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    7,
+    2,
+    7,
+    7,
+    2,
+    7,
+    1
+   ]
+  },
+  "105702": {
+   "name": "Mr. C.B.",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    7,
+    1,
+    3,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "110402": {
+   "name": "Katsuragi Ace",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    6,
+    7,
+    6,
+    7,
+    7,
+    3,
+    1,
+    7,
+    1
+   ]
+  },
+  "100403": {
+   "name": "Maruzensky",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    6,
+    5,
+    7,
+    3,
+    1,
+    1,
+    7,
+    4
+   ]
+  },
+  "107901": {
+   "name": "Furioso",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    7,
+    7,
+    2,
+    7,
+    7,
+    3,
+    1,
+    1,
+    7
+   ]
+  },
+  "107802": {
+   "name": "Yamanin Zephyr",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    7,
+    1,
+    3,
+    7,
+    5,
+    1,
+    7,
+    4
+   ]
+  },
+  "108702": {
+   "name": "Aston Machan",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    6,
+    1,
+    1,
+    7,
+    7,
+    1,
+    1,
+    7,
+    1
+   ]
+  },
+  "107301": {
+   "name": "Tsurumaru Tsuyoshi",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    4,
+    7,
+    5,
+    1,
+    7,
+    7,
+    3,
+    7,
+    2
+   ]
+  },
+  "111501": {
+   "name": "Orfevre",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    1,
+    2,
+    7,
+    7,
+    7,
+    4
+   ]
+  },
+  "113101": {
+   "name": "Gran Alegria",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    5,
+    1,
+    2,
+    7,
+    7,
+    6,
+    7,
+    1
+   ]
+  },
+  "109601": {
+   "name": "No Reason",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    5,
+    1,
+    4,
+    7,
+    2,
+    7,
+    1
+   ]
+  },
+  "108402": {
+   "name": "Tanino Gimlet",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    7,
+    7,
+    2,
+    1,
+    4,
+    7,
+    7,
+    7,
+    2
+   ]
+  },
+  "110702": {
+   "name": "Tap Dance City",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    3,
+    7,
+    7,
+    7,
+    6,
+    2,
+    1,
+    7,
+    1
+   ]
+  },
+  "107002": {
+   "name": "Sirius Symboli",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    5,
+    3,
+    7,
+    7,
+    3,
+    7,
+    1
+   ]
+  },
+  "112701": {
+   "name": "Fenomeno",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    1,
+    7,
+    7,
+    5,
+    7,
+    3,
+    1,
+    7,
+    1
+   ]
+  },
+  "104603": {
+   "name": "Smart Falcon",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    7,
+    3,
+    7,
+    4,
+    1,
+    1,
+    3,
+    7
+   ]
+  },
+  "109802": {
+   "name": "Copano Rickey",
+   "epithet": "",
+   "aptitudes": [
+    5,
+    7,
+    7,
+    1,
+    7,
+    7,
+    5,
+    1,
+    2,
+    7
+   ]
+  },
+  "109001": {
+   "name": "Verxina",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    1,
+    7,
+    7,
+    3,
+    1,
+    7,
+    1
+   ]
+  },
+  "113201": {
+   "name": "Loves Only You",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    2,
+    1,
+    7,
+    7,
+    1,
+    7,
+    1
+   ]
+  },
+  "108602": {
+   "name": "Mejiro Ramonu",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    7,
+    3,
+    1,
+    7,
+    7,
+    2,
+    7,
+    2
+   ]
+  },
+  "111002": {
+   "name": "Cesario",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    2,
+    1,
+    7,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "113301": {
+   "name": "Chrono Genesis",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    7,
+    1,
+    7,
+    5,
+    3,
+    7,
+    1
+   ]
+  },
+  "104003": {
+   "name": "Gold City",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    6,
+    7,
+    7,
+    2,
+    7,
+    7,
+    2,
+    7,
+    4
+   ]
+  },
+  "103103": {
+   "name": "Ines Fujin",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    5,
+    7,
+    5,
+    1,
+    1,
+    7,
+    1
+   ]
+  },
+  "110902": {
+   "name": "Rhein Kraft",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    7,
+    1,
+    3,
+    7,
+    5,
+    1,
+    7,
+    1
+   ]
+  },
+  "111301": {
+   "name": "Fusaichi Pandora",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    1,
+    5,
+    7,
+    6,
+    2,
+    7,
+    3
+   ]
+  },
+  "108802": {
+   "name": "Satono Crown",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    3,
+    1,
+    6,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "108902": {
+   "name": "Cheval Grand",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    1,
+    7,
+    7,
+    1,
+    7,
+    6,
+    2,
+    7,
+    1
+   ]
+  },
+  "109102": {
+   "name": "Vivlos",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    7,
+    7,
+    1,
+    1,
+    4,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "109701": {
+   "name": "Still in Love",
+   "epithet": "",
+   "aptitudes": [
+    5,
+    7,
+    7,
+    1,
+    1,
+    7,
+    7,
+    2,
+    7,
+    1
+   ]
+  },
+  "109302": {
+   "name": "K.S.Miracle",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    6,
+    1,
+    1,
+    3,
+    7,
+    6,
+    5,
+    7,
+    1
+   ]
+  },
+  "110602": {
+   "name": "Hishi Miracle",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    1,
+    7,
+    7,
+    1,
+    5,
+    7,
+    6,
+    7,
+    1
+   ]
+  },
+  "108101": {
+   "name": "Espoir City",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    6,
+    1,
+    7,
+    7,
+    2,
+    1,
+    3,
+    7
+   ]
+  },
+  "109501": {
+   "name": "Believe",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    4,
+    1,
+    1,
+    4,
+    7,
+    4,
+    1,
+    7,
+    1
+   ]
+  },
+  "102802": {
+   "name": "Hishi Akebono",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    6,
+    2,
+    1,
+    6,
+    7,
+    5,
+    1,
+    7,
+    2
+   ]
+  },
+  "105502": {
+   "name": "Marvelous Sunday",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    6,
+    1,
+    7,
+    7,
+    5,
+    7,
+    2
+   ]
+  },
+  "104803": {
+   "name": "Tosen Jordan",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    2,
+    7,
+    6,
+    5,
+    7,
+    7,
+    1,
+    7,
+    1
+   ]
+  },
+  "109201": {
+   "name": "Dantsu Flame",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    6,
+    7,
+    4,
+    1,
+    7,
+    6,
+    4,
+    7,
+    2
+   ]
+  },
+  "108002": {
+   "name": "Transcend",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    1,
+    7,
+    6,
+    2,
+    1,
+    2,
+    7
+   ]
+  },
+  "110002": {
+   "name": "Wonder Acute",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    3,
+    5,
+    7,
+    6,
+    3,
+    1,
+    7
+   ]
+  },
+  "111401": {
+   "name": "Buena Vista",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    5,
+    1,
+    6,
+    7,
+    7,
+    7,
+    2
+   ]
+  },
+  "104902": {
+   "name": "Nakayama Festa",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    6,
+    1,
+    7,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "111902": {
+   "name": "Dream Journey",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    5,
+    7,
+    7,
+    1,
+    1,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "100603": {
+   "name": "Oguri Cap",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    7,
+    6,
+    7,
+    2,
+    7,
+    7,
+    4,
+    7,
+    6
+   ]
+  },
+  "113501": {
+   "name": "Stay Gold",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    1,
+    7,
+    7,
+    1,
+    6,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "106302": {
+   "name": "Ikuno Dictus",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    4,
+    4,
+    7,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "107602": {
+   "name": "Sakura Laurel",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    1,
+    6,
+    7,
+    6,
+    7,
+    3
+   ]
+  },
+  "112402": {
+   "name": "Bubble Gum Fellow",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    1,
+    3,
+    7,
+    6,
+    1,
+    7,
+    1
+   ]
+  },
+  "113701": {
+   "name": "Kiseki",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    7,
+    6,
+    7,
+    3,
+    7,
+    1
+   ]
+  },
+  "101003": {
+   "name": "Taiki Shuttle",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    3,
+    1,
+    5,
+    7,
+    3,
+    1,
+    7,
+    6
+   ]
+  },
+  "110202": {
+   "name": "Sounds of Earth",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    2,
+    7,
+    7,
+    1,
+    7,
+    7,
+    3,
+    7,
+    1
+   ]
+  },
+  "110301": {
+   "name": "Royce and Royce",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    3,
+    3,
+    7,
+    7,
+    1,
+    7,
+    1
+   ]
+  },
+  "112901": {
+   "name": "Almond Eye",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    2,
+    1,
+    7,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "113202": {
+   "name": "Loves Only You",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    2,
+    1,
+    7,
+    7,
+    1,
+    7,
+    1
+   ]
+  },
+  "114301": {
+   "name": "Victoire Pisa",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    6,
+    1,
+    7,
+    7,
+    3,
+    7,
+    7
+   ]
+  },
+  "104103": {
+   "name": "Sakura Bakushin O",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    6,
+    1,
+    1,
+    7,
+    7,
+    2,
+    1,
+    7,
+    1
+   ]
+  },
+  "108202": {
+   "name": "North Flight",
+   "epithet": "",
+   "aptitudes": [
+    5,
+    7,
+    6,
+    1,
+    4,
+    7,
+    4,
+    7,
+    7,
+    1
+   ]
+  },
+  "113001": {
+   "name": "Lucky Lilac",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    5,
+    2,
+    7,
+    7,
+    1,
+    7,
+    1
+   ]
+  },
+  "111801": {
+   "name": "Admire Groove",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    1,
+    1,
+    6,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "100503": {
+   "name": "Fuji Kiseki",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    7,
+    3,
+    5,
+    7,
+    5,
+    1,
+    7,
+    2
+   ]
+  },
+  "109402": {
+   "name": "Jungle Pocket",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    6,
+    1,
+    4,
+    7,
+    6,
+    7,
+    1
+   ]
+  },
+  "111201": {
+   "name": "Daring Heart",
+   "epithet": "",
+   "aptitudes": [
+    6,
+    7,
+    3,
+    1,
+    4,
+    7,
+    2,
+    1,
+    7,
+    4
+   ]
+  },
+  "113601": {
+   "name": "Red Desire",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    2,
+    1,
+    6,
+    7,
+    2,
+    7,
+    6
+   ]
+  },
+  "102503": {
+   "name": "Manhattan Cafe",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    2,
+    6,
+    7,
+    1,
+    5,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "111602": {
+   "name": "Gentildonna",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    7,
+    3,
+    7,
+    7,
+    4,
+    7,
+    1
+   ]
+  },
+  "113401": {
+   "name": "Curren Bouquetd'or",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    6,
+    3,
+    7,
+    6,
+    1,
+    7,
+    1
+   ]
+  },
+  "107703": {
+   "name": "Narita Top Road",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    2,
+    7,
+    6,
+    4,
+    7,
+    1
+   ]
+  },
+  "102203": {
+   "name": "Fine Motion",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    7,
+    7,
+    5,
+    4,
+    7,
+    3,
+    5,
+    7,
+    1
+   ]
+  },
+  "114501": {
+   "name": "Rulership",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    6,
+    1,
+    7,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "102003": {
+   "name": "Seiun Sky",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    5,
+    7,
+    7,
+    7,
+    6,
+    4,
+    3,
+    7,
+    1
+   ]
+  },
+  "107403": {
+   "name": "Mejiro Bright",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    5,
+    7,
+    7,
+    1,
+    4,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "111302": {
+   "name": "Fusaichi Pandora",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    6,
+    7,
+    1,
+    5,
+    7,
+    6,
+    2,
+    7,
+    3
+   ]
+  },
+  "114101": {
+   "name": "Epiphaneia",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    3,
+    7,
+    7,
+    4,
+    7,
+    6,
+    1,
+    7,
+    1
+   ]
+  },
+  "104302": {
+   "name": "Shinko Windy",
+   "epithet": "",
+   "aptitudes": [
+    5,
+    7,
+    6,
+    1,
+    1,
+    7,
+    6,
+    2,
+    2,
+    7
+   ]
+  },
+  "112702": {
+   "name": "Fenomeno",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    1,
+    7,
+    7,
+    5,
+    7,
+    3,
+    1,
+    7,
+    1
+   ]
+  },
+  "114901": {
+   "name": "Phalaenopsis",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    2,
+    1,
+    7,
+    7,
+    5,
+    7,
+    2
+   ]
+  },
+  "114401": {
+   "name": "Rose Kingdom",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    5,
+    1,
+    7,
+    6,
+    1,
+    7,
+    1
+   ]
+  },
+  "101703": {
+   "name": "Symboli Rudolf",
+   "epithet": "",
+   "aptitudes": [
+    3,
+    5,
+    7,
+    7,
+    6,
+    7,
+    7,
+    5,
+    7,
+    1
+   ]
+  },
+  "101803": {
+   "name": "Air Groove",
+   "epithet": "",
+   "aptitudes": [
+    5,
+    6,
+    7,
+    3,
+    4,
+    7,
+    7,
+    1,
+    7,
+    1
+   ]
+  },
+  "110802": {
+   "name": "Duramente",
+   "epithet": "",
+   "aptitudes": [
+    1,
+    7,
+    7,
+    5,
+    1,
+    5,
+    7,
+    7,
+    7,
+    1
+   ]
+  },
+  "100903": {
+   "name": "Daiwa Scarlet",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    6,
+    7,
+    7,
+    7,
+    7,
+    3,
+    1,
+    7,
+    1
+   ]
+  },
+  "102903": {
+   "name": "Yukino Bijin",
+   "epithet": "",
+   "aptitudes": [
+    4,
+    7,
+    7,
+    3,
+    5,
+    7,
+    2,
+    1,
+    7,
+    6
+   ]
+  },
+  "107501": {
+   "name": "Daring Tact",
+   "epithet": "",
+   "aptitudes": [
+    2,
+    7,
+    7,
+    2,
+    1,
+    4,
+    7,
+    2,
+    7,
+    1
+   ]
+  },
+  "111102": {
+   "name": "Air Messiah",
+   "epithet": "",
+   "aptitudes": [
+    5,
+    6,
+    7,
+    1,
+    1,
+    6,
+    7,
+    3,
+    7,
+    1
+   ]
+  },
+  "112102": {
+   "name": "Durandal",
+   "epithet": "",
+   "aptitudes": [
+    7,
+    7,
+    2,
+    1,
+    1,
+    1,
+    5,
+    7,
+    7,
+    1
+   ]
+  }
+ }
+}
