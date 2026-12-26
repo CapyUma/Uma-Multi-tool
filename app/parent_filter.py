@@ -112,5 +112,5 @@ class Filter:
             for n in self.races: ttk.Button(chips, text=f'{n}  ✕', command=lambda n=n: race(n)).pack(side='left', padx=(0, 4))
             if not self.races: ttk.Frame(chips, width=1, height=1).pack()
         SearchBox(r, v, list(self.titles), race).entry.pack(side='left', padx=(0, 6)); chips.pack(side='left'); show()
-        r = row(lf, 'Support card lent too', width=22); SearchBox(r, self.boxes['card'], list(self.cards), lambda: None, width=44, can_empty=True).entry.pack(side='left'); ttk.Label(r, text='limit break at least').pack(side='left', padx=(9, 3)); ttk.Spinbox(r, textvariable=self.lb, from_=0, to=4, width=3).pack(side='left')
+        r = row(lf, 'Support card', width=22); SearchBox(r, self.boxes['card'], list(self.cards), lambda: None, width=44, can_empty=True).entry.pack(side='left'); ttk.Label(r, text='limit break at least').pack(side='left', padx=(9, 3)); ttk.Spinbox(r, textvariable=self.lb, from_=0, to=4, width=3).pack(side='left')
         ttk.Checkbutton(lf, text='Only trainers with a free place in their friend list', variable=self.free).pack(anchor='w', pady=(3, 0))

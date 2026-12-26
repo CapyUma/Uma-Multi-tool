@@ -354,7 +354,8 @@
   "season": 4,
   "weather": 1,
   "time": 2,
-  "turn": 2
+  "turn": 2,
+  "official": true
  },
  {
   "cm": 22,
@@ -371,7 +372,8 @@
   "season": 4,
   "weather": 4,
   "time": 2,
-  "turn": 2
+  "turn": 2,
+  "official": true
  },
  {
   "cm": 23,
@@ -388,14 +390,15 @@
   "season": 1,
   "weather": 1,
   "time": 2,
-  "turn": 1
+  "turn": 1,
+  "official": true
  },
  {
   "cm": 24,
   "name": "Aries Cup",
   "name_jp": "アリエス杯",
-  "source": "jp (global may differ)",
-  "global_start": null,
+  "source": "global",
+  "global_start": 1799359200,
   "courseId": 10811,
   "track": 10008,
   "distance": 3200,
@@ -404,7 +407,9 @@
   "season": 1,
   "weather": 1,
   "time": 2,
-  "turn": 1
+  "turn": 1,
+  "global_end": 1799877540,
+  "official": true
  },
  {
   "cm": 25,

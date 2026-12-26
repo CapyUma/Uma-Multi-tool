@@ -7,10 +7,10 @@ Three sources, each used only if all of its files arrive and look right (else th
   umalator     skill_data, skill_meta, skillnames, umas, course_data: what the alpha123 umalator can simulate (its own files)
                skill_icons: the pictures of the skills, made small, and which skill has which (only new ones are downloaded)
   Kachi Dev    kachi_known: what Kachi Dev's umalator knows
-cm_times() only asks GameTora for the Champions Meetings of the global server (the app does this by itself while the next one isn't announced).
+event_dates() only reads the Champions Meetings (cm_list) and Leagues of Heroes (loh_list) of the global server, from GameTora and the game's official news (the app does this by itself too).
 CMs the global server has held use GameTora's global data; later ones use the JP data (global may still change them).
 """
-import base64, concurrent.futures, http.client, json, os, struct, threading, time, urllib.error, urllib.request, zlib
+import base64, calendar, concurrent.futures, html, http.client, json, os, re, struct, threading, time, urllib.error, urllib.request, zlib
 
 APP = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(APP, 'data')
@@ -35,10 +35,10 @@ class BadData(Exception):
     """a download that isn't what it should be"""
 
 
-def get(url, tries=3, raw=False):
+def get(url, tries=3, raw=False, post=None):
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=20) as r: d = r.read(); return d if raw else json.loads(d.decode('utf-8'))
+            with urllib.request.urlopen(urllib.request.Request(url, None if post is None else json.dumps(post).encode(), {'User-Agent': 'Mozilla/5.0'} | ({'Content-Type': 'application/json'} if post is not None else {})), timeout=20) as r: d = r.read(); return d if raw else json.loads(d.decode('utf-8'))
         except urllib.error.HTTPError as e:
             if e.code in (403, 404) or i == tries - 1: raise
         except ValueError: raise BadData('the answer is not a data file')
@@ -73,7 +73,7 @@ def _save(files):
 
 
 def _ids(name, d):
-    return {c['cm'] for c in d} if name == 'cm_list' else set(d['skills']) | set(d['outfits']) if name == 'kachi_known' else set(d['of']) if name == 'skill_icons' else set(d)
+    return {c['cm'] for c in d} if name in ('cm_list', 'loh_list') else set(d['skills']) | set(d['outfits']) if name == 'kachi_known' else set(d['of']) if name == 'skill_icons' else set(d)
 
 
 def check(files):
@@ -94,18 +94,114 @@ def cm_entry(x, g):
                 ground=r['condition'], season=r['season'], weather=r['weather'], time=r['time'], turn=r['turn'])
 
 
-def cm_times():
-    """asks GameTora for the CMs of the global server and puts them into cm_list -> True if something is new"""
-    key = 'en/events/champions-meeting'
-    en = get(f"{GAMETORA}umamusume/{key}.{get(GAMETORA + 'manifests/umamusume.json')[key]}.json")
-    old = {c['cm']: c for c in present('cm_list') or []}; new = dict(old)
-    courses = {c['id'] for t in (present('racetracks') or {}).values() for c in t['courses']}
-    for g in en:
-        c = cm_entry(dict(id=g['id'], name=(old.get(g['id']) or {}).get('name_jp') or g.get('name')), g)
-        if c['courseId'] in courses: new[g['id']] = c        # (a new racecourse comes with the update of all lists)
-    if new == old: return False
-    files = dict(cm_list=[new[k] for k in sorted(new)]); check(files); save(files)
-    return True
+def loh_entries(jp, en):
+    """loh_list: the Leagues of Heroes like cm_entry(). Their ground, weather and mood are random in every race (0 on GameTora): random, entered as firm and sunny. length: seconds from start to end"""
+    out = []; en = {x['id']: x for x in en}; jp = {x['id']: x for x in jp}
+    for i in sorted(jp | en):
+        x = jp.get(i) or en[i]; g = en.get(i); c = cm_entry(x, g); r = (g or x)['race']
+        out.append(dict(c, name='League of Heroes', name_jp='リーグオブヒーローズ', ground=r['condition'] or 1, weather=r['weather'] or 1, random=not (r['condition'] and r['weather']), length=(g or x)['end'] - (g or x)['start']))
+    return out
+
+
+def keep_official(new, name):
+    """new list of GameTora, with what only the official news has announced so far"""
+    old = {c['cm']: c for c in present(name) or [] if c.get('official')}
+    def keep(c):
+        o = old.get(c['cm'])
+        return c if not o else o if not c.get('global_start') else dict(c, official=True) if c['global_start'] == o['global_start'] else c
+    return [keep(c) for c in new]
+
+
+# ---- the game's official news (the feed behind https://umamusume.com/news/): earlier than GameTora
+NEWS = 'https://umamusume.com/api/ajax/pr_info_index?format=json'
+_DATE = r'(\d{1,2}):(\d{2}) ([ap])\.m\., ([A-Z][a-z]{2})[a-z]*\.? (\d{1,2})(?:, (\d{4}))?'
+_MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+_WORDS = dict(season=dict(Spring=1, Summer=2, Fall=3, Autumn=3, Winter=4, Sakura=5), ground=dict(Firm=1, Good=2, Soft=3, Heavy=4), weather=dict(Sunny=1, Cloudy=2, Rainy=3, Snowy=4),
+              time=dict(Morning=1, Midday=2, Afternoon=2, Daytime=2, Evening=3, Night=4), surface=dict(Turf=1, Dirt=2))
+
+
+def _stamp(m, year=None):
+    h, mi, ap, mon, day, y = m; return calendar.timegm((int(y or year), _MONTHS.index(mon) + 1, int(day), int(h) % 12 + 12 * (ap == 'p'), int(mi), 0))
+
+
+def read_post(post):
+    """a news post about a Champions Meeting or League of Heroes -> dict(kind, name, start, end or None, and the race conditions it has), None: another post or no date in it"""
+    title = post.get('title') or ''; m = re.search(r'Champions Meeting: (.+?)(?= is | has |!|$)', title); kind = 'CM' if m else 'LOH' if 'League of Heroes' in title else None
+    if not kind: return None
+    text = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]*>', ' ', post.get('message') or ''))); out = dict(kind=kind, name=m[1].strip() if m else 'League of Heroes', end=None)
+    one = re.search(r'Round 1: From ' + _DATE, text) if kind == 'CM' else None; span = re.search(r'Event (?:Availability )?Period:?\s*(?:Event: )?(?:From )?' + _DATE + r'(?:\s*[–—-]\s*' + _DATE + ')?', text)
+    if one and one[6]: out['start'] = _stamp(one.groups())
+    elif span and (span[6] or span[12]):
+        a, b = span.groups()[:6], span.groups()[6:]; out['start'] = _stamp(a, b[5])
+        if b[0]:
+            out['end'] = _stamp(b, a[5]) + 59
+            if out['end'] < out['start']: out['start'] = _stamp(a, int(b[5]) - 1)      # (from December to January: only the end has its year)
+    else: return None
+    r = re.search(r'Race Conditions?:? (.{0,220})', text)
+    if r:
+        words = [w.strip() for w in r[1].split('/')]; out['track'] = words[0]
+        for w in words[1:]:
+            d = re.match(r'([\d,]+) ?m\b', w); first = w.split(' ')[0]
+            if d: out['distance'] = int(d[1].replace(',', ''))
+            if first in ('Inner', 'Outer'): out['inout'] = first
+            for k, v in _WORDS.items():
+                if first in v: out.setdefault(k, v[first])
+    return out
+
+
+def add_news(entries, posts, tracks):
+    """entries of cm_list or loh_list with the dates and conditions of the posts of their kind (oldest first)"""
+    E = {c['cm']: dict(c) for c in entries}
+    for p in posts:
+        same = lambda c: 'length' in c or c['name'].lower() == p['name'].lower()
+        course = lambda c: all(p.get(k) is None or p[k] == v for k, v in (('distance', c['distance']), ('surface', c['surface']), ('track', (tracks.get(str(c['track'])) or {}).get('name'))))
+        near = [c for c in E.values() if c.get('global_start') and abs(c['global_start'] - p['start']) < 10 * 86400 and same(c)]
+        if not near:                                         # a new one: the next with this name (LOH: with this racecourse, else the very next) after the last one before it
+            last = max([n for n, c in E.items() if c.get('global_start') and c['global_start'] < p['start']], default=0); ahead = [c for n, c in sorted(E.items()) if n > last and not c.get('global_start') and same(c)][:6]
+            near = [c for c in ahead if course(c)] or ahead
+            if not near or 'length' not in near[0] and near[0]['cm'] > last + 6: continue
+        c = near[0]; length = c.get('length') or 6 * 86400 - 60; c.update(global_start=p['start'], global_end=p['end'] or (c.get('global_end') if c.get('global_start') == p['start'] else None) or p['start'] + length, source='global', official=True)
+        for tid, t in tracks.items():                        # (another racecourse than on the Japanese server)
+            if t['name'] != p.get('track') or course(c): continue
+            fit = [k for k in t['courses'] if k['distance'] == p.get('distance') and k['surface'] == p.get('surface')]; io = {'Inner': 2, 'Outer': 3}.get(p.get('inout')); fit = [k for k in fit if k['inout'] == io] or fit
+            if fit: c.update(courseId=fit[0]['id'], track=int(tid), distance=fit[0]['distance'], surface=fit[0]['surface'], turn=fit[0]['turn'])
+        for k in ('season', 'ground', 'weather', 'time'):
+            if p.get(k): c[k] = p[k]
+        if 'length' in c: c['random'] = not (p.get('ground') and p.get('weather')) and c.get('random', True)
+    return [E[n] for n in sorted(E)]
+
+
+def news():
+    """the posts of the last months about CMs and LOHs, oldest first"""
+    got = {}
+    for off in (0, 50):
+        d = get(NEWS, post=dict(announce_label=0, limit=50, offset=off)); L = d.get('information_list')
+        if not L and not off: raise BadData('the answer has no news in it')
+        for x in L or []: got[x['announce_id']] = x
+    return [p for p in (read_post(x) for x in sorted(got.values(), key=lambda x: str(x.get('post_at')))) if p]
+
+
+def event_dates():
+    """reads the CMs and LOHs of the global server from GameTora and from the official news into cm_list and loh_list -> (True if something is new, {source: None or why it failed}). Where both know something, the news counts"""
+    res = {}; tracks = present('racetracks') or {}; courses = {c['id'] for t in tracks.values() for c in t['courses']}
+    old = {n: present(n) or [] for n in ('cm_list', 'loh_list')}; new = dict(old)
+    try:
+        man = get(GAMETORA + 'manifests/umamusume.json'); ld = lambda key: get(f'{GAMETORA}umamusume/{key}.{man[key]}.json')
+        C = {c['cm']: c for c in old['cm_list']}
+        for g in ld('en/events/champions-meeting'):
+            c = cm_entry(dict(id=g['id'], name=(C.get(g['id']) or {}).get('name_jp') or g.get('name')), g)
+            if c['courseId'] in courses: C[g['id']] = c      # (a new racecourse comes with the update of all lists: only the dates until then)
+            elif g['id'] in C: C[g['id']] = dict(C[g['id']], global_start=c['global_start'], global_end=c['global_end'])
+        cms = keep_official([C[k] for k in sorted(C)], 'cm_list')
+        L = [c for c in keep_official(loh_entries(ld('events/league-of-heroes'), ld('en/events/league-of-heroes')), 'loh_list') if c['courseId'] in courses]
+        new = dict(cm_list=cms, loh_list=L); res['GameTora'] = None
+    except Exception as e: res['GameTora'] = why(e)
+    try:
+        posts = news(); new = {n: add_news(new[n], [p for p in posts if p['kind'] == k], tracks) for n, k in (('cm_list', 'CM'), ('loh_list', 'LOH'))}; res['Official news'] = None
+    except Exception as e: res['Official news'] = why(e)
+    files = {n: v for n, v in new.items() if v and v != old[n]}
+    if files: check(files); save(files)
+    return bool(files), res
 
 
 def gametora():
@@ -113,6 +209,7 @@ def gametora():
     ld = lambda key: get(f'{GAMETORA}umamusume/{key}.{man[key]}.json')
     cards = ld('character-cards')
     jp, en = ld('events/champions-meeting'), {x['id']: x for x in ld('en/events/champions-meeting')}
+    lohs = loh_entries(ld('events/league-of-heroes'), ld('en/events/league-of-heroes'))
     names = {t['id']: t['name_en'] for t in ld('racetracks_extended')}
     tracks = {}
     for t in ld('racetracks'):
@@ -123,6 +220,7 @@ def gametora():
     cms = []
     for x in sorted(jp, key=lambda x: x['id']):
         cms.append(cm_entry(x, en.get(x['id'])))
+    cms, lohs = keep_official(cms, 'cm_list'), keep_official(lohs, 'loh_list')
     # evolved skills per outfit: new (evolved) skill, old (gold skill it evolves from), condition groups
     # (any condition of a group is enough; every group is needed), servers that have it
     evos = {}
@@ -136,7 +234,7 @@ def gametora():
                                            unique=c.get('skills_unique') or [])
                    for c in cards}
     outfit_names = {str(c['card_id']): [c['name_en'], VERSIONS.get(c.get('version'), (c.get('version') or '').replace('_', ' ').title())] for c in cards}
-    return dict(cm_list=cms, racetracks=tracks, evolutions=evos, card_skills=card_skills, outfit_names=outfit_names), cards, ld('skills')
+    return dict(cm_list=cms, loh_list=lohs, racetracks=tracks, evolutions=evos, card_skills=card_skills, outfit_names=outfit_names), cards, ld('skills')
 
 
 def small_png(b, size=ICON):

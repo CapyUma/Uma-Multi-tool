@@ -223,7 +223,7 @@ def download(cm, style, card, debuff=False, log=None):
     except (KeyError, IndexError, TypeError, AttributeError) as e: raise vc.HkFormat() from e
     if builds and not (any(b['deck'] for b in builds) and any(b['skills'] for b in builds) and any(b['sparks'] for b in builds)): raise vc.HkFormat()      # a part renamed: the copy from before stays
     if not teams and total: raise vc.HkFormat()
-    if not tl: raise LookupError(f"No {'debuffer ' if debuff else ''}team in CM{cm} used {vc.uma_name(card)} with this style "
+    if not tl: raise LookupError(f"No {'debuffer ' if debuff else ''}team in {vc.event_tag(cm)} used {vc.uma_name(card)} with this style "
                                  f"(UmaLogs {snap.get('label') or sid}).")
     D = dict(cm=int(cm), style=style, card=card, debuff=debuff, label=snap.get('label') or sid, fetched=time.time(), total=total,
              read=len(teams), players=first.get('totalOwners'), roles=True, teams=tl, builds=builds)      # roles: counted with roles() (older copies: only hakuraku's own debuffers)
@@ -238,7 +238,7 @@ def small_sample(D):
     t, u = len(D['teams']), len(D['builds'])
     if min(t, u) >= SMALL: return ''
     style = next((n for c, n in vc.STRATEGIES if c == D['style']), D['style'])
-    return (f"Small sample: CM{D['cm']} {style} {vc.uma_name(D['card'])}{' (debuffer)' if D['debuff'] else ''} has only {t:,} team{'s' * (t != 1)} with {u:,} different "
+    return (f"Small sample: {vc.event_tag(D['cm'])} {style} {vc.uma_name(D['card'])}{' (debuffer)' if D['debuff'] else ''} has only {t:,} team{'s' * (t != 1)} with {u:,} different "
             f"uma{'s' * (u != 1)} (fewer than {SMALL}). Its win rates and usage can be far off by chance.")
 
 

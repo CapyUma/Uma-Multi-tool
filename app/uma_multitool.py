@@ -728,9 +728,21 @@ def in_umalator(course_id):
     return str(course_id) in _ld('course_data.json')
 
 
+LOH = 1000                      # League of Heroes 3 is event number 1003 wherever the app has a CM number
+
+
+def event_tag(cm):
+    """CM24, LOH3"""
+    try: n = int(cm)
+    except (TypeError, ValueError): return 'CM' + str(cm)
+    return f'LOH{n - LOH}' if n > LOH else f'CM{n}'
+
+
 def cm_list():
     """{cm number: CM dict(name, courseId, ground, season, weather, time, source...)} (GameTora data, tools/update_cm_data.py)"""
-    return {c['cm']: c for c in _ld('cm_list.json')}
+    try: loh = _ld('loh_list.json')                         # (League of Heroes: LOH + its number, see event_tag)
+    except (OSError, ValueError): loh = []
+    return {c['cm']: c for c in _ld('cm_list.json')} | {LOH + c['cm']: c for c in loh}
 
 
 def dist_type(metres):
@@ -1092,14 +1104,15 @@ def cm_times(c):
     and its final can be raced for the last 24 hours"""
     s = c.get('global_start')
     if not s: return None
-    e = c.get('global_end') or s + 6 * 86400 - 60
+    e = c.get('global_end') or s + (c.get('length') or 6 * 86400 - 60)
+    if 'length' in c: return s, e, e                     # (League of Heroes)
     return s, e + 60 - 86400 if e % 3600 else e - 86400, e          # (GameTora's end is one minute before the full hour)
 
 
 def cm_when(c, now=None):
     """what the app shows next to the CM: (text, True while something is counted down), in the computer's time zone"""
-    now = time.time() if now is None else now; t = cm_times(c)
-    if not t: return 'Round 1 not announced yet', False
+    now = time.time() if now is None else now; t = cm_times(c); loh = 'length' in c; more = '   (weather, ground and mood are random)' if c.get('random') else ''
+    if not t: return ('Not announced yet' if loh else 'Round 1 not announced yet') + more, False
     lt = time.localtime
     day = lambda s: f'{MONTHS[lt(s).tm_mon - 1]} {lt(s).tm_mday}'
     at = lambda s: f'{day(s)}, {lt(s).tm_hour:02d}:{lt(s).tm_min:02d}'
@@ -1107,6 +1120,10 @@ def cm_when(c, now=None):
         n = -int((now - s) // 1); d = n // 86400
         return (f'{d} day' + 's' * (d != 1) + ' ' if d else '') + f'{n // 3600 % 24:02d}:{n // 60 % 60:02d}:{n % 60:02d}'
     start, final, end = t
+    if loh:                                              # no rounds: one period
+        if now < start: return f'Starts in {left(start)} ({at(start)}){more}', True
+        if now < end: return f'Started: {day(start)}   Ends in {left(end)} ({at(end)}){more}', True
+        return f'{day(start)}, {lt(start).tm_year} to {day(end)}, {lt(end).tm_year}{more}', False
     if now < start: return f'Round 1 in {left(start)} ({at(start)})', True
     if now < final: return f'Round 1: {day(start)}   Final in {left(final)} ({at(final)})', True
     if now < end: return f'Round 1: {day(start)}   Final: {day(final)} (ends in {left(end)})', True
@@ -1116,13 +1133,14 @@ def cm_when(c, now=None):
 def cm_unannounced(cms, now=None):
     """the last CM of the global server is over and no later one is known"""
     now = time.time() if now is None else now
-    return all(t[2] < now for t in map(cm_times, cms.values()) if t)
+    return all(t[2] < now for t in (cm_times(c) for c in cms.values() if 'length' not in c) if t)
 
 
 def cm_ended(cm):
     """True once a CM is over on the global server (global start + CM_DAYS); False if its global start isn't known"""
-    try: start = (cm_list().get(int(cm)) or {}).get('global_start')
+    try: c = cm_list().get(int(cm)) or {}; start = c.get('global_start')
     except (TypeError, ValueError): return False
+    if start and 'length' in c: return time.time() > cm_times(c)[2]
     return bool(start) and time.time() > start + CM_DAYS * 86400
 
 
@@ -1175,7 +1193,7 @@ def _hk_read(cm, strategy, log=None):
     variants = {str(k): [str(x) for x in v] for k, v in ov['variants'].items()}
     style = HAKU_STYLE.get(strategy, 'Senko')
     groups = {str(r[col['skillId']]): r for r in ov['rows'] if r[col['style']] == style}
-    if not groups and any(r[col['style']] in HAKU_STYLE.values() for r in ov['rows']): raise LookupError(f'No uma of this running style in the UmaLogs of CM{cm}.')
+    if not groups and any(r[col['style']] in HAKU_STYLE.values() for r in ov['rows']): raise LookupError(f'No uma of this running style in the UmaLogs of {event_tag(cm)}.')
     multi = sorted(k for k in groups if len(variants.get(k, [k])) > 1)    # groups with versions: need their details
     def detail(k):
         import urllib.error
@@ -1214,7 +1232,7 @@ def hk_data(cm, strategy, log=None, refresh=False):
         if d: return d
     hk_download(cm, strategy, log)
     d = hk_copy(cm, strategy)
-    if not d: raise LookupError(f'Could not save the hakuraku data of CM{cm}.')
+    if not d: raise LookupError(f'Could not save the hakuraku data of {event_tag(cm)}.')
     return d
 
 
@@ -1242,8 +1260,9 @@ class NoUmaLog(LookupError):
 
 def _umalog_snapshot(cm):
     snaps = _haku_get('/api/simdata/manifest').get('snapshots') or []
-    snap = next((x for x in snaps if re.fullmatch(rf'cm{int(cm)}(-.*)?', str(x.get('cmId', ''))) and x.get('skillAnalysis')), None)
-    if not snap: raise NoUmaLog(f'CM{cm} has no UmaLog on hakuraku.moe (UmaLogs has ' +
+    snap = next((x for x in snaps if re.fullmatch(rf'{event_tag(cm).lower()}(-.*)?', str(x.get('cmId', '')).lower()) and x.get('skillAnalysis')), None)
+    if not snap and int(cm) > LOH: raise NoUmaLog(f'hakuraku.moe has no data for {event_tag(cm)} (League of Heroes). Its UmaLogs only have Champions Meetings so far.')
+    if not snap: raise NoUmaLog(f'{event_tag(cm)} has no UmaLog on hakuraku.moe (UmaLogs has ' +
                                    ', '.join(sorted({re.sub(r'-.*', '', x['cmId']).upper() for x in snaps}, key=lambda t: int(re.sub(r'\D', '', t) or 0))) + ').')
     return snap
 

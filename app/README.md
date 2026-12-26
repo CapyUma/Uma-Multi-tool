@@ -24,24 +24,42 @@ Websites (internet connection):
 | **Hakuraku** (https://hakuraku.moe) | CM Skill Analyzer, CM Build Analyzer, activation and win rates; friend codes when uma.moe can't be used or lists nothing |
 | **uma.moe** (https://uma.moe/database) | Parent search tab and friend code search; needs your own free API key |
 | **Umamusume DB** (https://uma.pure-db.com) and **ChronoGenesis** (https://chronogenesis.net) | optional: opened in your browser for friend codes not found above |
-| **GameTora** (https://gametora.com) | new umas, skills, CMs, racetracks and evolutions, when you press the update button (see *New umas and skills*) or run `tools\update_cm_data.py`; by itself only the list of CMs, while the next one isn't announced (see *CM times*) |
+| **GameTora** (https://gametora.com) | new umas, skills, CMs, racetracks and evolutions, when you press the update button (see *New umas and skills*) or run `tools\update_cm_data.py`; only the lists of CMs and Leagues of Heroes with **Check dates**, and now and then by itself (see *CM and LOH times*) |
 | **GitHub** (https://github.com, files of both umalators) | same button: what the umalators can simulate |
 
 Umas are named as on https://gametora.com/umamusume/characters: *Tokai Teio*, *Tokai Teio (Anime Collab)* (`data\outfit_names.json`).
 
-### CM times
+### CM and LOH times
 
 Next to the race conditions the app shows when the selected CM is on the global server, in your computer's time zone:
 
 * **before it**: a countdown to round 1, with its date and time,
 * **while it runs**: the date of round 1 and a countdown to the final, then how long the final is still open,
 * **after it**: the date of round 1 and the date the final was released (not the day it ends),
-* *Round 1 not announced yet* if GameTora has no global date.
+* *Round 1 not announced yet* if no global date is known.
 
 The start GameTora lists is the start of **round 1**, not of the registration (checked against the times of saved races of CM11 to CM23: every race of the first day was run within 24
-hours after it). A CM lasts six days, and its final is released five days after the start of round 1. When the last CM is over and no later one is known, the app asks GameTora by itself:
-after it is opened and once an hour while it stays open (every 10 minutes if there was no connection). When the next CM is announced, its times, racecourse and conditions
-replace the ones of the Japanese server in `data\cm_list.json` and are used at once, unless you changed the conditions by hand; a running simulation is waited for.
+hours after it). A CM lasts six days, and its final is released five days after the start of round 1.
+
+**Check dates** (right end of the Conditions row, always there) reads the dates of all Champions Meetings and Leagues of Heroes of the global server at once and lists the ones to come. It reads two sources:
+
+* **GameTora**: all CMs and LOHs so far;
+* the **official news** of the game (the feed behind https://umamusume.com/news/, its last 100 posts): announces a CM about two weeks ahead, usually before GameTora has it. The app reads the date and race conditions out of the text of the post. Where both know something, the news
+  counts. The feed is made for the website and can change; if one source can't be read, the other one is used and a message says so.
+
+The app also does this by itself, after it is opened and while it stays open: once an hour while no CM is ahead, else once a day (every 10 minutes if there was no connection). New times, racecourses and conditions replace the ones of the Japanese server in `data\cm_list.json` and
+`data\loh_list.json` and are used at once, unless you changed the conditions by hand; a running simulation is waited for.
+
+### CM or LOH
+
+**CM** / **LOH** next to the number switches between Champions Meetings and **Leagues of Heroes**: in the Race row, the CM Skill Analyzer, the CM Build Analyzer and Parent search. It is one setting, like the number: changing it in one place changes it everywhere. CM is the default; the app
+remembers the last number of each, and what was chosen when it was closed. LOH 1 to 17 are those of the Japanese server from GameTora (`(JP)`) until global announces its own.
+
+* Weather, ground and mood are random in every LOH race. The preset enters Sunny and Firm; changing them doesn't count as changed.
+* An LOH has no rounds: the app shows when it starts and ends. For one announced without an end, the length it had in Japan is used.
+* Hakuraku has no LOH data yet, so win rates, samples and Parent search don't work for LOH; the app says so. If Hakuraku adds LOHs the way it lists CMs (`loh1`), they are found without a change. Simulations work as for CMs.
+* No LOH had been announced in the official news when this was made (2026-12-26). The app expects such a post to be written like those about CMs (`read_post` in `data_update.py`).
+* In the code an LOH is event number 1000 + its number (`vc.LOH`, `event_tag`, `App.cm_id`).
 
 ### New umas and skills
 
@@ -298,12 +316,18 @@ It has no sparks, score or win rates. Skills the app doesn't know are left out, 
 Three Nice Natures come with the app (`data\test_umas.json`), at the very bottom of the list with the status *Default test uma*. **No Debuff** is Uma 2 in the Compare tab when the app starts;
 **Stamina Debuffer** and **Velocity Debuffer** bring a full set of debuffs of their kind. They aren't counted among your umas. Their labels can be changed; an empty label brings the default one back.
 
-* All: Late Surger, S on every distance and A on every other aptitude, about 1500 speed and 1200 in the other stats, score exactly 33333.
+* All: Late Surger, S on every distance and A on every other aptitude, about 1500 speed and 1200 in the other stats, all ending in 3, score exactly 33333 (`score.py`, see *Rank score*). The debuffers have 1533 speed and 1233 in the rest.
 * No Debuff has no skill that affects opponents, so it doesn't distort a comparison.
-* Skills: three gold recoveries that work on every track (Swinging Maestro, Breath of Fresh Air, Relax), so that they have stamina to spare even on 3200 m and stamina debuffs don't look far too good against them; Fast & Furious, her evolved skills, then the highest L/SP over eight very different CMs (1200 to 3200 m,
+* Skills of No Debuff: three gold recoveries that work on every track (Swinging Maestro, Breath of Fresh Air, Relax), so that they have stamina to spare even on 3200 m and stamina debuffs don't look far too good against them; Fast & Furious, her evolved skills, then the highest L/SP over eight very different CMs (1200 to 3200 m,
   turf and dirt, both directions). Apart from her evolved skills and the debuffs, nothing depends on one distance, direction, ground or season, so she does decently on all tracks. Uniques and evolved skills that aren't hers were not allowed.
 * Debuffs: Stamina Debuffer has Subdued and Flustered for all four styles, All-Seeing Eyes, Mystifying Murmur and the inherited Adventure of 564. Velocity Debuffer has Hesitant for all four styles, Keen Eye,
-  Dominator and the inherited Adventure of 564. All-Seeing Eyes and Mystifying Murmur are the golds that her own evolved skills replace, so Stamina Debuffer doesn't have those.
+  Dominator and the inherited Adventure of 564. These two golds are the only gold or evolved skills each of them has: Adventure of 564 should set off nothing but debuffs.
+* Other skills of the debuffers: only white ones that work on any course. Seven recoveries (enough for 3200 m), then the best L/SP over eight very different CMs (CM17, 26, 29, 37, 40, 41, 42, 46) that add up to the score. Right-Handed ○ is the exception: most CMs are right-handed.
+
+### Rank score
+
+`score.py` works out the rank score of an uma as the game does: `score(rec)`, with the points of every stat and the rules for skills at the top of the file. Run it to check it against your own veterans (2026-12-26: exact for 252 of 259). Nothing in the app
+needs it at the moment; use it when an uma with a certain score has to be made, like the default test umas.
 
 ### Test builds
 
@@ -379,14 +403,14 @@ RUN, and reads the results the site calculates. This takes a few seconds.
     learned. One line per skill group, on its highest listed skill; only the versions that exist are filled. An
     inherited unique skill is a group of its own (not mixed with the uma's own unique skill).
   If there is saved data already, the button asks whether to use it or download it again; otherwise it reads only what is missing or over 24 hours old (once the CM is over: only what is missing).
-* The line under the button shows whether there is saved data (green, orange when it is over 48 hours old) for the selected CM and style, or not (red), and the same for the uma's character with its number of players.
+* The line under the button shows whether there is saved data (green, orange when it is over 48 hours old) for the selected CM and style, or not (grey), and the same for the uma's character with its number of players.
 * **Average win rate** (bold, next to Reset coefficients): of the umas the win rate columns are from: the character in that style, or the whole style of that CM (filter off, or too few players;
   the character's own average is then in the line below). Only from saved data, nothing is downloaded for it. Win rates show their difference from it: `32.2% (+1.8)` = 1.8% above an average of 30.4%.
 * **Filter by character** (on by default): Usage, Adjusted win rate and the win rate columns count only the selected uma's character (outfit) in that style, from the CM Build Analyzer's data,
   which Import Hakuraku then reads too. They are win rates of *having* the skill, and *Win not act.* is empty, since activation isn't published per character; activation rates and
   coefficients stay those of all characters. With fewer than **200 players** all characters are shown instead: a check with CM24 data found a character's own win rates clearly better than the
   all-character ones from about 200 players on, but too noisy with fewer (about 3 points of standard error with 92 players). A win rate also needs 20 players with (or without) the skill (then about 4 points of standard error).
-* A red note shows which data is used and when it was downloaded. If the CM has no UmaLog (UmaLogs has CM16 onwards), it says so.
+* A grey note (orange if the coefficients need data that isn't there yet) shows which data is used and when it was downloaded. If the CM has no UmaLog (UmaLogs has CM16 onwards), it says so.
 * **Warning: hakuraku's rates can be inaccurate** for your uma: they come from many other builds (and a rare version,
   e.g. a gold skill few umas of that style have, has few samples), and the umalator already simulates when a skill can
   trigger.
@@ -534,7 +558,7 @@ default, or by **group usage rate** or **usage rate** (radio buttons). Clicking 
 Gold and unique skills are shown in dark gold text, evolved skills in purple. These are plain win rates from the logs: strong umas learn
 good skills, so they show correlation, not cause. The same warning as for imported activation rates applies.
 **Import Hakuraku** downloads the CM and style again; if the saved copy is less than 24 hours old, it asks first.
-The line above the text shows whether there is saved data for the chosen CM and style (green, orange when it is over 48 hours old, with its time) or not (red), as in the skill planner.
+The line above the text shows whether there is saved data for the chosen CM and style (green, orange when it is over 48 hours old, with its time) or not (grey), as in the skill planner.
 
 **The CM is shared with the main window:** the analyzer's CM and the Race row's CM are the same setting. Changing
 either one changes the other and sets that CM's track, course and race conditions (season, ground, weather, time).
@@ -558,7 +582,7 @@ once, differences from the average) work as in the CM Build Analyzer. Columns:
 The decks, parent sparks and races of one character in a Champions Meeting, from hakuraku.moe UmaLogs (every evaluated team). Choose the
 **CM** (the main window's), the **Style** (shared with the Skill planner and the CM Skill Analyzer) and the **Character**: type part of the
 name; every character in the game is listed, each outfit by itself. Selecting an uma in the list chooses its character here. **Run** reads the data once (up to about a minute) and keeps a copy in
-`output\hakuraku`; a saved copy is shown by itself. The green / orange / red line for saved data, the question before downloading a recent copy again and the orange **Update Hakuraku** button work as in the CM Skill Analyzer. **Debuffer
+`output\hakuraku`; a saved copy is shown by itself. The green / orange / grey line for saved data, the question before downloading a recent copy again and the orange **Update Hakuraku** button work as in the CM Skill Analyzer. **Debuffer
 builds** shows the teams where the character was a debuffer; they are not part of the normal data.
 
 * **Usage**: each player counts once, shared over the teams they tried. Decks with the same six cards are one deck, whatever the limit breaks.
@@ -757,7 +781,7 @@ line of its own (light blue) for this CM and style; untick it to remove it. An a
 
 * Stars of every blue and pink spark, all blue / pink / green / white stars, number of white sparks: of the parent and its two parents together, or of the parent alone. Its G1 wins and score, and the affinity with the character to train.
 * **Any sparks**: any spark by name, with at least so many stars, *parent only* = without its own parents. As in the Inheritance tab, a race spark also counts for the skill it gives a hint for.
-* Its parents (two that must be there, two that must not), G1 races it won, the support card the trainer lends too with its limit break, only trainers with a free place in their friend list.
+* Its parents (two that must be there, two that must not), G1 races it won, the trainer's support card with its limit break, only trainers with a free place in their friend list.
 * A blue spark in the filter replaces the stat of the advice. White sparks that are only nice to have belong in the white sparks list, not in the filter.
 
 **2. The search.** For each ticked main parent uma.moe is asked for parents with 3★ or more of the blue stat, 6★ blue in all, stars for the distance and 17 or more G1 wins, the most white sparks first, and again for each of the three most
@@ -778,9 +802,10 @@ places by its usage.
 
 In both the affinity with the character to train raises the points a little. The filter works the same in all three.
 
-**Columns**: affinity, blue, pink, green, all white, wanted white sparks, G1 wins, trainer, friend code and the rest. Stars are those of the parent and its two parents together, in brackets those of the parent alone.
+**Columns**: affinity, the blue, pink and green sparks with their stars (each in its colour; blue and green in the game's order, pink by distance, surface, style), the stars of all wanted white sparks together, the stars of all white sparks together without race sparks, G1 wins of the parent itself, trainer, friend code and the rest.
+**Show total sparks of** (above the results) counts the sparks of the **Parent + grandparents** or of the **Parent only**, in all results. Choosing Parent or Great-grandparent in *Search for a* sets the first, Grandparent the second; it can be changed at any time. It changes only what is shown (and sorted by), not the ranking.
 
-**Click a parent** to see all its white sparks with their stars in a window above the list, the wanted ones first; the blue **Copy friend code** button then shows its code. A click anywhere else in the app, Escape or ✕ ends the selection
+**Click a parent** to see all sparks of it and of its two parents (the grandparents) in a window above the list, in three columns: blue, pink, green, white skills, scenarios, races, each with its stars; the recommended sparks (the ticked white sparks and the pink spark for the distance of the CM searched for) have a green background. The blue **Copy friend code** button then shows its code. A click anywhere else in the app, Escape or ✕ ends the selection
 and closes the window.
 
 **Earlier searches stay in the list**, below the newest one after an empty line, until the app closes. A trainer who is found again is only in the newest one. Click a heading to sort (every search by itself), a third time for the ranking again.
@@ -795,6 +820,8 @@ are known: they can be used in the Inheritance tab like a veteran, also as Uma 1
 **Delete saved parent** (bottom, only shown while one is selected) removes it.
 
 ### Saved Hakuraku data
+
+**Comes with the app:** CM24 data (downloaded 2026-12-26), so it can be used right away: the skills of all four running styles, the decks and sparks of the 16 umas of the CM24 guide samples (each in its style) and some more, the main parents and sparks for all four styles, and three drawn sample sets.
 
 **No data yet** for what is chosen: **Import Hakuraku** is a big blue button, and an empty table in the analyzers and Parent search shows it again in its middle. Data over 48 hours old: orange.
 
@@ -814,7 +841,7 @@ Evolved skills are shown with their uma's name everywhere in the app, e.g. "Teio
 
 The two **Race** rows set the race sent to the umalator:
 
-* **CM**: enter a CM number (1-50). Racecourse, distance and conditions are then set to match that CM. Next to the
+* **CM** / **LOH**: enter the number of a CM (1-50) or League of Heroes (1-17). Racecourse, distance and conditions are then set to match that CM. Next to the
   number is the CM's name. "(JP)" means global hasn't held it yet, so its conditions come from the JP server.
   "- changed" means you edited something after choosing the CM.
 * **Racecourse** and **Distance**: Distance lists only that racecourse's turf and dirt courses, with inner / outer
@@ -836,7 +863,7 @@ The choice is remembered. The uma's distance and surface aptitudes for the chose
     site's default uma, which looks the same as an untouched slot.)
 * **Copy link**: copies the same link.
 
-Data: `data/cm_list.json` and `data/racetracks.json` come from GameTora, and `data/kachi_known.json` lists what Kachi Dev's umalator knows. Refresh them when new CMs are
+Data: `data/cm_list.json`, `data/loh_list.json` and `data/racetracks.json` come from GameTora, and `data/kachi_known.json` lists what Kachi Dev's umalator knows. Refresh them when new CMs are
 announced with `python tools\update_cm_data.py` (it does the same as the update button). `data/course_data.json` is the umalator's own course list,
 used to check whether a course can be simulated.
 

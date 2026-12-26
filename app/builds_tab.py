@@ -8,7 +8,7 @@ import cm_builds as cb
 import uma_multitool as vc
 import inherit
 from inherit_tab import ONLY, SearchBox, SparkFinder, table
-from sim_tabs import GREY, RUN_FG, HkButton, StyleBox, confirm_reload, data_state, item_key
+from sim_tabs import GREY, RUN_FG, EventBox, HkButton, StyleBox, confirm_reload, data_state, item_key
 
 MIN_PLAYERS = vc.HAKU_MIN_PLAYERS                 # sorted by win rate: decks of fewer players come last (a few lucky teams would lead)
 SHOWN = 150                                       # decks listed at most
@@ -71,7 +71,7 @@ class BuildData:
     # ---- what is chosen
     def key(self):
         """(CM, style, outfit, debuffer builds) or None"""
-        try: cm = int(self.app.cm.get())
+        try: cm = self.app.cm_id()
         except ValueError: return None
         card = self.names.get(self.name.get())
         return (cm, self.style.get() or 'Senkou', card, self.debuff.get()) if card else None
@@ -108,7 +108,7 @@ class BuildData:
     @staticmethod
     def what(k):
         """CM24 Pace, Narita Brian: what a key stands for"""
-        cm, style, card, debuff = k; return f"CM{cm} {dict(vc.STRATEGIES).get(style, style)}{' debuffer' if debuff else ''}, {vc.uma_name(card)}"
+        cm, style, card, debuff = k; return f"{vc.event_tag(cm)} {dict(vc.STRATEGIES).get(style, style)}{' debuffer' if debuff else ''}, {vc.uma_name(card)}"
 
     # ---- reading
     def run(self, refresh=False):
@@ -158,8 +158,7 @@ class BuildAnalyzerTab(BuildData):
         self.setup(app); self.rows = {}; self.min_shown = None; self.sparks = []; self.cards = []; self.own = None; self.base = self.spark_base = None
         f = self.frame = ttk.Frame(nb, padding=6); nb.add(f, text='CM Build Analyzer')
         top = ttk.Frame(f); top.pack(fill='x')
-        ttk.Label(top, text='CM').pack(side='left')
-        ttk.Spinbox(top, from_=1, to=max(app.cms), textvariable=app.cm, width=4, command=app.on_cm).pack(side='left', padx=(3, 12))      # the Race row's CM
+        EventBox(app, top).pack(side='left', padx=(3, 12))      # the Race row's CM
         self.style = StyleBox(top, 'Style:', on_change=lambda: app.sync_style(self.style)); self.style.frame.pack(side='left', padx=(0, 12))
         self.choices(top)
         self.avg = tk.StringVar(); ttk.Label(top, textvariable=self.avg, font=('Segoe UI', 10, 'bold')).pack(side='left', padx=(14, 0))      # of this CM, style and character

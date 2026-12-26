@@ -64,23 +64,24 @@ class App(tk.Tk):
         rf = ttk.Frame(self, padding=(8, 0, 8, 2)); rf.pack(fill='x')
         self.tracks = vc.tracks(); self.cms = vc.cm_list()
         r = self.settings.get('race') or {}
-        self.cm = tk.StringVar(value=r.get('cm', '')); self.cm_name = tk.StringVar()
+        self.cm = tk.StringVar(value=r.get('cm', '')); self.cm_name = tk.StringVar(); self.cm_boxes = []        # the number, of a Champions Meeting or League of Heroes (kind)
+        self.kind = tk.StringVar(value='LOH' if r.get('kind') == 'LOH' else 'CM'); self.last_no = dict(self.settings.get('event_no') or {}, **{self.kind.get(): self.cm.get()}); self._kind = self.kind.get()
         self.track = tk.StringVar(); self.course = tk.StringVar(); self.turn = tk.StringVar()
         self.season = tk.StringVar(value=r.get('season') or 'Spring'); self.ground = tk.StringVar(value=r.get('ground') or 'Firm')
         self.weather = tk.StringVar(value=r.get('weather') or 'Sunny'); self.time_ = tk.StringVar(value=r.get('time') or 'Midday')
         self._quiet = True
         self.set_course(r.get('courseId') or self.tracks['Tokyo'][0]['id'])
-        ttk.Label(rf, text='Race   CM').pack(side='left')
-        self.cm_box = ttk.Spinbox(rf, textvariable=self.cm, from_=1, to=max(self.cms), width=4, command=self.on_cm); self.cm_box.pack(side='left', padx=(3, 2))
+        import sim_tabs
+        ttk.Label(rf, text='Race').pack(side='left', padx=(0, 6)); sim_tabs.EventBox(self, rf).pack(side='left', padx=(0, 2))
         self.cm.trace_add('write', lambda *_: self.on_cm())
-        ttk.Label(rf, textvariable=self.cm_name, width=24, foreground='#1F4E79').pack(side='left')
-        ttk.Label(rf, text='Racecourse').pack(side='left', padx=(6, 0))
-        tb = self.track_box = ttk.Combobox(rf, textvariable=self.track, values=list(self.tracks), width=15, state='readonly'); tb.pack(side='left', padx=3)
+        ttk.Label(rf, textvariable=self.cm_name, foreground='#1F4E79').pack(side='left')
+        ttk.Label(rf, text='Racecourse').pack(side='left', padx=(3, 0))
+        tb = self.track_box = ttk.Combobox(rf, textvariable=self.track, values=list(self.tracks), width=14, state='readonly'); tb.pack(side='left', padx=3)
         tb.bind('<<ComboboxSelected>>', self.on_track)
-        ttk.Label(rf, text='Distance').pack(side='left', padx=(6, 0))
-        self.course_box = ttk.Combobox(rf, textvariable=self.course, width=22, state='readonly'); self.course_box.pack(side='left', padx=3)
+        ttk.Label(rf, text='Distance').pack(side='left', padx=(2, 0))
+        self.course_box = ttk.Combobox(rf, textvariable=self.course, width=21, state='readonly'); self.course_box.pack(side='left', padx=3)
         self.course_box['values'] = [c['label'] for c in self.tracks[self.track.get()]]
-        self.turn_label = ttk.Label(rf, textvariable=self.turn, width=13, font=('Segoe UI', 9, 'bold')); self.turn_label.pack(side='left', padx=4)
+        self.turn_label = ttk.Label(rf, textvariable=self.turn, font=('Segoe UI', 9, 'bold')); self.turn_label.pack(side='left', padx=4)
         self.hide_indep = tk.BooleanVar(value=bool(self.settings.get('hide_independent')))
         ttk.Checkbutton(rf, text='Hide Independent Trainers', variable=self.hide_indep, command=self.on_hide_indep).pack(side='right')
         for t, *p in (('Set up guide', 'Set Up Instructions.pdf'), ('User guide', 'User Guide.pdf')):      # (right to left)
@@ -89,13 +90,14 @@ class App(tk.Tk):
         ttk.Label(rf2, text='Conditions').pack(side='left', padx=(38, 0))
         for lab, var, vals, w in (('Season', self.season, vc.SEASONS, 8), ('Ground', self.ground, vc.GROUNDS, 6),
                                   ('Weather', self.weather, vc.WEATHERS, 7), ('Time', self.time_, vc.TIMES, 8)):
-            ttk.Label(rf2, text=lab).pack(side='left', padx=(8, 0))
+            ttk.Label(rf2, text=lab).pack(side='left', padx=(5, 0))
             ttk.Combobox(rf2, textvariable=var, values=vals, width=w, state='readonly').pack(side='left', padx=3)
         for v in (self.course, self.season, self.ground, self.weather, self.time_): v.trace_add('write', lambda *_: self.race_changed())
-        ttk.Label(rf2, text='Mood').pack(side='left', padx=(8, 0))           # next to Time, like the other conditions
-        ttk.Combobox(rf2, textvariable=self.mood, values=('2', '1', '0', '-1', '-2'), width=5, state='readonly').pack(side='left', padx=3)
+        ttk.Label(rf2, text='Mood').pack(side='left', padx=(5, 0))           # next to Time, like the other conditions
+        ttk.Combobox(rf2, textvariable=self.mood, values=('2', '1', '0', '-1', '-2'), width=3, state='readonly').pack(side='left', padx=3)
         self.mood.trace_add('write', lambda *_: self.show())
         lb = ttk.Button(rf2, text='Use umalator link from clipboard', command=self.paste_link); lb.pack(side='right')
+        self.cm_btn = ttk.Button(rf2, text='Check dates', command=self.check_cms); self.cm_btn.pack(side='right', padx=(0, 6)); self.cm_by_hand = False      # always there
         # when the CM is: beside the conditions, or on a line of its own in a narrow window
         self.cm_when = tk.StringVar(); self.cm_line = ttk.Frame(self, padding=(46, 0, 8, 6)); self.cm_labels = []
         for f in (rf2, self.cm_line): self.cm_labels.append(tk.Label(f, textvariable=self.cm_when, anchor='w', fg='#1F4E79'))
@@ -201,7 +203,7 @@ class App(tk.Tk):
         self.hk = None; self._hk_key = None                  # the local hakuraku copy for the CM and planner style (reload_hk)
         self.coef_note = tk.StringVar(value='')
         self.after(1000, self.hk_tick)
-        ttk.Label(pf, textvariable=self.coef_note, foreground='#C00000', wraplength=1200, justify='left').pack(fill='x')
+        self.coef_label = ttk.Label(pf, textvariable=self.coef_note, foreground='#555555', wraplength=1200, justify='left'); self.coef_label.pack(fill='x')
         abf = ttk.Frame(pf); abf.pack(fill='x', pady=(0, 2))
         self.ab_btn = ttk.Button(abf, text='Auto build (best vs Uma 2)', command=self.auto_build); self.ab_btn.pack(side='left')
         self.ab_mode_var = tk.StringVar(value=self.AB_MODES.get(self.settings.get('ab_mode'), self.AB_MODES['ratio']))
@@ -333,7 +335,7 @@ class App(tk.Tk):
         for d, new in ((self.builds_tab.names, cb.characters()), (self.samples.names, cb.characters()), (self.parent_tab.names, cb.characters()),
                        (self.inherit_tab.src.charas, dict(sorted((vc.outfit_info(c * 100 + 1)[0], c) for c in inherit.tables()['charas'])))): d.clear(); d.update(new)
         r = self.race(); self.tracks = vc.tracks(); self.cms = vc.cm_list()
-        self.cm_box.configure(to=max(self.cms)); self.track_box['values'] = list(self.tracks); self.set_course(r['courseId']); self.update_cm_name()
+        self.size_boxes(); self.track_box['values'] = list(self.tracks); self.set_course(r['courseId']); self.update_cm_name()
         self.load(); self.show()
 
     RUN_FG = '#0050B4'           # progress text of running simulations (blue, easy to see)
@@ -416,7 +418,7 @@ class App(tk.Tk):
             r = ttk.Frame(f); r.pack(fill='x', pady=5); ttk.Button(r, text=name, style='Guide.TButton', width=14, command=lambda p=path: self.open_guide(p)).pack(side='left')
             ttk.Label(r, text=text, wraplength=330, justify='left', font=('Segoe UI', 10)).pack(side='left', padx=(14, 0))
         ttk.Label(f, text='You can open both at any time with the buttons at the top right of the app.', foreground='#666666').pack(anchor='w', pady=(12, 0))
-        if self.samples.shown: ttk.Label(f, text=f'To try things out, the list already has {len(self.samples.shown)} strong builds from CM{self.samples.shown[0]["cm"]}.', foreground='#666666').pack(anchor='w')
+        if self.samples.shown: ttk.Label(f, text=f'To try things out, the list already has {len(self.samples.shown)} strong builds from {vc.event_tag(self.samples.shown[0]["cm"])}.', foreground='#666666').pack(anchor='w')
         ttk.Button(f, text='Start using the app', command=w.destroy).pack(anchor='e', pady=(12, 0)); w.bind('<Escape>', lambda e: w.destroy())
         w.update_idletasks(); w.geometry(f'+{max(0, self.winfo_rootx() + (self.winfo_width() - w.winfo_reqwidth()) // 2)}+{max(0, self.winfo_rooty() + (self.winfo_height() - w.winfo_reqheight()) // 3)}'); w.lift(); w.focus_set()
 
@@ -725,9 +727,30 @@ class App(tk.Tk):
                                           c['inout'] != old.get('inout')))
             self.course.set(best['label'])
 
+    def cm_id(self):
+        """the event chosen: the CM's number, for a League of Heroes vc.LOH + its number (a key of self.cms). ValueError: none"""
+        n = int(self.cm.get())
+        if not 0 < n < vc.LOH: raise ValueError(n)
+        return n + vc.LOH * (self.kind.get() == 'LOH')
+
+    def last_event(self):
+        """the highest number of the kind chosen"""
+        loh = self.kind.get() == 'LOH'; return max([n - vc.LOH * loh for n in self.cms if (n > vc.LOH) == loh], default=1)
+
+    def size_boxes(self):
+        for b in self.cm_boxes: b.configure(to=self.last_event())
+
+    def on_kind(self):
+        """CM / LOH was switched (in any tab): the number last chosen of that kind, else the next one that isn't over"""
+        k = self.kind.get()
+        if k == self._kind: return
+        self.last_no[self._kind] = self.cm.get(); self._kind = k; self.size_boxes(); n = str(self.last_no.get(k) or '')
+        if not n.isdigit(): n = str(next((i % vc.LOH for i, c in sorted(self.cms.items()) if (i > vc.LOH) == (k == 'LOH') and not vc.cm_ended(i)), 1))
+        self.cm.set(n)                                       # (everything that follows the CM is told by this)
+
     def on_cm(self):
         if self._quiet: return
-        try: n = int(self.cm.get())
+        try: n = self.cm_id()
         except ValueError: self.update_cm_name(); return
         c = self.cms.get(n)
         if c:
@@ -739,19 +762,19 @@ class App(tk.Tk):
         self.race_changed()
 
     def update_cm_name(self):
-        try: c = self.cms.get(int(self.cm.get()))
+        try: c = self.cms.get(self.cm_id())
         except ValueError: c = None
         self.show_cm_when(c)
-        if not c: self.cm_name.set('(no CM preset)' if self.cm.get().strip() else ''); return
+        if not c: self.cm_name.set(f'(no {self.kind.get()} preset)' if self.cm.get().strip() else ''); return
         self.cm_name.set(c['name'] + ('' if c['source'] == 'global' else ' (JP)') + ('' if self.as_preset(c) else ' - changed'))
 
     def as_preset(self, c):
         """the racecourse and conditions are the ones of the CM"""
         r = self.race()
-        return all(r[k] == c[k] for k in ('courseId', 'season', 'ground', 'weather', 'time'))
+        return all(r[k] == c[k] for k in ('courseId', 'season', 'time') + (() if c.get('random') else ('ground', 'weather')))
 
     # ---- when the CM is
-    CM_ASK = 3600                # while the next CM isn't announced, GameTora is asked again after this long
+    CM_ASK, EVENT_ASK = 3600, 86400      # the dates are read again after this long: while the next CM isn't announced / otherwise (a League of Heroes can be announced any time)
 
     def show_cm_when(self, c):
         """the countdown to round 1 (or the final), or the dates of a CM that is over"""
@@ -771,38 +794,62 @@ class App(tk.Tk):
         else: self.cm_line.pack_forget()
 
     def cm_tick(self):
-        """every second: the countdown, and GameTora is asked for the next CM once the last one is over"""
+        """every second: the countdown, and now and then the dates are read again"""
         try:
-            try: self.show_cm_when(self.cms.get(int(self.cm.get())))
+            try: self.show_cm_when(self.cms.get(self.cm_id()))
             except ValueError: pass
             import umalator_site
             if self.cm_asking:
                 if not self.cm_answer.empty() and not umalator_site.busy() and not self.updating:      # (not while a simulation uses the lists)
-                    new = self.cm_answer.get(); self.cm_asking = False
+                    new, error = self.cm_answer.get(); self.cm_asking = False
                     if new: self.use_cms()
-            elif not self.updating and time.time() > self.cm_retry and vc.cm_unannounced(self.cms) and abs(time.time() - self.settings.get('cm_asked', 0)) > self.CM_ASK:
+                    if self.cm_by_hand: self.cm_checked(new, error)
+            elif not self.updating and time.time() > self.cm_retry and abs(time.time() - self.settings.get('cm_asked', 0)) > (self.CM_ASK if vc.cm_unannounced(self.cms) else self.EVENT_ASK):
                 self.cm_asking = True; self.cm_retry = time.time() + 600                                # (no connection: again in 10 minutes)
                 threading.Thread(target=self.ask_cms, daemon=True).start()
-        except Exception: self.cm_asking = False
+        except Exception:
+            self.cm_asking = False
+            if self.cm_by_hand: self.cm_checked(False, {'The lists': 'the answer could not be used'})
         self.after(1000, self.cm_tick)
 
     def ask_cms(self):
         try:
             import data_update
-            new = data_update.cm_times(); self.settings['cm_asked'] = int(time.time())
-        except Exception: new = False                        # (no connection or a new layout: nothing changes)
-        self.cm_answer.put(new)
+            new, error = data_update.event_dates()
+            if not all(error.values()): self.settings['cm_asked'] = int(time.time())
+        except Exception as e: new = False; error = {'The lists': vc.no_home(str(e) or type(e).__name__)}      # (no connection or a new layout: nothing changes)
+        self.cm_answer.put((new, error))
+
+    def check_cms(self):
+        """Check dates: reads the dates of all CMs and Leagues of Heroes of the global server from GameTora and the official news now"""
+        if self.cm_by_hand: return
+        self.cm_by_hand = True; self.cm_btn.configure(state='disabled'); self.status.set('Reading the CM and LOH dates from GameTora and the official news...')
+        if not self.cm_asking: self.cm_asking = True; threading.Thread(target=self.ask_cms, daemon=True).start()      # (else the app is asking already); the answer: cm_tick
+
+    def cm_checked(self, new, error):
+        self.cm_by_hand = False; self.cm_btn.configure(state='normal')
+        bad = {k: e for k, e in error.items() if e}; why = '\n'.join(f'{k}: {e}' for k, e in bad.items())
+        if bad and len(bad) == len(error): self.status.set('The dates were not read.'); messagebox.showerror('CM and LOH dates', f'Neither source could be read. The dates the app has stay.\n\n{why}', parent=self); return
+        t = ['The dates were updated.' if new else 'Nothing has changed.']
+        for k, what in (('CM', 'Champions Meeting'), ('LOH', 'League of Heroes')):
+            known = [c for c in self.cms.values() if ('length' in c) == (k == 'LOH') and c.get('global_start')]; ahead = sorted((c for c in known if vc.cm_times(c)[2] > time.time()), key=lambda c: c['global_start'])
+            t.append(f'{what}: {len(known)} known on the global server.\n' + ('\n'.join(f"{self.event_name(c)}: {'starts' if k == 'LOH' else 'round 1'} {time.strftime('%Y-%m-%d %H:%M', time.localtime(c['global_start']))}" for c in ahead) if ahead else 'The next one is not announced yet.'))
+        if bad: t.append(f'Not read:\n{why}')
+        self.status.set('CM and LOH dates read.'); (messagebox.showwarning if bad else messagebox.showinfo)('CM and LOH dates', '\n\n'.join(t), parent=self)
+
+    @staticmethod
+    def event_name(c): return f"LOH{c['cm']}" if 'length' in c else f"CM{c['cm']} {c['name']}"
 
     def use_cms(self):
         """GameTora has announced a CM: use its times, racecourse and conditions"""
-        try: c = self.cms.get(int(self.cm.get()))
+        try: c = self.cms.get(self.cm_id())
         except ValueError: c = None
         old = self.cms; preset = bool(c) and self.as_preset(c)
-        self.cms = vc.cm_list(); self.cm_box.configure(to=max(self.cms))
+        self.cms = vc.cm_list(); self.size_boxes()
         if preset: self.on_cm()                              # (conditions changed by hand stay)
         else: self.update_cm_name()
         new = [c for n, c in sorted(self.cms.items()) if c.get('global_start') and not (old.get(n) or {}).get('global_start')]
-        if new: self.status.set(f"GameTora has announced CM{new[-1]['cm']} {new[-1]['name']}. {vc.cm_when(new[-1])[0]}")
+        if new: self.status.set(f"Announced: {self.event_name(new[0])}. {vc.cm_when(new[0])[0]}")
         self.save_settings_file()
 
     def update_turn(self):
@@ -817,7 +864,7 @@ class App(tk.Tk):
     def race_changed(self):
         if self._quiet: return
         self.update_turn(); self.update_cm_name()
-        self.settings['race'] = dict(cm=self.cm.get(), courseId=self.race()['courseId'], season=self.season.get(),
+        self.last_no[self._kind] = self.cm.get(); self.settings['event_no'] = dict(self.last_no); self.settings['race'] = dict(kind=self.kind.get(), cm=self.cm.get(), courseId=self.race()['courseId'], season=self.season.get(),
                                      ground=self.ground.get(), weather=self.weather.get(), time=self.time_.get())
         try:
             os.makedirs(os.path.dirname(self.SET_FILE), exist_ok=True)
@@ -953,7 +1000,7 @@ class App(tk.Tk):
         if vc.skill_costs(rec, ticks, fast)[1] > sp:
             messagebox.showinfo('Auto build', 'The ticked skills already cost more SP than the uma has.'); return
         mode = self.ab_mode()
-        try: cm = int(self.cm.get())
+        try: cm = self.cm_id()
         except ValueError:
             if mode in autobuild.NEEDS_HK: messagebox.showinfo('Auto build', 'Choose a CM number first: the activation rates are for a CM and style.'); return
             cm = None
@@ -1166,7 +1213,7 @@ class App(tk.Tk):
 
     def hk_target(self):
         """(CM number, planner style) the planner's Hakuraku columns are for"""
-        try: cm = int(self.cm.get())
+        try: cm = self.cm_id()
         except ValueError: return None, None
         it = self.selected_item() if hasattr(self, 'tree') else None
         return cm, self.pstyle.get() or (vc.default_strategy(it[1]) if it else None)
@@ -1183,7 +1230,7 @@ class App(tk.Tk):
                 except Exception: d = key = None
         changed = key != self._hk_key
         self.hk, self._hk_key = d, key
-        self.coef_note.set(self.hk_note()); self.update_hk_buttons()
+        self.show_note(); self.update_hk_buttons()
         return changed
 
     def update_hk_buttons(self):
@@ -1192,7 +1239,7 @@ class App(tk.Tk):
         self.set_hk_button(self.hk_btn, cm, style); self.show_hk_state()
         an = getattr(self, 'analyzer_tab', None)
         if an:
-            try: acm = int(an.cm.get())
+            try: acm = self.cm_id()
             except ValueError: acm = None
             self.set_hk_button(an.hk_btn, acm, an.style.get() or 'Senkou'); an.show_state(); an.chars.update_button()
         if hasattr(self, 'builds_tab'): self.builds_tab.update_button()
@@ -1222,18 +1269,18 @@ class App(tk.Tk):
         cm, style = self.hk_target(); C = self.char_stats(); mean = C['mean'] if C else (self.hk or {}).get('mean'); one = bool(C)
         if mean is None and self.by_char.get() and self.char_target():           # no data of the style, but the character's (too few players for its skills)
             D = cb.saved(*self.char_target()); mean = cb.character_mean(D) if cb.has_skills(D) else None; one = True
-        self.avg_win.set('' if mean is None else f"Average win rate {100 * mean:.1f}% ({vc.uma_name(self.char_target()[2]) if one else 'all characters'}, CM{cm} {dict(vc.STRATEGIES).get(style, style)})")
+        self.avg_win.set('' if mean is None else f"Average win rate {100 * mean:.1f}% ({vc.uma_name(self.char_target()[2]) if one else 'all characters'}, {vc.event_tag(cm)} {dict(vc.STRATEGIES).get(style, style)})")
 
     def show_hk_state(self):
         """is there saved data for the CM and style, and how much for the character"""
         import sim_tabs
-        green, orange, red, grey = sim_tabs.GREEN, sim_tabs.ORANGE, sim_tabs.RED, sim_tabs.GREY; cm, style = self.hk_target(); c = vc.hk_copy(cm, style) if cm and style else None
+        green, orange, grey = sim_tabs.GREEN, sim_tabs.ORANGE, sim_tabs.GREY; cm, style = self.hk_target(); c = vc.hk_copy(cm, style) if cm and style else None
         self.hk_state.configure(**dict(text='\u25CB Hakuraku data: choose a CM and an uma', fg=grey) if not cm or not style
-                                else sim_tabs.data_state(f"CM{cm} {dict(vc.STRATEGIES).get(style, style)}", c and c['fetched'], vc.hk_stale(cm, style)))
+                                else sim_tabs.data_state(f"{vc.event_tag(cm)} {dict(vc.STRATEGIES).get(style, style)}", c and c['fetched'], vc.hk_stale(cm, style)))
         self.show_average(); k = self.char_target()
         if not k: self.char_state.configure(text='', fg=grey); return
         D = cb.saved(*k); name = vc.uma_name(k[2]); n = cb.skill_players(D) if cb.has_skills(D) else None; on = self.by_char.get()
-        if n is None: text, col = f'\u25CB {name}: no saved data' + (', press Import Hakuraku. All characters shown.' if on else ''), red if on else grey
+        if n is None: text, col = f'\u25CB {name}: no saved data' + (', press Import Hakuraku. All characters shown.' if on else ''), grey
         else:
             old = cb.stale(*k); text = f"\u25CF {name}: {n:,} players, {len(D['builds']):,} umas" + (f' ({vc.HK_OLD})' if old else ''); col = grey if not on else orange if old else green
             if n < cb.CHAR_PLAYERS:
@@ -1246,7 +1293,7 @@ class App(tk.Tk):
 
     @staticmethod
     def set_hk_button(b, cm, style):
-        k = bool(cm and style); b.look(f'CM{cm} {dict(vc.STRATEGIES).get(style, style)}', k and not vc.hk_copy(cm, style), k and vc.hk_stale(cm, style))
+        k = bool(cm and style); b.look(f'{vc.event_tag(cm)} {dict(vc.STRATEGIES).get(style, style)}', k and not vc.hk_copy(cm, style), k and vc.hk_stale(cm, style))
 
     def hk_tick(self):
         self.update_hk_buttons(); self.after(600000, self.hk_tick)      # a copy can get old while the app is open
@@ -1257,6 +1304,11 @@ class App(tk.Tk):
         an = getattr(self, 'analyzer_tab', None)
         if run_analyzer and an and an.matches(cm, style) and not an.running: an.run()
 
+    def show_note(self):
+        """the note about the data shown: grey, orange when data that the coefficients need is missing"""
+        import sim_tabs
+        self.coef_note.set(self.hk_note()); self.coef_label.configure(foreground=sim_tabs.ORANGE if not self.hk and self.coef_mode_key() in autobuild.NEEDS_HK else '#555555')
+
     def hk_note(self):
         """which data the planner shows, and what its coefficients are"""
         h, m = self.hk, self.coef_mode_key(); sname = lambda c: next((n for x, n in vc.STRATEGIES if x == c), c); parts = []
@@ -1266,7 +1318,7 @@ class App(tk.Tk):
         if hasattr(self, 'tree') and self.char_stats():
             parts.append(f"Usage and win rates: only {vc.uma_name(self.char_target()[2])}, win rates of having the skill (whether it activates isn't known per character). Activation rates: all characters.")
         elif h and self.by_char.get() and hasattr(self, 'tree') and self.char_target(): parts.append('Filter by character changes nothing here: no data or too few players of this character, so everything is of all characters.')
-        if not h and m in autobuild.NEEDS_HK: parts.append('No Hakuraku data for this CM and style yet (press Import Hakuraku): the coefficients are 1.')
+        if not h and m in autobuild.NEEDS_HK: parts.append('Hakuraku has no League of Heroes data yet: the coefficients are 1.' if self.kind.get() == 'LOH' else 'No Hakuraku data for this CM and style yet (press Import Hakuraku): the coefficients are 1.')
         parts.append({'manual': 'Coefficients: manual.', 'ratio': 'Coefficients = Hakuraku / umalator activation rate, at most 1.', 'uma': 'Coefficients = umalator activation rate.',
                       'rate': 'Coefficients = Hakuraku activation rate.', 'root': 'Coefficients = square root of the Hakuraku activation rate.',
                       'win': '*Coefficients = Hakuraku / umalator activation rate, at most 1 (+ L/SP added for the win rate without the skill).'}[m] if h or m in ('manual', 'uma') else '')
@@ -1499,7 +1551,7 @@ class App(tk.Tk):
         if not style: messagebox.showinfo('Import Hakuraku', 'Select an uma or choose a style first.'); return
         sname = dict(vc.STRATEGIES).get(style, style); k = self.char_target() if self.by_char.get() else None; D = cb.saved(*k) if k else None; c = vc.hk_copy(cm, style)
         due = lambda t: not vc.hk_recent(t) and not vc.cm_ended(cm)              # (the data of a CM that is over doesn't change any more)
-        rates = not c or due(c['fetched']); char = bool(k) and (not cb.has_skills(D) or due(D['fetched'])); what = f'CM{cm}, {sname}'
+        rates = not c or due(c['fetched']); char = bool(k) and (not cb.has_skills(D) or due(D['fetched'])); what = f'{vc.event_tag(cm)}, {sname}'
         if not rates and not char:
             when = lambda t: time.strftime('%Y-%m-%d %H:%M', time.localtime(t))
             if not messagebox.askyesno('Import Hakuraku', f"There is saved data for {what} already:\n\nAll characters: {when(c['fetched'])}" + (f"\n{vc.uma_name(k[2])}: {when(D['fetched'])}" if k else '')
@@ -1530,7 +1582,7 @@ class App(tk.Tk):
     def reset_coefs(self):
         if not self.coefs and self.coef_mode_key() == 'manual': return
         if not messagebox.askyesno('Reset coefficients', f'Set the typed coefficients ({len(self.coefs)} skills) back to 1 and the menu to Manual?', parent=self): return
-        self.coefs = {}; self.save_coefs(); self.set_manual(); self.coef_note.set(self.hk_note()); self.show()
+        self.coefs = {}; self.save_coefs(); self.set_manual(); self.show_note(); self.show()
 
     def save_coefs(self):
         os.makedirs(os.path.dirname(self.COEF_FILE), exist_ok=True)
@@ -1550,7 +1602,7 @@ class App(tk.Tk):
         for k, y in {**(shown if auto else {}), sid: x}.items():
             if y == 1: self.coefs.pop(k, None)
             else: self.coefs[k] = y
-        self.save_coefs(); self.set_manual(); self.coef_note.set(self.hk_note()); self.show()
+        self.save_coefs(); self.set_manual(); self.show_note(); self.show()
 
     # ---- finished veterans: each skill's value = distance lost without it
     def veteran_hints(self, rec, path):

@@ -91,6 +91,13 @@ def table(parent, cols, height, sort=None):
     return fr, t
 
 
+def fit_last(t, least):
+    """the last column of a table is as wide as its longest text (at least `least`), so that all of it can be scrolled to; it still fills the table"""
+    f = tkfont.nametofont(ttk.Style(t).lookup('Treeview', 'font') or 'TkDefaultFont'); *others, c = t['columns']
+    need = max([least] + [f.measure(t.set(i, c)) + 20 for i in t.get_children()])
+    t.column(c, minwidth=need, width=max(need, t.winfo_width() - sum(t.column(x, 'width') for x in others) - 2))
+
+
 ONLY = ' [parent only]'                                # after the name of a spark counted without the grandparents
 
 
@@ -672,6 +679,7 @@ class InheritTab:
         for r in rows:
             self.tree.insert('', 'end', tags=(r['band'],) + (('fired',) if r['gained'][:1] not in ('', '-', '(') else ()),
                              values=(r['name'], stars_text(r), *(chance_text(r, c) for c in ('event', 'run', 'run2')), chance_text(r, 'left') if self.has_left else '', r['gained'], r['src']))
+        fit_last(self.blue, self.BLUE_COLS[-1][2]); fit_last(self.tree, self.COLS[-1][2])
 
 
 class SparkViewer:

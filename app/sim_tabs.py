@@ -87,16 +87,25 @@ class StyleBox:
 
 
 RUN_FG = '#0050B4'               # progress text of running simulations (blue, easy to see)
-GREEN, ORANGE, RED, GREY = '#1E6B1E', '#C55A11', '#C00000', '#777777'            # saved Hakuraku data: there, old, missing, nothing chosen
+GREEN, ORANGE, GREY = '#1E6B1E', '#C55A11', '#777777'            # saved Hakuraku data: there, old, none (no error, so not red)
 
 
 def when(t): return time.strftime('%Y-%m-%d %H:%M', time.localtime(t))
 
 
+class EventBox(ttk.Frame):
+    """CM / LOH and the number: the same setting everywhere it is shown (App.kind and App.cm, read with App.cm_id)"""
+    def __init__(self, app, parent):
+        super().__init__(parent)
+        for k in ('CM', 'LOH'): ttk.Radiobutton(self, text=k, value=k, variable=app.kind, command=app.on_kind).pack(side='left', padx=(0, 4))
+        s = ttk.Spinbox(self, from_=1, to=app.last_event(), textvariable=app.cm, width=4, command=app.on_cm); s.pack(side='left'); app.cm_boxes.append(s)
+
+
 def data_state(what, saved, old=False):
     """text and colour of the line that tells whether there is saved Hakuraku data (the same in the Skill planner and the analyzers).
     what: whose data, saved: when it was downloaded (None = there is none), old: due for an update"""
-    if saved is None: return dict(text=f'\u25CB {what}: no saved data, press Import Hakuraku', fg=RED)
+    if saved is None and what.startswith('LOH'): return dict(text=f'\u25CB {what}: Hakuraku has no League of Heroes data yet', fg=GREY)
+    if saved is None: return dict(text=f'\u25CB {what}: no saved data, press Import Hakuraku', fg=GREY)
     return dict(text=f'\u25CF {what}: data saved {when(saved)}' + (f' ({vc.HK_OLD})' if old else ''), fg=ORANGE if old else GREEN)
 
 
@@ -113,6 +122,7 @@ class HkButton(ttk.Frame):
 
     def look(self, what, missing, old):
         """what: whose data (CM24 Front); missing: there is none; old: due for an update"""
+        missing = missing and not what.startswith('LOH')     # (League of Heroes: Hakuraku has nothing yet, so it isn't recommended)
         self.what, self.missing = what, missing; self.normal.configure(text=f'Update Hakuraku (data {vc.HK_OLD})' if old else self.text, style='Stale.TButton' if old else 'TButton')
         a, b = (self.big, self.normal) if missing else (self.normal, self.big)
         if not a.winfo_manager(): b.pack_forget(); a.pack()
@@ -731,7 +741,7 @@ class MarginalTab(SimTab):
         prec = dict(prec, stats=[u[k] for k, _ in STAT_KEYS])            # the typed stats
         ticks = [str(t) for t in app.plans.get(app.plan_key(rec), [])]                   # always: the build goes on from what is chosen already
         sp = rec.get('skill_points') or 0; mode = 'ratio' if app.ab_mode() == 'win' else app.ab_mode()       # (win rates are scaled with this estimate)
-        try: cm = int(app.cm.get())
+        try: cm = app.cm_id()
         except ValueError: cm = None
         S = [None]; say = [lambda m: None]; b = app.builder(rec, prec, None, S, lambda m: say[0]('L/SP: ' + m)); what = [mode]
         def work(log):
@@ -842,9 +852,8 @@ class SkillAnalyzerTab:
         self.frame = ttk.Frame(nb, padding=6); nb.add(self.frame, text='CM Skill Analyzer')
         top = ttk.Frame(self.frame); top.pack(fill='x', pady=(0, 4)); self.mode = tk.StringVar(value='all')
         for v, t in (('all', 'All characters'), ('one', 'One character')): ttk.Radiobutton(top, text=t, value=v, variable=self.mode, command=self.show_mode).pack(side='left', padx=(0, 8))
-        ttk.Label(top, text='CM').pack(side='left')
         self.cm = app.cm               # the same CM as the main window's Race row: changing either sets the CM and its race conditions
-        ttk.Spinbox(top, from_=1, to=max(app.cms), textvariable=self.cm, width=4, command=app.on_cm).pack(side='left', padx=(3, 12))
+        EventBox(app, top).pack(side='left', padx=(3, 12))
         self.style = StyleBox(top, 'Style:', on_change=lambda: self.app.sync_style(self.style)); self.style.frame.pack(side='left')
         self.style.set(app.pstyle.get() or 'Senkou')
         self.cm.trace_add('write', lambda *_: self.app.update_hk_buttons())
@@ -892,15 +901,15 @@ class SkillAnalyzerTab:
 
     def show_state(self):
         """is there saved data for the chosen CM and style, and is it the one in the table"""
-        try: cm = int(self.cm.get())
+        try: cm = self.app.cm_id()
         except ValueError: self.state.configure(text='\u25CB Hakuraku data: choose a CM', fg=GREY); return
         style = self.style.get() or 'Senkou'; c = vc.hk_copy(cm, style)
-        s = data_state(f'CM{cm} {dict(vc.STRATEGIES).get(style, style)}', c and c['fetched'], vc.hk_stale(cm, style))
+        s = data_state(f'{vc.event_tag(cm)} {dict(vc.STRATEGIES).get(style, style)}', c and c['fetched'], vc.hk_stale(cm, style))
         if c and self.shown != (cm, style) and not self.running: s['text'] += ', press Run to show it'
         self.state.configure(**s)
 
     def matches(self, cm, style):
-        try: return int(self.cm.get()) == int(cm) and (self.style.get() or 'Senkou') == style
+        try: return self.app.cm_id() == int(cm) and (self.style.get() or 'Senkou') == style
         except ValueError: return False
 
     def sort_by(self, c):
@@ -909,11 +918,11 @@ class SkillAnalyzerTab:
     def run(self, refresh=False):
         """show the CM / style from the app's copy of the hakuraku data (downloaded if there is none, or refresh)"""
         if self.running: return
-        try: cm = int(self.cm.get())
+        try: cm = self.app.cm_id()
         except ValueError: messagebox.showinfo('CM Skill Analyzer', 'Enter a CM number.'); return
         style = self.style.get() or 'Senkou'
         c = vc.hk_copy(cm, style)
-        if refresh and c and not confirm_reload(f'CM{cm}, {dict(vc.STRATEGIES).get(style, style)}', c['fetched'], self.app): refresh = False
+        if refresh and c and not confirm_reload(f'{vc.event_tag(cm)}, {dict(vc.STRATEGIES).get(style, style)}', c['fetched'], self.app): refresh = False
         new = refresh or not c
         self.running = True; self.btn.configure(state='disabled'); self.hk_btn.enable(False); self.custom = None
         def work():
@@ -922,7 +931,7 @@ class SkillAnalyzerTab:
             except Exception as e: self.q.put(('error', str(e)))
         threading.Thread(target=work, daemon=True).start()
         self.meta = (cm, style, new)
-        self.info.set(f'Downloading CM{cm} from hakuraku.moe UmaLogs...' if new else f'Reading the saved copy of CM{cm}...')
+        self.info.set(f'Downloading {vc.event_tag(cm)} from hakuraku.moe UmaLogs...' if new else f'Reading the saved copy of {vc.event_tag(cm)}...')
         self.app.after(200, self.poll)
 
     def poll(self):

@@ -228,7 +228,7 @@ def guide(cm, style, log=lambda m: None, refresh=False, sim=True, force=False):
         if G: return G
     log('Strongest runners: looking up the CM'); snap = vc._umalog_snapshot(cm)
     cards = strongest(vc._haku_get(f"/api/simdata/snapshots/{snap['snapshotId']}/summary").get('pairs') or [], style)
-    if not cards: raise LookupError(f'No uma in CM{cm} used this style (UmaLogs {snap.get("label") or snap["snapshotId"]}).')
+    if not cards: raise LookupError(f'No uma in {vc.event_tag(cm)} used this style (UmaLogs {snap.get("label") or snap["snapshotId"]}).')
     Ds = []
     for i, c in enumerate(cards):
         say = lambda m, i=i, c=c: log(f'Runner {i + 1} of {len(cards)}, {vc.uma_name(c)}: ' + m.replace('hakuraku UmaLogs: ', ''))
@@ -236,7 +236,7 @@ def guide(cm, style, log=lambda m: None, refresh=False, sim=True, force=False):
         except vc.NoUmaLog: raise
         except LookupError: continue
         if cb.has_skills(D): Ds.append(D)
-    if not Ds: raise LookupError(f'No builds of this style in the UmaLog of CM{cm}.')
+    if not Ds: raise LookupError(f'No builds of this style in the UmaLog of {vc.event_tag(cm)}.')
     log('Activation rates'); rates = vc.umalog_skill_data(cm, style, log=log, refresh=due((vc.hk_copy(cm, style) or {}).get('fetched')) or vc.hk_stale(cm, style))['rates']
     es = pooled(Ds); log('Working out the best parents and sparks'); P = parent_rows(es, rates); whites = white_rows(es, Ds); note = ''; tested = []
     if sim:

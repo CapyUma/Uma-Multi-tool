@@ -44,7 +44,7 @@ def status(rec):
     uma = f"{SHORT[vc.default_strategy(rec)]} {vc.uma_name(rec['card'])}"
     if rec.get('place'): return f"Replay {uma} ({rec['trainer'] or 'NPC'})"
     if rec.get('json'): return f'JSON {uma}'
-    return f"CM{rec['cm']} {uma} Sample {rec.get('code', '')}".rstrip()
+    return f"{vc.event_tag(rec['cm'])} {uma} Sample {rec.get('code', '')}".rstrip()
 
 
 def number(s, no):
@@ -135,7 +135,7 @@ def draw(cm, n, card=None, style=None, cutoff=None, have=(), log=lambda m: None)
             out.append(to_rec(random.choice(by[p].pop(random.choice(list(by[p])))), cm))
             if not by[p]: del by[p]
     if not out:
-        raise LookupError(f'No {"more " if have else ""}umas in the UmaLogs of CM{cm} match these filters' + (' (those already in the list are left out).' if have else '.'))
+        raise LookupError(f'No {"more " if have else ""}umas in the UmaLogs of {vc.event_tag(cm)} match these filters' + (' (those already in the list are left out).' if have else '.'))
     return out
 
 
@@ -284,7 +284,7 @@ class SampleBar:
 
     def choice(self):
         """dict(cm, n, card, style, cutoff), or None while something is missing"""
-        try: cm = int(self.app.cm.get()); n = int(self.n.get()); least = float(self.least.get().replace(',', '.').strip('% ')) / 100 if self.by_win.get() else None
+        try: cm = self.app.cm_id(); n = int(self.n.get()); least = float(self.least.get().replace(',', '.').strip('% ')) / 100 if self.by_win.get() else None
         except ValueError: return None
         card = self.names.get(self.name.get()) if self.by_name.get() else None
         style = next((c for c, t in vc.STRATEGIES if t == self.style.get()), None) if self.by_style.get() else None
@@ -294,7 +294,7 @@ class SampleBar:
     def update(self):
         self.name_box.configure(state='normal' if self.by_name.get() else 'disabled'); self.style_box.configure(state='readonly' if self.by_style.get() else 'disabled')
         self.least_box.configure(state='normal' if self.by_win.get() else 'disabled')
-        cm = self.app.cm.get().strip(); self.btn.configure(text='Drawing...' if self.running else f'Draw samples (CM{cm})' if cm else 'Draw samples',
+        cm = self.app.cm.get().strip() and self.app.kind.get() + self.app.cm.get().strip(); self.btn.configure(text='Drawing...' if self.running else f'Draw samples ({cm})' if cm else 'Draw samples',
                                                            state='normal' if self.choice() and not self.running else 'disabled')
         self.clear_btn.configure(state='normal' if self.shown else 'disabled')
 
@@ -318,7 +318,7 @@ class SampleBar:
                 if what != 'done':
                     self.app.status.set('No samples drawn.')
                     (messagebox.showinfo if what == 'none' else messagebox.showerror)('Samples', v if what == 'none' else f'Could not read hakuraku.moe UmaLogs:\n{v}', parent=self.app); return
-                title = ', '.join([f"CM{c['cm']}", vc.uma_name(c['card']) if c['card'] else 'any character', dict(vc.STRATEGIES)[c['style']] if c['style'] else 'any style',
+                title = ', '.join([f"{vc.event_tag(c['cm'])}", vc.uma_name(c['card']) if c['card'] else 'any character', dict(vc.STRATEGIES)[c['style']] if c['style'] else 'any style',
                                    'any win rate' if c['cutoff'] is None else f"win rate {100 * c['cutoff']:g}%+"])
                 s = dict(when=time.strftime('%Y-%m-%d %H:%M'), cm=c['cm'], title=title, label='', samples=v)
                 number(s, 1 + max([x.get('no', 0) for x in self.sets] + [int(r['code'].split('.')[0]) for r in self.shown if r.get('code')], default=0))
